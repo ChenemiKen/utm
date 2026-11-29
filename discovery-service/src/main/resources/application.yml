@@ -1,0 +1,29 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: discovery-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/utm
+    username: utm
+    password: utm_dev_password
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      acks: all
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+# Network-wide separation policy. USS nodes read this via GET /v1/policy.
+utm:
+  separation:
+    horizontal-m: 50
+    vertical-m: 15
+    temporal-s: 30
+  topics:
+    intents: utm.intents

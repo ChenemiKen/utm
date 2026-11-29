@@ -1,0 +1,48 @@
+server:
+  port: 8082          # run extra nodes with --server.port=8083 --utm.uss.id=uss-b
+
+spring:
+  application:
+    name: uss-node
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+utm:
+  uss:
+    id: uss-a
+  discovery:
+    base-url: http://localhost:8081
+  weather:
+    mode: live            # live = Open-Meteo, stub = fixed calm weather (use for repeatable experiments)
+    base-url: https://api.open-meteo.com
+    fail-open: false      # false: no forecast => reject the plan
+    max-wind-ms: 10
+    max-gust-ms: 12
+    max-precip-mm-h: 0.5
+    min-visibility-m: 1000
+    cache-ttl: 10m
+    stub-wind-ms: 3       # only used when mode=stub; raise it to simulate a weather event
+  planning:
+    max-altitude-m: 120
+    max-duration: 1h
+    start-tolerance: 1m
+    time-shift-step: 5m
+    max-time-shifts: 6
+    altitude-step-m: 30
+    max-altitude-shifts: 2
+  airspace:
+    # ILLUSTRATIVE zone for testing only; it is not a real restriction. Replace with OpenAIP data later.
+    zones:
+      - id: DEMO-NFZ-1
+        name: Demo restricted zone (illustrative)
+        alt-min-m: 0
+        alt-max-m: 120
+        footprint:
+          - { lat: 51.5030, lon: -0.1030 }
+          - { lat: 51.5030, lon: -0.0973 }
+          - { lat: 51.5066, lon: -0.0973 }
+          - { lat: 51.5066, lon: -0.1030 }
