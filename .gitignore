@@ -5,3 +5,10 @@ target/
 __pycache__/
 
 utm-session-transcript.md
+.venv/
+*.egg-info/
+.pytest_cache/
+node_modules/
+dist/
+evaluation/results/smoke-*/
+evaluation/*.out
