@@ -99,6 +99,19 @@ public class IntentRepository {
         }));
     }
 
+    /**
+     * Intents that currently reserve airspace (for dashboards). Intents whose time window has passed are left
+     * out even if never ended (e.g. accepted but never flown): they no longer constrain anyone, because the
+     * conflict query also checks time.
+     */
+    public List<OperationalIntent> findActive() {
+        return jdbc.sql("SELECT " + COLUMNS + " FROM operational_intents "
+                        + "WHERE state IN ('ACCEPTED','ACTIVATED','NONCONFORMING','CONTINGENT') AND time_end >= now() "
+                        + "ORDER BY time_start")
+                .query(MAPPER)
+                .list();
+    }
+
     public Optional<OperationalIntent> findById(UUID id) {
         return jdbc.sql("SELECT " + COLUMNS + " FROM operational_intents WHERE id = :id")
                 .param("id", id)

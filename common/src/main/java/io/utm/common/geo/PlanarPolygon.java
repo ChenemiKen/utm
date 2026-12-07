@@ -69,6 +69,11 @@ public final class PlanarPolygon {
         return inside;
     }
 
+    /** Distance from a point to the polygon in metres; 0 if the point is inside or on the boundary. */
+    public double distanceToPoint(double[] p) {
+        return contains(p) ? 0.0 : distanceToBoundary(p);
+    }
+
     private double distanceToBoundary(double[] p) {
         double best = Double.POSITIVE_INFINITY;
         for (int i = 0; i < v.length; i++) {

@@ -4,12 +4,24 @@ server:
 spring:
   application:
     name: uss-node
+  kafka:
+    bootstrap-servers: localhost:9092
+  data:
+    redis:
+      url: redis://localhost:6379/0
 
 management:
   endpoints:
     web:
       exposure:
-        include: health,info,metrics
+        include: health,info,metrics,prometheus
+  metrics:
+    tags:
+      application: ${spring.application.name}
+      uss: ${utm.uss.id}
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
 
 utm:
   uss:
@@ -34,6 +46,24 @@ utm:
     max-time-shifts: 6
     altitude-step-m: 30
     max-altitude-shifts: 2
+  tactical:
+    enabled: true         # consume utm.telemetry and monitor this USS's drones
+    avoidance: true       # false = detect and alert only (baseline for the evaluation)
+    horizontal-m: 50      # in-flight separation minima
+    vertical-m: 15
+    lookahead-s: 30       # conflict prediction horizon
+    search-radius-m: 400
+    max-report-age-s: 3
+    horizontal-tol-m: 5   # conformance tolerances
+    vertical-tol-m: 5
+    time-tol-s: 5
+    flag-after: 3         # consecutive bad reports before NONCONFORMING
+    clear-after: 3
+    yield-grace-s: 5      # right-of-way drone acts if the other has not after this long
+    resume-clear-s: 3
+    alt-margin-m: 3
+    alert-buffer-hm: 25  # predict against 75 m / 20 m so there is time to act; loss is still judged at 50 / 15
+    alert-buffer-vm: 5
   airspace:
     # ILLUSTRATIVE zone for testing only; it is not a real restriction. Replace with OpenAIP data later.
     zones:
