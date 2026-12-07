@@ -55,6 +55,22 @@ class StrategicDeconflictionServiceTest {
         public void cancel(UUID id) {
             intents.removeIf(i -> i.id().equals(id));
         }
+
+        @Override
+        public java.util.Optional<OperationalIntent> get(UUID id) {
+            return intents.stream().filter(i -> i.id().equals(id)).findFirst();
+        }
+
+        @Override
+        public OperationalIntent updateState(UUID id, OperationalIntentState state) {
+            OperationalIntent cur = get(id).orElseThrow(() -> new IllegalStateTransitionException("unknown " + id));
+            if (!cur.state().canTransitionTo(state)) {
+                throw new IllegalStateTransitionException(cur.state() + " -> " + state);
+            }
+            var next = new OperationalIntent(id, cur.ussId(), state, cur.volume(), cur.version() + 1);
+            intents.replaceAll(i -> i.id().equals(id) ? next : i);
+            return next;
+        }
     }
 
     private static WeatherProvider calmWeather() {

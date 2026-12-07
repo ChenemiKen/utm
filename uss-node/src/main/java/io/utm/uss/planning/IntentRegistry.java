@@ -2,8 +2,10 @@ package io.utm.uss.planning;
 
 import io.utm.common.model.CreateIntentResult;
 import io.utm.common.model.OperationalIntent;
+import io.utm.common.model.OperationalIntentState;
 import io.utm.common.model.Volume4D;
 import java.util.List;
+import java.util.Optional;
 import java.util.UUID;
 
 /** The USS's view of the shared discovery service. */
@@ -16,4 +18,14 @@ public interface IntentRegistry {
     List<OperationalIntent> findConflicts(Volume4D volume);
 
     void cancel(UUID intentId);
+
+    /** The intent as the discovery service currently holds it, or empty if unknown. */
+    Optional<OperationalIntent> get(UUID intentId);
+
+    /**
+     * Moves an intent through its lifecycle.
+     *
+     * @throws IllegalStateTransitionException if the discovery service refuses the transition
+     */
+    OperationalIntent updateState(UUID intentId, OperationalIntentState state);
 }

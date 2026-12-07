@@ -1,0 +1,24 @@
+[project]
+name = "utm-gateway"
+version = "0.1.0"
+description = "Drone gateway for the distributed UTM: drone telemetry -> Remote ID -> Kafka, live state -> Redis"
+requires-python = ">=3.12"
+dependencies = [
+    "confluent-kafka>=2.6",
+    "redis>=5.0",
+    "httpx>=0.27",
+    "prometheus-client>=0.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["utm_gateway*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
