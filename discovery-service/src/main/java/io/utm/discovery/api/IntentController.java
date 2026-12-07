@@ -56,6 +56,12 @@ public class IntentController {
         return service.findConflicts(volume);
     }
 
+    /** Active intents (ACCEPTED, ACTIVATED, NONCONFORMING, CONTINGENT). */
+    @GetMapping("/intents")
+    public List<OperationalIntent> active() {
+        return service.active();
+    }
+
     @GetMapping("/intents/{id}")
     public OperationalIntent get(@PathVariable UUID id) {
         return service.get(id);
