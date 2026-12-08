@@ -1,0 +1,3696 @@
+{
+ "id": "r031",
+ "config": "scale/grid25/central",
+ "spec": {
+  "suite": "scale",
+  "variant": "grid25/central",
+  "topology": "central",
+  "avoidance": true,
+  "layout": "grid",
+  "drones": 25,
+  "repeat": 0,
+  "duration_s": 120.0,
+  "lead_s": 30.0,
+  "fault_at_s": 40.0,
+  "fault_for_s": 60.0,
+  "noise_m": 1.0,
+  "origin": "51.4400,-0.2500",
+  "book_concurrency": 4,
+  "max_alternatives": 1,
+  "book_only": false,
+  "kill": null,
+  "kill_after_s": 20.0
+ },
+ "nodes": [
+  "central"
+ ],
+ "wall": {
+  "start": "2026-12-08T00:55:05.342476+00:00",
+  "end": "2026-12-08T00:57:26.592874+00:00",
+  "duration_s": 141.250398
+ },
+ "gateway_exit": 0,
+ "gateway": {
+  "args": {
+   "verbose": false,
+   "cmd": "scenario",
+   "drones": 25,
+   "uss": [
+    "http://localhost:8082"
+   ],
+   "layout": "grid",
+   "fault_at": 40.0,
+   "fault_for": 60.0,
+   "duration": 120.0,
+   "lead": 30.0,
+   "no_alternatives": false,
+   "origin": "51.4400,-0.2500",
+   "prefix": "r031",
+   "book_concurrency": 4,
+   "max_alternatives": 1,
+   "book_only": false,
+   "result_json": "C:\\Users\\chenemiken\\Documents\\code\\utm-dissertation\\evaluation\\results\\full-20261207\\runs\\r031.gateway.json",
+   "kafka": "localhost:9092",
+   "rate": 1.0,
+   "time_scale": 1.0,
+   "fast_forward": false,
+   "speed": 10.0,
+   "noise": 1.0,
+   "seed": 1000,
+   "dry_run": false,
+   "metrics_port": 9102
+  },
+  "started_at": "2026-12-08T00:55:05.788560+00:00",
+  "booking_wall_s": 0.431,
+  "bookings": [
+   {
+    "drone_id": "r031-01",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     84.26
+    ],
+    "intent": {
+     "id": "5f81d3e0-88f1-4305-8cc4-390c1bf8abaa",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44,
+        "lon": -0.25
+       },
+       {
+        "lat": 51.44,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.25
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-02",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     40.46
+    ],
+    "intent": {
+     "id": "34b4385f-9217-4a8d-bbdc-13117a79e818",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44,
+        "lon": -0.24567172
+       },
+       {
+        "lat": 51.44,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.24567172
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-03",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     62.1
+    ],
+    "intent": {
+     "id": "f8da3407-89cf-465f-a85c-f15bb727dc8d",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44,
+        "lon": -0.24134345
+       },
+       {
+        "lat": 51.44,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.24134345
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-04",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     30.41
+    ],
+    "intent": {
+     "id": "2638bc04-57f5-43f8-9fe5-73dd89cb0047",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44,
+        "lon": -0.23701517
+       },
+       {
+        "lat": 51.44,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.23701517
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-05",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     69.85
+    ],
+    "intent": {
+     "id": "ecdbfd32-eced-4de5-9b5b-3eacce3f6ebf",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44,
+        "lon": -0.23268689
+       },
+       {
+        "lat": 51.44,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.44134898,
+        "lon": -0.23268689
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-06",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     82.05
+    ],
+    "intent": {
+     "id": "0afa24ad-4546-40e5-8466-c28a46397e3d",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44269796,
+        "lon": -0.25
+       },
+       {
+        "lat": 51.44269796,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.25
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-07",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     82.26
+    ],
+    "intent": {
+     "id": "8d0d296d-9519-4828-9cfc-74539684f805",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44269796,
+        "lon": -0.24567172
+       },
+       {
+        "lat": 51.44269796,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.24567172
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-08",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     76.3
+    ],
+    "intent": {
+     "id": "a278967f-90d5-4299-891d-b18b70aafb89",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44269796,
+        "lon": -0.24134345
+       },
+       {
+        "lat": 51.44269796,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.24134345
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-09",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     71.29
+    ],
+    "intent": {
+     "id": "ff43a758-0ece-4e1d-8e65-bc1c75a568ad",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44269796,
+        "lon": -0.23701517
+       },
+       {
+        "lat": 51.44269796,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.23701517
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-10",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     64.54
+    ],
+    "intent": {
+     "id": "27252738-ce13-4077-bf1b-93fce3bf46d2",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44269796,
+        "lon": -0.23268689
+       },
+       {
+        "lat": 51.44269796,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.44404694,
+        "lon": -0.23268689
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-11",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     49.45
+    ],
+    "intent": {
+     "id": "adb541b5-8dfe-416f-9122-00bd49e7c543",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44539592,
+        "lon": -0.25
+       },
+       {
+        "lat": 51.44539592,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.25
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-12",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     57.19
+    ],
+    "intent": {
+     "id": "3e2bdb66-e7b0-446c-8e71-9e9c7af33bfc",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44539592,
+        "lon": -0.24567172
+       },
+       {
+        "lat": 51.44539592,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.24567172
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-13",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     52.41
+    ],
+    "intent": {
+     "id": "311eb2a6-9e8d-4f40-b37d-51a90d760c3e",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44539592,
+        "lon": -0.24134345
+       },
+       {
+        "lat": 51.44539592,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.24134345
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-14",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     47.43
+    ],
+    "intent": {
+     "id": "14f4f5e1-491c-4803-976f-10ce2c6ccda3",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44539592,
+        "lon": -0.23701517
+       },
+       {
+        "lat": 51.44539592,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.23701517
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-15",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     47.83
+    ],
+    "intent": {
+     "id": "f7475aa1-042d-404d-9ae7-46efc5065e0d",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44539592,
+        "lon": -0.23268689
+       },
+       {
+        "lat": 51.44539592,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.4467449,
+        "lon": -0.23268689
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-16",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     38.14
+    ],
+    "intent": {
+     "id": "ca61c6d7-755a-401c-9c21-c1fbbd16da37",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44809388,
+        "lon": -0.25
+       },
+       {
+        "lat": 51.44809388,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.25
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-17",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     42.85
+    ],
+    "intent": {
+     "id": "f5adf146-7e9d-4f8f-8eb6-876db199579f",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44809388,
+        "lon": -0.24567172
+       },
+       {
+        "lat": 51.44809388,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.24567172
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-18",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     47.07
+    ],
+    "intent": {
+     "id": "f1277f02-6195-4554-b94f-8531ec303f46",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44809388,
+        "lon": -0.24134345
+       },
+       {
+        "lat": 51.44809388,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.24134345
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-19",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     52.6
+    ],
+    "intent": {
+     "id": "6a0b43ba-2595-4cb4-80c8-d974bba9c46f",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44809388,
+        "lon": -0.23701517
+       },
+       {
+        "lat": 51.44809388,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.23701517
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-20",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     50.94
+    ],
+    "intent": {
+     "id": "f74c71d4-3e09-4947-b712-9328738b0e82",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.44809388,
+        "lon": -0.23268689
+       },
+       {
+        "lat": 51.44809388,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.44944286,
+        "lon": -0.23268689
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-21",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     46.58
+    ],
+    "intent": {
+     "id": "036384fa-bf1d-4b22-87bb-33ba1d7cd44f",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.45079184,
+        "lon": -0.25
+       },
+       {
+        "lat": 51.45079184,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.24783586
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.25
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-22",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     56.42
+    ],
+    "intent": {
+     "id": "e0af1357-613b-46a0-bea1-f4628c29fe9f",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.45079184,
+        "lon": -0.24567172
+       },
+       {
+        "lat": 51.45079184,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.24350759
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.24567172
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-23",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     51.41
+    ],
+    "intent": {
+     "id": "e34427e0-7dd8-4670-ae86-32beda305d6e",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.45079184,
+        "lon": -0.24134345
+       },
+       {
+        "lat": 51.45079184,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.23917931
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.24134345
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-24",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     49.85
+    ],
+    "intent": {
+     "id": "2e6d7c8c-9ce1-45bf-bbd5-10f7bc155dd0",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.45079184,
+        "lon": -0.23701517
+       },
+       {
+        "lat": 51.45079184,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.23485103
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.23701517
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r031-25",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     48.68
+    ],
+    "intent": {
+     "id": "83a80f6a-9421-4c9f-8c9a-2325806da29f",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.45079184,
+        "lon": -0.23268689
+       },
+       {
+        "lat": 51.45079184,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.23052276
+       },
+       {
+        "lat": 51.45214082,
+        "lon": -0.23268689
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T00:55:36.000Z",
+      "timeEnd": "2026-12-08T00:57:36.000Z"
+     }
+    }
+   }
+  ],
+  "finished_at": "2026-12-08T00:57:24.493557+00:00",
+  "tick_overruns": 0,
+  "flights": [
+   {
+    "drone_id": "r031-01",
+    "uss_id": "central",
+    "intent_id": "5f81d3e0-88f1-4305-8cc4-390c1bf8abaa",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 106,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:22.485195+00:00",
+    "commands": [
+     {
+      "type": "CHANGE_ALTITUDE",
+      "latency_ms": 23.21
+     },
+     {
+      "type": "RESUME",
+      "latency_ms": 12.65
+     }
+    ]
+   },
+   {
+    "drone_id": "r031-02",
+    "uss_id": "central",
+    "intent_id": "34b4385f-9217-4a8d-bbdc-13117a79e818",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-03",
+    "uss_id": "central",
+    "intent_id": "f8da3407-89cf-465f-a85c-f15bb727dc8d",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 106,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:22.485195+00:00",
+    "commands": [
+     {
+      "type": "CHANGE_ALTITUDE",
+      "latency_ms": 15.84
+     },
+     {
+      "type": "RESUME",
+      "latency_ms": 9.9
+     }
+    ]
+   },
+   {
+    "drone_id": "r031-04",
+    "uss_id": "central",
+    "intent_id": "2638bc04-57f5-43f8-9fe5-73dd89cb0047",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 106,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:22.485195+00:00",
+    "commands": [
+     {
+      "type": "CHANGE_ALTITUDE",
+      "latency_ms": 9.94
+     },
+     {
+      "type": "RESUME",
+      "latency_ms": 27.33
+     }
+    ]
+   },
+   {
+    "drone_id": "r031-05",
+    "uss_id": "central",
+    "intent_id": "ecdbfd32-eced-4de5-9b5b-3eacce3f6ebf",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 106,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:22.485195+00:00",
+    "commands": [
+     {
+      "type": "CHANGE_ALTITUDE",
+      "latency_ms": 25.36
+     },
+     {
+      "type": "RESUME",
+      "latency_ms": 23.16
+     }
+    ]
+   },
+   {
+    "drone_id": "r031-06",
+    "uss_id": "central",
+    "intent_id": "0afa24ad-4546-40e5-8466-c28a46397e3d",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-07",
+    "uss_id": "central",
+    "intent_id": "8d0d296d-9519-4828-9cfc-74539684f805",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-08",
+    "uss_id": "central",
+    "intent_id": "a278967f-90d5-4299-891d-b18b70aafb89",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-09",
+    "uss_id": "central",
+    "intent_id": "ff43a758-0ece-4e1d-8e65-bc1c75a568ad",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-10",
+    "uss_id": "central",
+    "intent_id": "27252738-ce13-4077-bf1b-93fce3bf46d2",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-11",
+    "uss_id": "central",
+    "intent_id": "adb541b5-8dfe-416f-9122-00bd49e7c543",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-12",
+    "uss_id": "central",
+    "intent_id": "3e2bdb66-e7b0-446c-8e71-9e9c7af33bfc",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-13",
+    "uss_id": "central",
+    "intent_id": "311eb2a6-9e8d-4f40-b37d-51a90d760c3e",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-14",
+    "uss_id": "central",
+    "intent_id": "14f4f5e1-491c-4803-976f-10ce2c6ccda3",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-15",
+    "uss_id": "central",
+    "intent_id": "f7475aa1-042d-404d-9ae7-46efc5065e0d",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-16",
+    "uss_id": "central",
+    "intent_id": "ca61c6d7-755a-401c-9c21-c1fbbd16da37",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-17",
+    "uss_id": "central",
+    "intent_id": "f5adf146-7e9d-4f8f-8eb6-876db199579f",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-18",
+    "uss_id": "central",
+    "intent_id": "f1277f02-6195-4554-b94f-8531ec303f46",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-19",
+    "uss_id": "central",
+    "intent_id": "6a0b43ba-2595-4cb4-80c8-d974bba9c46f",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-20",
+    "uss_id": "central",
+    "intent_id": "f74c71d4-3e09-4947-b712-9328738b0e82",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-21",
+    "uss_id": "central",
+    "intent_id": "036384fa-bf1d-4b22-87bb-33ba1d7cd44f",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-22",
+    "uss_id": "central",
+    "intent_id": "e0af1357-613b-46a0-bea1-f4628c29fe9f",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-23",
+    "uss_id": "central",
+    "intent_id": "e34427e0-7dd8-4670-ae86-32beda305d6e",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-24",
+    "uss_id": "central",
+    "intent_id": "2e6d7c8c-9ce1-45bf-bbd5-10f7bc155dd0",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r031-25",
+    "uss_id": "central",
+    "intent_id": "83a80f6a-9421-4c9f-8c9a-2325806da29f",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 105,
+    "max_gap_s": 1.001,
+    "error": null,
+    "activated_at": "2026-12-08T00:55:37.484971+00:00",
+    "ended_at": "2026-12-08T00:57:21.484745+00:00",
+    "commands": []
+   }
+  ],
+  "separation": {
+   "horizontal_m": 50.0,
+   "vertical_m": 15.0,
+   "violation_ticks": 0,
+   "pairs_violated": 0,
+   "min_horizontal_m": 272.71416206277576,
+   "pairs": [
+    {
+     "a": "r031-02",
+     "b": "r031-03",
+     "min_horizontal_m": 272.71,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-15",
+     "min_horizontal_m": 295.52,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-13",
+     "min_horizontal_m": 295.65,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-18",
+     "min_horizontal_m": 295.84,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-23",
+     "b": "r031-24",
+     "min_horizontal_m": 295.86,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-20",
+     "min_horizontal_m": 295.9,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-19",
+     "b": "r031-20",
+     "min_horizontal_m": 295.97,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-06",
+     "min_horizontal_m": 296.06,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-17",
+     "min_horizontal_m": 296.2,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-22",
+     "b": "r031-23",
+     "min_horizontal_m": 296.27,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-07",
+     "min_horizontal_m": 296.27,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-02",
+     "min_horizontal_m": 296.29,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-18",
+     "b": "r031-23",
+     "min_horizontal_m": 296.31,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-16",
+     "min_horizontal_m": 296.45,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-20",
+     "b": "r031-25",
+     "min_horizontal_m": 296.46,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-05",
+     "min_horizontal_m": 296.48,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-24",
+     "b": "r031-25",
+     "min_horizontal_m": 296.5,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-08",
+     "min_horizontal_m": 296.53,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-21",
+     "b": "r031-22",
+     "min_horizontal_m": 296.54,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-14",
+     "min_horizontal_m": 296.55,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-07",
+     "min_horizontal_m": 296.6,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-19",
+     "b": "r031-24",
+     "min_horizontal_m": 296.62,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-08",
+     "min_horizontal_m": 296.64,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-04",
+     "min_horizontal_m": 296.73,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-12",
+     "min_horizontal_m": 296.73,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-14",
+     "min_horizontal_m": 296.76,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-18",
+     "min_horizontal_m": 296.78,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-12",
+     "min_horizontal_m": 296.89,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-21",
+     "min_horizontal_m": 296.94,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-17",
+     "min_horizontal_m": 296.99,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-11",
+     "min_horizontal_m": 297.05,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-13",
+     "min_horizontal_m": 297.11,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-10",
+     "min_horizontal_m": 297.16,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-18",
+     "b": "r031-19",
+     "min_horizontal_m": 297.19,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-19",
+     "min_horizontal_m": 297.2,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-09",
+     "min_horizontal_m": 297.27,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-09",
+     "min_horizontal_m": 297.42,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-22",
+     "min_horizontal_m": 297.57,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-10",
+     "min_horizontal_m": 297.76,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-15",
+     "min_horizontal_m": 297.96,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-10",
+     "min_horizontal_m": 419.88,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-14",
+     "min_horizontal_m": 420.19,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-09",
+     "min_horizontal_m": 420.23,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-18",
+     "min_horizontal_m": 420.35,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-17",
+     "min_horizontal_m": 420.35,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-20",
+     "min_horizontal_m": 420.38,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-19",
+     "b": "r031-23",
+     "min_horizontal_m": 420.44,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-17",
+     "min_horizontal_m": 420.46,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-18",
+     "b": "r031-24",
+     "min_horizontal_m": 420.51,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-11",
+     "min_horizontal_m": 420.57,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-12",
+     "min_horizontal_m": 420.61,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-13",
+     "min_horizontal_m": 420.61,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-06",
+     "min_horizontal_m": 420.68,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-15",
+     "min_horizontal_m": 420.71,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-21",
+     "min_horizontal_m": 420.86,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-19",
+     "min_horizontal_m": 420.87,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-13",
+     "min_horizontal_m": 420.9,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-08",
+     "min_horizontal_m": 420.9,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-14",
+     "min_horizontal_m": 420.9,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-23",
+     "min_horizontal_m": 420.96,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-12",
+     "min_horizontal_m": 421.06,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-16",
+     "min_horizontal_m": 421.12,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-19",
+     "b": "r031-25",
+     "min_horizontal_m": 421.16,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-22",
+     "min_horizontal_m": 421.18,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-07",
+     "min_horizontal_m": 421.35,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-19",
+     "min_horizontal_m": 421.39,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-20",
+     "b": "r031-24",
+     "min_horizontal_m": 421.4,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-18",
+     "min_horizontal_m": 421.42,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-09",
+     "min_horizontal_m": 421.44,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-18",
+     "b": "r031-22",
+     "min_horizontal_m": 421.45,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-08",
+     "min_horizontal_m": 421.52,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-07",
+     "min_horizontal_m": 421.56,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-04",
+     "min_horizontal_m": 570.73,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-18",
+     "min_horizontal_m": 594.76,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-13",
+     "min_horizontal_m": 595.06,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-21",
+     "b": "r031-23",
+     "min_horizontal_m": 595.15,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-14",
+     "min_horizontal_m": 595.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-25",
+     "min_horizontal_m": 595.41,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-09",
+     "min_horizontal_m": 595.42,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-13",
+     "min_horizontal_m": 595.6,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-22",
+     "b": "r031-24",
+     "min_horizontal_m": 595.78,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-23",
+     "b": "r031-25",
+     "min_horizontal_m": 596.07,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-20",
+     "min_horizontal_m": 596.11,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-16",
+     "min_horizontal_m": 596.16,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-05",
+     "min_horizontal_m": 596.19,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-17",
+     "min_horizontal_m": 596.27,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-12",
+     "min_horizontal_m": 596.41,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-11",
+     "min_horizontal_m": 596.51,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-15",
+     "min_horizontal_m": 596.62,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-08",
+     "min_horizontal_m": 596.62,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-22",
+     "min_horizontal_m": 596.66,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-14",
+     "min_horizontal_m": 596.72,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-24",
+     "min_horizontal_m": 596.72,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-18",
+     "b": "r031-20",
+     "min_horizontal_m": 596.78,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-18",
+     "min_horizontal_m": 596.81,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-15",
+     "min_horizontal_m": 596.87,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-10",
+     "min_horizontal_m": 596.99,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-19",
+     "min_horizontal_m": 597.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-19",
+     "min_horizontal_m": 597.27,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-21",
+     "min_horizontal_m": 597.31,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-03",
+     "min_horizontal_m": 597.35,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-23",
+     "min_horizontal_m": 597.52,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-07",
+     "min_horizontal_m": 661.12,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-06",
+     "min_horizontal_m": 662.41,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-08",
+     "min_horizontal_m": 662.55,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-14",
+     "min_horizontal_m": 665.59,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-11",
+     "min_horizontal_m": 666.09,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-18",
+     "min_horizontal_m": 666.21,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-24",
+     "min_horizontal_m": 666.28,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-18",
+     "min_horizontal_m": 666.42,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-18",
+     "min_horizontal_m": 666.6,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-13",
+     "min_horizontal_m": 666.69,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-13",
+     "min_horizontal_m": 666.71,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-17",
+     "min_horizontal_m": 666.77,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-09",
+     "min_horizontal_m": 666.77,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-20",
+     "min_horizontal_m": 666.79,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-18",
+     "b": "r031-25",
+     "min_horizontal_m": 666.99,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-10",
+     "min_horizontal_m": 666.99,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-15",
+     "min_horizontal_m": 667.02,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-12",
+     "min_horizontal_m": 667.03,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-20",
+     "b": "r031-23",
+     "min_horizontal_m": 667.04,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-14",
+     "min_horizontal_m": 667.06,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-15",
+     "min_horizontal_m": 667.08,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-20",
+     "min_horizontal_m": 667.15,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-16",
+     "min_horizontal_m": 667.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-22",
+     "min_horizontal_m": 667.22,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-23",
+     "min_horizontal_m": 667.25,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-24",
+     "min_horizontal_m": 667.29,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-12",
+     "min_horizontal_m": 667.35,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-13",
+     "min_horizontal_m": 667.35,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-19",
+     "min_horizontal_m": 667.44,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-24",
+     "min_horizontal_m": 667.44,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-25",
+     "min_horizontal_m": 667.47,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-12",
+     "min_horizontal_m": 667.48,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-23",
+     "min_horizontal_m": 667.52,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-13",
+     "min_horizontal_m": 667.54,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-11",
+     "min_horizontal_m": 667.56,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-21",
+     "min_horizontal_m": 667.56,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-14",
+     "min_horizontal_m": 667.59,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-18",
+     "b": "r031-21",
+     "min_horizontal_m": 667.63,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-22",
+     "min_horizontal_m": 667.68,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-18",
+     "min_horizontal_m": 667.74,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-17",
+     "min_horizontal_m": 667.76,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-19",
+     "min_horizontal_m": 667.96,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-17",
+     "min_horizontal_m": 668.16,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-16",
+     "min_horizontal_m": 668.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-19",
+     "b": "r031-22",
+     "min_horizontal_m": 668.19,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-08",
+     "min_horizontal_m": 668.21,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-19",
+     "min_horizontal_m": 668.46,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-23",
+     "min_horizontal_m": 668.65,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-15",
+     "min_horizontal_m": 844.15,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-18",
+     "min_horizontal_m": 844.22,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-18",
+     "min_horizontal_m": 844.25,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-23",
+     "min_horizontal_m": 844.28,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-23",
+     "min_horizontal_m": 844.29,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-13",
+     "min_horizontal_m": 844.56,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-12",
+     "min_horizontal_m": 844.62,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-19",
+     "min_horizontal_m": 844.87,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-16",
+     "min_horizontal_m": 844.97,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-21",
+     "min_horizontal_m": 845.01,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-13",
+     "b": "r031-25",
+     "min_horizontal_m": 845.03,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-11",
+     "min_horizontal_m": 845.05,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-13",
+     "min_horizontal_m": 845.05,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-14",
+     "min_horizontal_m": 845.1,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-20",
+     "min_horizontal_m": 845.12,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-24",
+     "min_horizontal_m": 845.28,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-17",
+     "min_horizontal_m": 845.32,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-22",
+     "min_horizontal_m": 845.78,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-05",
+     "min_horizontal_m": 869.02,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-10",
+     "min_horizontal_m": 894.38,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-16",
+     "min_horizontal_m": 895.7,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-14",
+     "min_horizontal_m": 895.76,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-20",
+     "min_horizontal_m": 895.87,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-22",
+     "b": "r031-25",
+     "min_horizontal_m": 895.99,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-24",
+     "min_horizontal_m": 896.15,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-18",
+     "min_horizontal_m": 896.2,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-19",
+     "min_horizontal_m": 896.22,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-21",
+     "min_horizontal_m": 896.23,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-21",
+     "b": "r031-24",
+     "min_horizontal_m": 896.52,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-19",
+     "min_horizontal_m": 896.54,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-15",
+     "min_horizontal_m": 896.69,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-25",
+     "min_horizontal_m": 896.9,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-04",
+     "min_horizontal_m": 896.93,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-09",
+     "min_horizontal_m": 896.94,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-20",
+     "min_horizontal_m": 896.97,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-17",
+     "min_horizontal_m": 896.99,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-23",
+     "min_horizontal_m": 897.13,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-22",
+     "min_horizontal_m": 897.25,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-07",
+     "min_horizontal_m": 931.92,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-06",
+     "min_horizontal_m": 933.43,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-15",
+     "min_horizontal_m": 944.0,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-17",
+     "b": "r031-25",
+     "min_horizontal_m": 944.67,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-18",
+     "min_horizontal_m": 944.75,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-11",
+     "min_horizontal_m": 944.86,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-14",
+     "min_horizontal_m": 944.91,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-21",
+     "min_horizontal_m": 945.0,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-19",
+     "min_horizontal_m": 945.03,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-20",
+     "b": "r031-22",
+     "min_horizontal_m": 945.05,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-24",
+     "min_horizontal_m": 945.05,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-17",
+     "min_horizontal_m": 945.12,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-19",
+     "b": "r031-21",
+     "min_horizontal_m": 945.13,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-12",
+     "min_horizontal_m": 945.15,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-20",
+     "min_horizontal_m": 945.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-16",
+     "min_horizontal_m": 945.26,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-24",
+     "min_horizontal_m": 945.26,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-18",
+     "min_horizontal_m": 945.27,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-09",
+     "min_horizontal_m": 945.3,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-19",
+     "min_horizontal_m": 945.31,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-23",
+     "min_horizontal_m": 945.39,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-10",
+     "min_horizontal_m": 945.44,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-22",
+     "min_horizontal_m": 945.44,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-24",
+     "min_horizontal_m": 945.45,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-17",
+     "min_horizontal_m": 945.55,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-17",
+     "min_horizontal_m": 945.66,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-23",
+     "min_horizontal_m": 945.69,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-16",
+     "min_horizontal_m": 945.69,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-25",
+     "min_horizontal_m": 945.9,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-20",
+     "min_horizontal_m": 946.06,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-19",
+     "min_horizontal_m": 946.13,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-22",
+     "min_horizontal_m": 946.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-18",
+     "min_horizontal_m": 1076.47,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-24",
+     "min_horizontal_m": 1076.88,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-12",
+     "min_horizontal_m": 1077.14,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-23",
+     "min_horizontal_m": 1077.44,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-11",
+     "min_horizontal_m": 1077.51,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-21",
+     "min_horizontal_m": 1077.75,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-08",
+     "b": "r031-25",
+     "min_horizontal_m": 1077.78,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-24",
+     "min_horizontal_m": 1077.78,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-18",
+     "min_horizontal_m": 1077.86,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-14",
+     "min_horizontal_m": 1077.91,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-12",
+     "b": "r031-25",
+     "min_horizontal_m": 1078.05,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-20",
+     "min_horizontal_m": 1078.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-23",
+     "min_horizontal_m": 1078.33,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-14",
+     "b": "r031-21",
+     "min_horizontal_m": 1078.35,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-16",
+     "min_horizontal_m": 1078.4,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-22",
+     "min_horizontal_m": 1078.41,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-22",
+     "min_horizontal_m": 1078.42,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-19",
+     "min_horizontal_m": 1078.43,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-16",
+     "min_horizontal_m": 1078.47,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-17",
+     "min_horizontal_m": 1078.64,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-20",
+     "min_horizontal_m": 1078.66,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-17",
+     "min_horizontal_m": 1078.68,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-19",
+     "min_horizontal_m": 1078.8,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-15",
+     "min_horizontal_m": 1078.81,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-10",
+     "min_horizontal_m": 1195.57,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-21",
+     "b": "r031-25",
+     "min_horizontal_m": 1195.98,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-20",
+     "min_horizontal_m": 1196.0,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-05",
+     "min_horizontal_m": 1196.21,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-23",
+     "min_horizontal_m": 1196.37,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-24",
+     "min_horizontal_m": 1196.54,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-21",
+     "min_horizontal_m": 1196.8,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-15",
+     "min_horizontal_m": 1196.93,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-22",
+     "min_horizontal_m": 1197.09,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-25",
+     "min_horizontal_m": 1197.78,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-06",
+     "min_horizontal_m": 1217.24,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-21",
+     "min_horizontal_m": 1232.72,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-15",
+     "min_horizontal_m": 1232.76,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-20",
+     "min_horizontal_m": 1232.88,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-23",
+     "min_horizontal_m": 1232.97,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-20",
+     "b": "r031-21",
+     "min_horizontal_m": 1233.06,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-22",
+     "min_horizontal_m": 1233.12,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-23",
+     "min_horizontal_m": 1233.13,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-25",
+     "min_horizontal_m": 1233.19,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-11",
+     "min_horizontal_m": 1233.33,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-24",
+     "min_horizontal_m": 1233.45,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-10",
+     "min_horizontal_m": 1233.52,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-16",
+     "b": "r031-25",
+     "min_horizontal_m": 1233.61,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-16",
+     "min_horizontal_m": 1233.8,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-22",
+     "min_horizontal_m": 1233.99,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-24",
+     "min_horizontal_m": 1234.1,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-20",
+     "min_horizontal_m": 1267.62,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-09",
+     "b": "r031-21",
+     "min_horizontal_m": 1268.23,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-22",
+     "min_horizontal_m": 1268.53,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-24",
+     "min_horizontal_m": 1269.15,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-07",
+     "b": "r031-25",
+     "min_horizontal_m": 1269.16,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-16",
+     "min_horizontal_m": 1269.33,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-19",
+     "min_horizontal_m": 1269.34,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-17",
+     "min_horizontal_m": 1270.6,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-11",
+     "min_horizontal_m": 1331.48,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-24",
+     "min_horizontal_m": 1337.02,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-21",
+     "min_horizontal_m": 1337.1,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-15",
+     "min_horizontal_m": 1337.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-03",
+     "b": "r031-25",
+     "min_horizontal_m": 1337.25,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-20",
+     "min_horizontal_m": 1337.25,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-11",
+     "b": "r031-25",
+     "min_horizontal_m": 1337.28,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-23",
+     "min_horizontal_m": 1338.17,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-16",
+     "min_horizontal_m": 1338.25,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-23",
+     "min_horizontal_m": 1338.53,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-22",
+     "min_horizontal_m": 1338.67,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-15",
+     "b": "r031-21",
+     "min_horizontal_m": 1338.88,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-24",
+     "min_horizontal_m": 1495.54,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-04",
+     "b": "r031-21",
+     "min_horizontal_m": 1496.08,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-16",
+     "min_horizontal_m": 1496.41,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-10",
+     "b": "r031-21",
+     "min_horizontal_m": 1496.65,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-20",
+     "min_horizontal_m": 1496.77,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-22",
+     "min_horizontal_m": 1496.94,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-06",
+     "b": "r031-25",
+     "min_horizontal_m": 1497.07,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-02",
+     "b": "r031-25",
+     "min_horizontal_m": 1497.23,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-01",
+     "b": "r031-25",
+     "min_horizontal_m": 1693.66,
+     "violation_ticks": 0
+    },
+    {
+     "a": "r031-05",
+     "b": "r031-21",
+     "min_horizontal_m": 1694.29,
+     "violation_ticks": 0
+    }
+   ]
+  },
+  "kafka": {
+   "delivered": 2629,
+   "failed": 0
+  }
+ },
+ "killed": null,
+ "tactical": {
+  "alerts_by_type": {
+   "PREDICTED_CONFLICT": 13,
+   "CONFLICT_CLEARED": 13
+  },
+  "commands_by_type": {
+   "CHANGE_ALTITUDE": 4,
+   "RESUME": 4
+  },
+  "commanded_drones": [
+   "r031-01",
+   "r031-03",
+   "r031-04",
+   "r031-05"
+  ],
+  "detection_latency_ms": {
+   "count": 13,
+   "mean": 75.6674,
+   "p50": 76.1179,
+   "p95": 87.1294,
+   "p99": 87.1294,
+   "max": 87.1294
+  }
+ },
+ "alerts": [
+  {
+   "id": "5e10def5-5d16-41a1-b01a-c07f940093bc",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-14",
+   "intentId": "14f4f5e1-491c-4803-976f-10ce2c6ccda3",
+   "otherDroneId": "r031-13",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:22.484Z",
+   "detectedAt": "2026-12-08T00:56:22.556460900Z",
+   "detectionLatencyMs": 71.4609
+  },
+  {
+   "id": "f38ee3bf-3eae-4d09-864d-0a0cadc8060a",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-15",
+   "intentId": "f7475aa1-042d-404d-9ae7-46efc5065e0d",
+   "otherDroneId": "r031-14",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:22.484Z",
+   "detectedAt": "2026-12-08T00:56:22.561455600Z",
+   "detectionLatencyMs": 76.4556
+  },
+  {
+   "id": "e06e73fc-bec7-4d47-a382-ed1c97b57fcd",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-22",
+   "intentId": "e0af1357-613b-46a0-bea1-f4628c29fe9f",
+   "otherDroneId": "r031-21",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:22.484Z",
+   "detectedAt": "2026-12-08T00:56:22.570467900Z",
+   "detectionLatencyMs": 84.4679
+  },
+  {
+   "id": "d0e8e0bd-60d8-4c73-9541-66d24baf4547",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-01",
+   "intentId": "5f81d3e0-88f1-4305-8cc4-390c1bf8abaa",
+   "otherDroneId": "r031-06",
+   "detail": "loss of separation in 25 s",
+   "reportAt": "2026-12-08T00:56:23.484Z",
+   "detectedAt": "2026-12-08T00:56:23.553571400Z",
+   "detectionLatencyMs": 69.5714
+  },
+  {
+   "id": "d1589caf-7a30-43d6-8140-c9df5d93da66",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-03",
+   "intentId": "f8da3407-89cf-465f-a85c-f15bb727dc8d",
+   "otherDroneId": "r031-08",
+   "detail": "loss of separation in 26 s",
+   "reportAt": "2026-12-08T00:56:23.484Z",
+   "detectedAt": "2026-12-08T00:56:23.561117900Z",
+   "detectionLatencyMs": 76.1179
+  },
+  {
+   "id": "16e854f0-f681-44be-a9ed-50f8c400114c",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-14",
+   "intentId": "14f4f5e1-491c-4803-976f-10ce2c6ccda3",
+   "otherDroneId": "r031-13",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:23.484Z",
+   "detectedAt": "2026-12-08T00:56:23.603387300Z",
+   "detectionLatencyMs": 117.3873
+  },
+  {
+   "id": "8c8da990-5854-4672-b8a6-85426e733cc5",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-15",
+   "intentId": "f7475aa1-042d-404d-9ae7-46efc5065e0d",
+   "otherDroneId": "r031-14",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:23.484Z",
+   "detectedAt": "2026-12-08T00:56:23.606386800Z",
+   "detectionLatencyMs": 119.3868
+  },
+  {
+   "id": "12592c24-3406-4856-9609-52457715900f",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-05",
+   "intentId": "ecdbfd32-eced-4de5-9b5b-3eacce3f6ebf",
+   "otherDroneId": "r031-10",
+   "detail": "loss of separation in 26 s",
+   "reportAt": "2026-12-08T00:56:23.484Z",
+   "detectedAt": "2026-12-08T00:56:23.572129400Z",
+   "detectionLatencyMs": 87.1294
+  },
+  {
+   "id": "4e81c932-27ed-4dfc-96bb-d3e6a0ae7cb8",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-04",
+   "intentId": "2638bc04-57f5-43f8-9fe5-73dd89cb0047",
+   "otherDroneId": "r031-09",
+   "detail": "loss of separation in 26 s",
+   "reportAt": "2026-12-08T00:56:23.484Z",
+   "detectedAt": "2026-12-08T00:56:23.567127100Z",
+   "detectionLatencyMs": 82.1271
+  },
+  {
+   "id": "00bba6fb-de29-4682-9d3c-f0ef721e8924",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-22",
+   "intentId": "e0af1357-613b-46a0-bea1-f4628c29fe9f",
+   "otherDroneId": "r031-21",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:23.484Z",
+   "detectedAt": "2026-12-08T00:56:23.611386800Z",
+   "detectionLatencyMs": 124.3868
+  },
+  {
+   "id": "2a0c6d04-9acb-4a2d-a39e-bffbb55628bc",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-01",
+   "intentId": "5f81d3e0-88f1-4305-8cc4-390c1bf8abaa",
+   "otherDroneId": "r031-06",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:24.484Z",
+   "detectedAt": "2026-12-08T00:56:24.595693100Z",
+   "detectionLatencyMs": 110.6931
+  },
+  {
+   "id": "38b80087-5f2e-4d33-b7d0-fb0b70ca9e4b",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-03",
+   "intentId": "f8da3407-89cf-465f-a85c-f15bb727dc8d",
+   "otherDroneId": "r031-08",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:24.484Z",
+   "detectedAt": "2026-12-08T00:56:24.599691500Z",
+   "detectionLatencyMs": 114.6915
+  },
+  {
+   "id": "3d921541-81cc-4319-8e15-713ee1431722",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-05",
+   "intentId": "ecdbfd32-eced-4de5-9b5b-3eacce3f6ebf",
+   "otherDroneId": "r031-10",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:24.484Z",
+   "detectedAt": "2026-12-08T00:56:24.606212300Z",
+   "detectionLatencyMs": 120.2123
+  },
+  {
+   "id": "de8dd4e0-1da3-4631-9783-28e84a2f5975",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-04",
+   "intentId": "2638bc04-57f5-43f8-9fe5-73dd89cb0047",
+   "otherDroneId": "r031-09",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:24.484Z",
+   "detectedAt": "2026-12-08T00:56:24.603210700Z",
+   "detectionLatencyMs": 118.2107
+  },
+  {
+   "id": "492a48b2-fb42-4bf4-a7f5-694a99ce4815",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-14",
+   "intentId": "14f4f5e1-491c-4803-976f-10ce2c6ccda3",
+   "otherDroneId": "r031-09",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:34.485Z",
+   "detectedAt": "2026-12-08T00:56:34.548642Z",
+   "detectionLatencyMs": 61.642
+  },
+  {
+   "id": "2cb81e01-57b5-4c4b-986c-f3f6ef2968bb",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-21",
+   "intentId": "036384fa-bf1d-4b22-87bb-33ba1d7cd44f",
+   "otherDroneId": "r031-16",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:34.485Z",
+   "detectedAt": "2026-12-08T00:56:34.557676100Z",
+   "detectionLatencyMs": 69.6761
+  },
+  {
+   "id": "5054ec70-e42b-4560-9af2-571029457bdc",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-15",
+   "intentId": "f7475aa1-042d-404d-9ae7-46efc5065e0d",
+   "otherDroneId": "r031-10",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:34.485Z",
+   "detectedAt": "2026-12-08T00:56:34.553158700Z",
+   "detectionLatencyMs": 66.1587
+  },
+  {
+   "id": "fcf047aa-417d-480b-b885-0106c9baaaed",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-22",
+   "intentId": "e0af1357-613b-46a0-bea1-f4628c29fe9f",
+   "otherDroneId": "r031-17",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:34.485Z",
+   "detectedAt": "2026-12-08T00:56:34.562429900Z",
+   "detectionLatencyMs": 74.4299
+  },
+  {
+   "id": "3d5200c7-31af-4189-8042-fb3158468817",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-23",
+   "intentId": "e34427e0-7dd8-4670-ae86-32beda305d6e",
+   "otherDroneId": "r031-18",
+   "detail": "loss of separation in 29 s",
+   "reportAt": "2026-12-08T00:56:34.485Z",
+   "detectedAt": "2026-12-08T00:56:34.568691Z",
+   "detectionLatencyMs": 80.691
+  },
+  {
+   "id": "d220e53f-8f07-42f1-bbf6-bff4b9551bf7",
+   "type": "PREDICTED_CONFLICT",
+   "ussId": "central",
+   "droneId": "r031-07",
+   "intentId": "8d0d296d-9519-4828-9cfc-74539684f805",
+   "otherDroneId": "r031-06",
+   "detail": "loss of separation in 26 s",
+   "reportAt": "2026-12-08T00:56:35.485Z",
+   "detectedAt": "2026-12-08T00:56:35.569748300Z",
+   "detectionLatencyMs": 83.7483
+  },
+  {
+   "id": "7c7e0b82-58ca-40b5-a1f9-f472014b40bf",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-14",
+   "intentId": "14f4f5e1-491c-4803-976f-10ce2c6ccda3",
+   "otherDroneId": "r031-09",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:35.485Z",
+   "detectedAt": "2026-12-08T00:56:35.593382200Z",
+   "detectionLatencyMs": 107.3822
+  },
+  {
+   "id": "5cb12a5a-8979-4bd7-bd25-7bd725cc174e",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-15",
+   "intentId": "f7475aa1-042d-404d-9ae7-46efc5065e0d",
+   "otherDroneId": "r031-10",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:35.485Z",
+   "detectedAt": "2026-12-08T00:56:35.597383200Z",
+   "detectionLatencyMs": 111.3832
+  },
+  {
+   "id": "bf2989bc-bc91-4ceb-a516-bfc60eea45da",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-22",
+   "intentId": "e0af1357-613b-46a0-bea1-f4628c29fe9f",
+   "otherDroneId": "r031-17",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:35.485Z",
+   "detectedAt": "2026-12-08T00:56:35.604256600Z",
+   "detectionLatencyMs": 117.2566
+  },
+  {
+   "id": "428da723-ca81-47b8-b98b-9368ad5566c7",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-21",
+   "intentId": "036384fa-bf1d-4b22-87bb-33ba1d7cd44f",
+   "otherDroneId": "r031-16",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:35.485Z",
+   "detectedAt": "2026-12-08T00:56:35.600382500Z",
+   "detectionLatencyMs": 113.3825
+  },
+  {
+   "id": "da8a29c7-a41d-490b-8ede-f538902ef1d9",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-23",
+   "intentId": "e34427e0-7dd8-4670-ae86-32beda305d6e",
+   "otherDroneId": "r031-18",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:35.485Z",
+   "detectedAt": "2026-12-08T00:56:35.608265500Z",
+   "detectionLatencyMs": 121.2655
+  },
+  {
+   "id": "4e962fda-95d2-4476-b70f-561faa003978",
+   "type": "CONFLICT_CLEARED",
+   "ussId": "central",
+   "droneId": "r031-07",
+   "intentId": "8d0d296d-9519-4828-9cfc-74539684f805",
+   "otherDroneId": "r031-06",
+   "detail": "",
+   "reportAt": "2026-12-08T00:56:36.485Z",
+   "detectedAt": "2026-12-08T00:56:36.599074700Z",
+   "detectionLatencyMs": 113.0747
+  }
+ ],
+ "commands": [
+  {
+   "id": "b1742073-d01b-438d-87d5-9ceb3714345d",
+   "type": "CHANGE_ALTITUDE",
+   "ussId": "central",
+   "droneId": "r031-01",
+   "targetAltM": 97.0,
+   "reason": "predicted loss of separation with r031-06 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields",
+   "conflictWith": "r031-06",
+   "issuedAt": "2026-12-08T00:56:23.553571400Z"
+  },
+  {
+   "id": "705e4dd0-25ff-4719-b3f0-c61d439337db",
+   "type": "CHANGE_ALTITUDE",
+   "ussId": "central",
+   "droneId": "r031-03",
+   "targetAltM": 97.0,
+   "reason": "predicted loss of separation with r031-08 in 26 s (now 292 m horizontal, 0 m vertical); lower id yields",
+   "conflictWith": "r031-08",
+   "issuedAt": "2026-12-08T00:56:23.561117900Z"
+  },
+  {
+   "id": "ff0d13c9-a0b2-4215-ad36-fc032aa7341d",
+   "type": "CHANGE_ALTITUDE",
+   "ussId": "central",
+   "droneId": "r031-04",
+   "targetAltM": 97.0,
+   "reason": "predicted loss of separation with r031-09 in 26 s (now 289 m horizontal, 0 m vertical); lower id yields",
+   "conflictWith": "r031-09",
+   "issuedAt": "2026-12-08T00:56:23.567127100Z"
+  },
+  {
+   "id": "4c6b07aa-e1c6-4d5b-ade7-c6f6b0013495",
+   "type": "CHANGE_ALTITUDE",
+   "ussId": "central",
+   "droneId": "r031-05",
+   "targetAltM": 97.0,
+   "reason": "predicted loss of separation with r031-10 in 26 s (now 290 m horizontal, 0 m vertical); lower id yields",
+   "conflictWith": "r031-10",
+   "issuedAt": "2026-12-08T00:56:23.572129400Z"
+  },
+  {
+   "id": "291ea9db-87db-441b-b46b-4965cc7369bc",
+   "type": "RESUME",
+   "ussId": "central",
+   "droneId": "r031-01",
+   "targetAltM": null,
+   "reason": "encounter with r031-06 resolved",
+   "conflictWith": "r031-06",
+   "issuedAt": "2026-12-08T00:56:33.602317200Z"
+  },
+  {
+   "id": "8cca4efd-1892-496d-beb2-d572606ae75d",
+   "type": "RESUME",
+   "ussId": "central",
+   "droneId": "r031-03",
+   "targetAltM": null,
+   "reason": "encounter with r031-08 resolved",
+   "conflictWith": "r031-08",
+   "issuedAt": "2026-12-08T00:56:33.605295400Z"
+  },
+  {
+   "id": "249f56d3-0d78-4fd1-abda-54133b39bad2",
+   "type": "RESUME",
+   "ussId": "central",
+   "droneId": "r031-04",
+   "targetAltM": null,
+   "reason": "encounter with r031-09 resolved",
+   "conflictWith": "r031-09",
+   "issuedAt": "2026-12-08T00:56:33.608297500Z"
+  },
+  {
+   "id": "2334b7d6-8062-4523-bb6c-e86118433e6c",
+   "type": "RESUME",
+   "ussId": "central",
+   "droneId": "r031-05",
+   "targetAltM": null,
+   "reason": "encounter with r031-10 resolved",
+   "conflictWith": "r031-10",
+   "issuedAt": "2026-12-08T00:56:33.612296200Z"
+  }
+ ],
+ "services": {
+  "scrape_failed": [],
+  "uss": {
+   "central": {
+    "consume_latency_ms": {
+     "count": 2629,
+     "mean": 101.0850276150626,
+     "p50": 101.45212765957447,
+     "p95": 145.31280991735537,
+     "p99": 167.26421875
+    },
+    "tactical_processing_ms": {
+     "count": 2629,
+     "mean": 3.2872159376188663,
+     "p50": 3.057773630718954,
+     "p95": 5.445581772006472,
+     "p99": 7.16272662318182
+    },
+    "detection_latency_ms": {
+     "count": 26,
+     "mean": 95.86113076923081,
+     "p50": 106.0,
+     "p95": 124.9,
+     "p99": 126.58
+    },
+    "plan_ms": {
+     "count": 25,
+     "mean": 50.34222800000001,
+     "p50": 47.5354435,
+     "p95": 83.88607975,
+     "p99": 88.36000394999999
+    },
+    "telemetry_consumed": 2629.0,
+    "telemetry_consumed_own": 2629.0,
+    "notifications_sent": 0.0,
+    "notifications_failed": 0.0,
+    "subscription_calls": 125.0,
+    "http_requests": 105.0,
+    "notifications_received": 0
+   }
+  },
+  "uss_all": {
+   "consume_latency_ms": {
+    "count": 2629,
+    "mean": 101.0850276150626,
+    "p50": 101.45212765957447,
+    "p95": 145.31280991735537,
+    "p99": 167.26421875
+   },
+   "tactical_processing_ms": {
+    "count": 2629,
+    "mean": 3.2872159376188663,
+    "p50": 3.057773630718954,
+    "p95": 5.445581772006472,
+    "p99": 7.16272662318182
+   },
+   "plan_ms": {
+    "count": 25,
+    "mean": 50.34222800000001,
+    "p50": 47.5354435,
+    "p95": 83.88607975,
+    "p99": 88.36000394999999
+   },
+   "telemetry_consumed": 2629.0,
+   "telemetry_consumed_own": 2629.0,
+   "notifications_sent": 0.0,
+   "subscription_calls": 125.0
+  },
+  "discovery": {
+   "register_ms": {
+    "count": 25,
+    "mean": 39.19257999999999,
+    "p50": 37.149548499999995,
+    "p95": 75.497471875,
+    "p99": 86.682282375
+   },
+   "http_requests": 305.0
+  },
+  "ingester": {
+   "ingest_latency_ms": {
+    "count": 2629,
+    "mean": 76.20550817802543,
+    "p50": 75.98781388478582,
+    "p95": 97.83142540620383,
+    "p99": 99.77307976366322
+   },
+   "reports": 2629.0
+  }
+ },
+ "cpu_s": {
+  "discovery": 3.062,
+  "ingester": 1.703,
+  "central": 11.359
+ },
+ "rss_mb": {
+  "discovery": 245.08984375,
+  "ingester": 24.765625,
+  "central": 320.10546875
+ },
+ "oracle": {
+  "accepted": 25,
+  "double_bookings": []
+ },
+ "host_stall": false
+}

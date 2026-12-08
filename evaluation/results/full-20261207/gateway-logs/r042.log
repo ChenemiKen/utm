@@ -1,0 +1,23 @@
+01:16:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:16:19 INFO  utm_gateway.scenario: r042-01 via http://localhost:8082: ACCEPTED 
+01:16:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:16:19 INFO  utm_gateway.scenario: r042-02 via http://localhost:8082: ACCEPTED 
+2/2 plans accepted; flying them (time scale x1.0)
+r042-01 will stray into r042-02's volume 40-100 s after take-off
+01:16:19 INFO  utm_gateway.metrics: metrics on :9102/metrics
+01:16:39 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/ae0d51c7-5ec7-49fc-9fb9-a1a76e82177b/activate "HTTP/1.1 200 "
+01:16:39 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a4318700-c2e7-4044-a896-2b4270866228/activate "HTTP/1.1 200 "
+01:16:40 INFO  utm_gateway.gateway: r042-01 [ae0d51c7]: activated at 01:16:40
+01:16:40 INFO  utm_gateway.gateway: r042-02 [a4318700]: activated at 01:16:40
+01:17:19 INFO  utm_gateway: r042-01: FAULT injected, straying off its plan
+01:19:08 WARNING utm_gateway.gateway: r042-01: landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it
+01:19:08 INFO  utm_gateway.gateway: r042-01 [ae0d51c7]: landed and ended at 01:18:55
+01:19:08 WARNING utm_gateway.gateway: r042-02: landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it
+01:19:08 INFO  utm_gateway.gateway: r042-02 [a4318700]: landed and ended at 01:18:55
+drone      uss    intent    state     reports  max gap cmds  note
+r042-01    central ae0d51c7  FINISHED      136     1.0s    0  landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it
+r042-02    central a4318700  FINISHED      136     1.0s    0  landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  r042-01 / r042-02: closest 58 m at <15 m vertical
+kafka: 272 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r042.gateway.json

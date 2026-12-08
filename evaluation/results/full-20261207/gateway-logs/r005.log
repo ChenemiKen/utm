@@ -1,0 +1,21 @@
+23:43:41 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:43:41 INFO  utm_gateway.scenario: r005-01 via http://localhost:8082: ACCEPTED 
+1/1 plans accepted; flying them (time scale x1.0)
+r005-intruder (unmanaged) enters head-on 40 s after take-off
+23:43:41 INFO  utm_gateway.metrics: metrics on :9102/metrics
+23:44:02 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4f9ac77d-2671-4d55-902f-ef4b4702894d/activate "HTTP/1.1 200 "
+23:44:03 INFO  utm_gateway.gateway: r005-01 [4f9ac77d]: activated at 23:44:03
+23:44:42 INFO  utm_gateway.gateway: r005-intruder [unmanaged]: unmanaged flight started at 23:44:42
+23:44:56 INFO  utm_gateway.gateway: r005-01 [4f9ac77d]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r005-intruder in 15 s (now 381 m horizontal, 0 m vertical); unmanaged traffic
+23:45:43 INFO  utm_gateway.gateway: r005-01 [4f9ac77d]: command RESUME: encounter with r005-intruder resolved
+23:46:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4f9ac77d-2671-4d55-902f-ef4b4702894d/end "HTTP/1.1 200 "
+23:46:19 INFO  utm_gateway.gateway: r005-01 [4f9ac77d]: landed and ended at 23:46:18
+23:46:22 INFO  utm_gateway.gateway: r005-intruder [unmanaged]: left the area at 23:46:22
+drone      uss    intent    state     reports  max gap cmds  note
+r005-01    uss-a  4f9ac77d  FINISHED      136     1.3s    2  
+r005-intruder none   unmanaged FINISHED      101     1.3s    0  
+command latency (USS issue -> drone): median 32 ms, max 32 ms
+separation (H 50 m / V 15 m): 4 violation tick(s) across 1 pair(s)
+  r005-01 / r005-intruder: closest 11 m at <15 m vertical, VIOLATED for 4 tick(s)
+kafka: 237 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r005.gateway.json

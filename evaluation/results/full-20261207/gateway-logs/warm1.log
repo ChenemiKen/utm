@@ -1,0 +1,38 @@
+23:31:08 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:31:08 INFO  utm_gateway.scenario: warm1-01 via http://localhost:8082: ACCEPTED 
+23:31:09 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:31:09 INFO  utm_gateway.scenario: warm1-02 via http://localhost:8083: ACCEPTED 
+23:31:09 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:31:09 INFO  utm_gateway.scenario: warm1-03 via http://localhost:8082: ACCEPTED 
+23:31:09 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:31:09 INFO  utm_gateway.scenario: warm1-04 via http://localhost:8083: ACCEPTED 
+4/4 plans accepted; flying them (time scale x1.0)
+23:31:15 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/477c5560-01fc-4c44-a70d-bb85dc229db7/activate "HTTP/1.1 200 "
+23:31:15 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/2d943793-677a-4c65-9458-338e039cef1e/activate "HTTP/1.1 200 "
+23:31:15 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/769a30ca-cb70-4a0c-b0ac-205afefe40bb/activate "HTTP/1.1 200 "
+23:31:15 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/8a2492ec-249b-4d8f-a3ba-d10d6da8b1fc/activate "HTTP/1.1 200 "
+23:31:16 INFO  utm_gateway.gateway: warm1-01 [769a30ca]: activated at 23:31:16
+23:31:16 INFO  utm_gateway.gateway: warm1-02 [477c5560]: activated at 23:31:16
+23:31:16 INFO  utm_gateway.gateway: warm1-03 [2d943793]: activated at 23:31:16
+23:31:16 INFO  utm_gateway.gateway: warm1-04 [8a2492ec]: activated at 23:31:16
+23:31:46 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/8a2492ec-249b-4d8f-a3ba-d10d6da8b1fc/end "HTTP/1.1 200 "
+23:31:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/769a30ca-cb70-4a0c-b0ac-205afefe40bb/end "HTTP/1.1 200 "
+23:31:46 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/477c5560-01fc-4c44-a70d-bb85dc229db7/end "HTTP/1.1 200 "
+23:31:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/2d943793-677a-4c65-9458-338e039cef1e/end "HTTP/1.1 200 "
+23:31:47 INFO  utm_gateway.gateway: warm1-01 [769a30ca]: landed and ended at 23:31:46
+23:31:47 INFO  utm_gateway.gateway: warm1-02 [477c5560]: landed and ended at 23:31:46
+23:31:47 INFO  utm_gateway.gateway: warm1-03 [2d943793]: landed and ended at 23:31:46
+23:31:47 INFO  utm_gateway.gateway: warm1-04 [8a2492ec]: landed and ended at 23:31:46
+drone      uss    intent    state     reports  max gap cmds  note
+warm1-01   uss-a  769a30ca  FINISHED       31     1.0s    0  
+warm1-02   uss-b  477c5560  FINISHED       31     1.0s    0  
+warm1-03   uss-a  2d943793  FINISHED       31     1.0s    0  
+warm1-04   uss-b  8a2492ec  FINISHED       31     1.0s    0  
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  warm1-03 / warm1-04: closest 300 m at <15 m vertical
+  warm1-01 / warm1-03: closest 300 m at <15 m vertical
+  warm1-02 / warm1-04: closest 300 m at <15 m vertical
+  warm1-01 / warm1-02: closest 300 m at <15 m vertical
+  warm1-01 / warm1-04: closest 424 m at <15 m vertical
+  warm1-02 / warm1-03: closest 424 m at <15 m vertical
+kafka: 124 delivered, 0 failed

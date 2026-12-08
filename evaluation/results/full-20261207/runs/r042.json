@@ -1,0 +1,281 @@
+{
+ "id": "r042",
+ "config": "fault/central/kill-central",
+ "spec": {
+  "suite": "fault",
+  "variant": "central/kill-central",
+  "topology": "central",
+  "avoidance": true,
+  "layout": "deviate",
+  "drones": 2,
+  "repeat": 0,
+  "duration_s": 150.0,
+  "lead_s": 20.0,
+  "fault_at_s": 40.0,
+  "fault_for_s": 60.0,
+  "noise_m": 1.0,
+  "origin": null,
+  "book_concurrency": 1,
+  "max_alternatives": 1,
+  "book_only": false,
+  "kill": "all",
+  "kill_after_s": 20.0
+ },
+ "nodes": [
+  "central"
+ ],
+ "wall": {
+  "start": "2026-12-08T01:16:18.406043+00:00",
+  "end": "2026-12-08T01:19:11.417170+00:00",
+  "duration_s": 173.011127
+ },
+ "gateway_exit": 1,
+ "gateway": {
+  "args": {
+   "verbose": false,
+   "cmd": "scenario",
+   "drones": 2,
+   "uss": [
+    "http://localhost:8082"
+   ],
+   "layout": "deviate",
+   "fault_at": 40.0,
+   "fault_for": 60.0,
+   "duration": 150.0,
+   "lead": 20.0,
+   "no_alternatives": false,
+   "origin": null,
+   "prefix": "r042",
+   "book_concurrency": 1,
+   "max_alternatives": 1,
+   "book_only": false,
+   "result_json": "C:\\Users\\chenemiken\\Documents\\code\\utm-dissertation\\evaluation\\results\\full-20261207\\runs\\r042.gateway.json",
+   "kafka": "localhost:9092",
+   "rate": 1.0,
+   "time_scale": 1.0,
+   "fast_forward": false,
+   "speed": 10.0,
+   "noise": 1.0,
+   "seed": 1000,
+   "dry_run": false,
+   "metrics_port": 9102
+  },
+  "started_at": "2026-12-08T01:16:18.888199+00:00",
+  "booking_wall_s": 0.157,
+  "bookings": [
+   {
+    "drone_id": "r042-01",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     62.39
+    ],
+    "intent": {
+     "id": "ae0d51c7-5ec7-49fc-9fb9-a1a76e82177b",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.49,
+        "lon": -0.14
+       },
+       {
+        "lat": 51.49,
+        "lon": -0.13783349
+       },
+       {
+        "lat": 51.49134898,
+        "lon": -0.13783349
+       },
+       {
+        "lat": 51.49134898,
+        "lon": -0.14
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T01:16:39.000Z",
+      "timeEnd": "2026-12-08T01:19:09.000Z"
+     }
+    }
+   },
+   {
+    "drone_id": "r042-02",
+    "uss_url": "http://localhost:8082",
+    "uss_id": "central",
+    "outcome": "ACCEPTED",
+    "plan_ms": [
+     15.91
+    ],
+    "intent": {
+     "id": "a4318700-c2e7-4044-a896-2b4270866228",
+     "state": "ACCEPTED",
+     "volume": {
+      "footprint": [
+       {
+        "lat": 51.49,
+        "lon": -0.13566698
+       },
+       {
+        "lat": 51.49,
+        "lon": -0.13350047
+       },
+       {
+        "lat": 51.49134898,
+        "lon": -0.13350047
+       },
+       {
+        "lat": 51.49134898,
+        "lon": -0.13566698
+       }
+      ],
+      "altMinM": 50.0,
+      "altMaxM": 100.0,
+      "timeStart": "2026-12-08T01:16:39.000Z",
+      "timeEnd": "2026-12-08T01:19:09.000Z"
+     }
+    }
+   }
+  ],
+  "finished_at": "2026-12-08T01:19:09.324921+00:00",
+  "tick_overruns": 0,
+  "flights": [
+   {
+    "drone_id": "r042-01",
+    "uss_id": "central",
+    "intent_id": "ae0d51c7-5ec7-49fc-9fb9-a1a76e82177b",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 136,
+    "max_gap_s": 1.001,
+    "error": "landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it",
+    "activated_at": "2026-12-08T01:16:40.318138+00:00",
+    "ended_at": "2026-12-08T01:18:55.317867+00:00",
+    "commands": []
+   },
+   {
+    "drone_id": "r042-02",
+    "uss_id": "central",
+    "intent_id": "a4318700-c2e7-4044-a896-2b4270866228",
+    "managed": true,
+    "state": "FINISHED",
+    "published": 136,
+    "max_gap_s": 1.001,
+    "error": "landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it",
+    "activated_at": "2026-12-08T01:16:40.318138+00:00",
+    "ended_at": "2026-12-08T01:18:55.317867+00:00",
+    "commands": []
+   }
+  ],
+  "separation": {
+   "horizontal_m": 50.0,
+   "vertical_m": 15.0,
+   "violation_ticks": 0,
+   "pairs_violated": 0,
+   "min_horizontal_m": 58.382251070347884,
+   "pairs": [
+    {
+     "a": "r042-01",
+     "b": "r042-02",
+     "min_horizontal_m": 58.38,
+     "violation_ticks": 0
+    }
+   ]
+  },
+  "kafka": {
+   "delivered": 272,
+   "failed": 0
+  }
+ },
+ "killed": {
+  "uss_id": "central",
+  "after_s": 20.0,
+  "at": "2026-12-08T01:17:00.324751+00:00"
+ },
+ "tactical": {
+  "alerts_by_type": {},
+  "commands_by_type": {},
+  "commanded_drones": [],
+  "detection_latency_ms": {
+   "count": 0,
+   "mean": null,
+   "p50": null,
+   "p95": null,
+   "p99": null,
+   "max": null
+  }
+ },
+ "alerts": [],
+ "commands": [],
+ "services": {
+  "scrape_failed": [
+   "central"
+  ],
+  "uss": {
+   "central": null
+  },
+  "uss_all": {
+   "consume_latency_ms": {
+    "count": 0,
+    "mean": null,
+    "p50": null,
+    "p95": null,
+    "p99": null
+   },
+   "tactical_processing_ms": {
+    "count": 0,
+    "mean": null,
+    "p50": null,
+    "p95": null,
+    "p99": null
+   },
+   "plan_ms": {
+    "count": 0,
+    "mean": null,
+    "p50": null,
+    "p95": null,
+    "p99": null
+   },
+   "telemetry_consumed": 0,
+   "telemetry_consumed_own": 0,
+   "notifications_sent": 0,
+   "subscription_calls": 0
+  },
+  "discovery": {
+   "register_ms": {
+    "count": 2,
+    "mean": 9.657550000000015,
+    "p50": 6.990506,
+    "p95": 13.841200899999999,
+    "p99": 13.95304898
+   },
+   "http_requests": 50.0
+  },
+  "ingester": {
+   "ingest_latency_ms": {
+    "count": 272,
+    "mean": 75.93237867648371,
+    "p50": 70.65217391304347,
+    "p95": 97.05607476635514,
+    "p99": 99.59813084112149
+   },
+   "reports": 272.0
+  }
+ },
+ "cpu_s": {
+  "discovery": 2.281,
+  "ingester": 1.359,
+  "central": null
+ },
+ "rss_mb": {
+  "discovery": 248.70703125,
+  "ingester": 25.30859375,
+  "central": null
+ },
+ "oracle": {
+  "accepted": 2,
+  "double_bookings": []
+ },
+ "host_stall": false
+}

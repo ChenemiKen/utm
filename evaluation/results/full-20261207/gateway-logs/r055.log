@@ -1,0 +1,23 @@
+01:59:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:59:49 INFO  utm_gateway.scenario: r055-01 via http://localhost:8082: ACCEPTED 
+01:59:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:59:49 INFO  utm_gateway.scenario: r055-02 via http://localhost:8082: ACCEPTED 
+2/2 plans accepted; flying them (time scale x1.0)
+r055-01 will stray into r055-02's volume 40-100 s after take-off
+01:59:49 INFO  utm_gateway.metrics: metrics on :9102/metrics
+02:00:10 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/861b1278-f2ba-4f16-a82e-a53d30c32696/activate "HTTP/1.1 200 "
+02:00:10 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/2451649e-d5e3-49b2-9b80-fb4911b5807a/activate "HTTP/1.1 200 "
+02:00:11 INFO  utm_gateway.gateway: r055-01 [2451649e]: activated at 02:00:11
+02:00:11 INFO  utm_gateway.gateway: r055-02 [861b1278]: activated at 02:00:11
+02:00:50 INFO  utm_gateway: r055-01: FAULT injected, straying off its plan
+02:02:25 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/861b1278-f2ba-4f16-a82e-a53d30c32696/end "HTTP/1.1 200 "
+02:02:26 INFO  utm_gateway.gateway: r055-02 [861b1278]: landed and ended at 02:02:25
+02:02:26 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/2451649e-d5e3-49b2-9b80-fb4911b5807a/end "HTTP/1.1 200 "
+02:02:27 INFO  utm_gateway.gateway: r055-01 [2451649e]: landed and ended at 02:02:26
+drone      uss    intent    state     reports  max gap cmds  note
+r055-01    central 2451649e  FINISHED      136     1.0s    0  
+r055-02    central 861b1278  FINISHED      135     1.0s    0  
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  r055-01 / r055-02: closest 50 m at <15 m vertical
+kafka: 271 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r055.gateway.json

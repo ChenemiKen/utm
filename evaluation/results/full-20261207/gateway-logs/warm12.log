@@ -1,0 +1,70 @@
+02:03:41 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+02:03:41 INFO  utm_gateway.scenario: warm12-01 via http://localhost:8082: ACCEPTED 
+02:03:42 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+02:03:42 INFO  utm_gateway.scenario: warm12-02 via http://localhost:8083: ACCEPTED 
+02:03:42 INFO  httpx: HTTP Request: POST http://localhost:8084/v1/operations "HTTP/1.1 201 "
+02:03:42 INFO  utm_gateway.scenario: warm12-03 via http://localhost:8084: ACCEPTED 
+02:03:43 INFO  httpx: HTTP Request: POST http://localhost:8085/v1/operations "HTTP/1.1 201 "
+02:03:43 INFO  utm_gateway.scenario: warm12-04 via http://localhost:8085: ACCEPTED 
+02:03:43 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+02:03:43 INFO  utm_gateway.scenario: warm12-05 via http://localhost:8082: ACCEPTED 
+02:03:43 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+02:03:43 INFO  utm_gateway.scenario: warm12-06 via http://localhost:8083: ACCEPTED 
+02:03:43 INFO  httpx: HTTP Request: POST http://localhost:8084/v1/operations "HTTP/1.1 201 "
+02:03:43 INFO  utm_gateway.scenario: warm12-07 via http://localhost:8084: ACCEPTED 
+02:03:43 INFO  httpx: HTTP Request: POST http://localhost:8085/v1/operations "HTTP/1.1 201 "
+02:03:43 INFO  utm_gateway.scenario: warm12-08 via http://localhost:8085: ACCEPTED 
+8/8 plans accepted; flying them (time scale x1.0)
+02:03:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/ba0055e9-d6ef-4650-8344-6b7bdb35c5c7/activate "HTTP/1.1 200 "
+02:03:49 INFO  httpx: HTTP Request: POST http://localhost:8085/v1/operations/86161e5e-9643-4604-b4d1-61d4008d0218/activate "HTTP/1.1 200 "
+02:03:49 INFO  httpx: HTTP Request: POST http://localhost:8084/v1/operations/74a12b49-4fe3-4c14-886e-297b104bf4ac/activate "HTTP/1.1 200 "
+02:03:49 INFO  httpx: HTTP Request: POST http://localhost:8084/v1/operations/1ca98a8a-5d89-4b81-8fba-ec580622d684/activate "HTTP/1.1 200 "
+02:03:50 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/7dceff31-4b3c-49e9-9e4e-acf14cb2bd3b/activate "HTTP/1.1 200 "
+02:03:50 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/f52d4ba0-9bfd-4060-af4b-a5513f4f2b6d/activate "HTTP/1.1 200 "
+02:03:50 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/55cd374e-3905-4dec-bfca-8438391224cc/activate "HTTP/1.1 200 "
+02:03:50 INFO  httpx: HTTP Request: POST http://localhost:8085/v1/operations/dc8dc324-7ff2-4cd1-a12d-da2786d6620f/activate "HTTP/1.1 200 "
+02:03:50 INFO  utm_gateway.gateway: warm12-01 [f52d4ba0]: activated at 02:03:50
+02:03:50 INFO  utm_gateway.gateway: warm12-02 [ba0055e9]: activated at 02:03:50
+02:03:50 INFO  utm_gateway.gateway: warm12-03 [74a12b49]: activated at 02:03:50
+02:03:50 INFO  utm_gateway.gateway: warm12-04 [86161e5e]: activated at 02:03:50
+02:03:50 INFO  utm_gateway.gateway: warm12-05 [55cd374e]: activated at 02:03:50
+02:03:50 INFO  utm_gateway.gateway: warm12-06 [7dceff31]: activated at 02:03:50
+02:03:50 INFO  utm_gateway.gateway: warm12-07 [1ca98a8a]: activated at 02:03:50
+02:03:50 INFO  utm_gateway.gateway: warm12-08 [dc8dc324]: activated at 02:03:50
+02:04:21 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/55cd374e-3905-4dec-bfca-8438391224cc/end "HTTP/1.1 200 "
+02:04:21 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/f52d4ba0-9bfd-4060-af4b-a5513f4f2b6d/end "HTTP/1.1 200 "
+02:04:21 INFO  httpx: HTTP Request: POST http://localhost:8085/v1/operations/dc8dc324-7ff2-4cd1-a12d-da2786d6620f/end "HTTP/1.1 200 "
+02:04:21 INFO  httpx: HTTP Request: POST http://localhost:8085/v1/operations/86161e5e-9643-4604-b4d1-61d4008d0218/end "HTTP/1.1 200 "
+02:04:21 INFO  httpx: HTTP Request: POST http://localhost:8084/v1/operations/1ca98a8a-5d89-4b81-8fba-ec580622d684/end "HTTP/1.1 200 "
+02:04:21 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/ba0055e9-d6ef-4650-8344-6b7bdb35c5c7/end "HTTP/1.1 200 "
+02:04:22 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/7dceff31-4b3c-49e9-9e4e-acf14cb2bd3b/end "HTTP/1.1 200 "
+02:04:22 INFO  httpx: HTTP Request: POST http://localhost:8084/v1/operations/74a12b49-4fe3-4c14-886e-297b104bf4ac/end "HTTP/1.1 200 "
+02:04:22 INFO  utm_gateway.gateway: warm12-01 [f52d4ba0]: landed and ended at 02:04:21
+02:04:22 INFO  utm_gateway.gateway: warm12-02 [ba0055e9]: landed and ended at 02:04:21
+02:04:22 INFO  utm_gateway.gateway: warm12-03 [74a12b49]: landed and ended at 02:04:21
+02:04:22 INFO  utm_gateway.gateway: warm12-04 [86161e5e]: landed and ended at 02:04:21
+02:04:22 INFO  utm_gateway.gateway: warm12-05 [55cd374e]: landed and ended at 02:04:21
+02:04:22 INFO  utm_gateway.gateway: warm12-06 [7dceff31]: landed and ended at 02:04:21
+02:04:22 INFO  utm_gateway.gateway: warm12-07 [1ca98a8a]: landed and ended at 02:04:21
+02:04:22 INFO  utm_gateway.gateway: warm12-08 [dc8dc324]: landed and ended at 02:04:21
+drone      uss    intent    state     reports  max gap cmds  note
+warm12-01  uss-a  f52d4ba0  FINISHED       32     1.0s    0  
+warm12-02  uss-b  ba0055e9  FINISHED       32     1.0s    0  
+warm12-03  uss-c  74a12b49  FINISHED       32     1.0s    0  
+warm12-04  uss-d  86161e5e  FINISHED       32     1.0s    0  
+warm12-05  uss-a  55cd374e  FINISHED       32     1.0s    0  
+warm12-06  uss-b  7dceff31  FINISHED       32     1.0s    0  
+warm12-07  uss-c  1ca98a8a  FINISHED       32     1.0s    0  
+warm12-08  uss-d  dc8dc324  FINISHED       32     1.0s    0  
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  warm12-07 / warm12-08: closest 300 m at <15 m vertical
+  warm12-04 / warm12-05: closest 300 m at <15 m vertical
+  warm12-05 / warm12-06: closest 300 m at <15 m vertical
+  warm12-01 / warm12-04: closest 300 m at <15 m vertical
+  warm12-02 / warm12-05: closest 300 m at <15 m vertical
+  warm12-03 / warm12-06: closest 300 m at <15 m vertical
+  warm12-01 / warm12-02: closest 300 m at <15 m vertical
+  warm12-02 / warm12-03: closest 300 m at <15 m vertical
+  warm12-04 / warm12-07: closest 300 m at <15 m vertical
+  warm12-05 / warm12-08: closest 300 m at <15 m vertical
+kafka: 256 delivered, 0 failed

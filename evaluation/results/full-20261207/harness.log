@@ -1,0 +1,305 @@
+2026-12-07 23:29:50,717 INFO  utm_eval: 66 runs -> C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207 (about 198 min)
+2026-12-07 23:30:13,591 INFO  utm_eval.services: base services up: discovery :8081, ingester :9101
+2026-12-07 23:31:02,093 INFO  utm_eval.services: topology dist2 (avoidance True): started ['uss-a', 'uss-b']
+2026-12-07 23:31:05,567 INFO  utm_eval.runner: warm-up flight (dist2, 4 drones)
+2026-12-07 23:31:54,400 INFO  utm_eval.runner: r001 safety/head-on/dist2/avoid (repeat 0): utm_gateway scenario --layout head-on --drones 1 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r001 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r001.gateway.json
+2026-12-07 23:34:37,227 INFO  utm_eval.runner: r001: gateway exited (0) after 163 s
+2026-12-07 23:34:45,113 INFO  utm_eval.runner: r001: recorder stopped and services scraped in 7.9 s
+2026-12-07 23:34:45,527 INFO  utm_eval: r001 done: safety/head-on/dist2/avoid violations=5 min=10 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'SEPARATION_LOSS': 1} commands=2
+2026-12-07 23:35:04,585 INFO  utm_eval.runner: r002 safety/deviate/dist2/avoid (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r002 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r002.gateway.json
+2026-12-07 23:37:44,580 INFO  utm_eval.runner: r002: gateway exited (0) after 160 s
+2026-12-07 23:37:49,394 INFO  utm_eval.runner: r002: recorder stopped and services scraped in 4.8 s
+2026-12-07 23:37:49,469 INFO  utm_eval: r002 done: safety/deviate/dist2/avoid violations=0 min=239 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-07 23:37:55,263 INFO  utm_eval.runner: r003 safety/head-on/dist2/avoid (repeat 1): utm_gateway scenario --layout head-on --drones 1 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r003 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r003.gateway.json
+2026-12-07 23:40:37,466 INFO  utm_eval.runner: r003: gateway exited (0) after 162 s
+2026-12-07 23:40:42,264 INFO  utm_eval.runner: r003: recorder stopped and services scraped in 4.8 s
+2026-12-07 23:40:42,338 INFO  utm_eval: r003 done: safety/head-on/dist2/avoid violations=5 min=2 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'SEPARATION_LOSS': 1} commands=2
+2026-12-07 23:40:48,377 INFO  utm_eval.runner: r004 safety/deviate/dist2/avoid (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r004 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r004.gateway.json
+2026-12-07 23:43:28,086 INFO  utm_eval.runner: r004: gateway exited (0) after 160 s
+2026-12-07 23:43:33,068 INFO  utm_eval.runner: r004: recorder stopped and services scraped in 5.0 s
+2026-12-07 23:43:33,180 INFO  utm_eval: r004 done: safety/deviate/dist2/avoid violations=0 min=248 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-07 23:43:40,403 INFO  utm_eval.runner: r005 safety/head-on/dist2/avoid (repeat 2): utm_gateway scenario --layout head-on --drones 1 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r005 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r005.gateway.json
+2026-12-07 23:46:23,348 INFO  utm_eval.runner: r005: gateway exited (0) after 163 s
+2026-12-07 23:46:28,504 INFO  utm_eval.runner: r005: recorder stopped and services scraped in 5.2 s
+2026-12-07 23:46:28,619 INFO  utm_eval: r005 done: safety/head-on/dist2/avoid violations=4 min=11 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'SEPARATION_LOSS': 1} commands=2
+2026-12-07 23:46:36,637 INFO  utm_eval.runner: r006 safety/deviate/dist2/avoid (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r006 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r006.gateway.json
+2026-12-07 23:49:15,833 INFO  utm_eval.runner: r006: gateway exited (0) after 159 s
+2026-12-07 23:49:20,746 INFO  utm_eval.runner: r006: recorder stopped and services scraped in 4.9 s
+2026-12-07 23:49:20,821 INFO  utm_eval: r006 done: safety/deviate/dist2/avoid violations=0 min=257 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-07 23:49:26,594 INFO  utm_eval.runner: r007 scale/grid10/dist2 (repeat 0): utm_gateway scenario --layout grid --drones 10 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r007 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r007.gateway.json
+2026-12-07 23:51:46,893 INFO  utm_eval.runner: r007: gateway exited (0) after 140 s
+2026-12-07 23:51:51,797 INFO  utm_eval.runner: r007: recorder stopped and services scraped in 4.9 s
+2026-12-07 23:51:51,907 INFO  utm_eval: r007 done: scale/grid10/dist2 violations=0 min=267 alerts={'PREDICTED_CONFLICT': 8, 'CONFLICT_CLEARED': 8} commands=6
+2026-12-07 23:52:01,082 INFO  utm_eval.runner: r008 scale/grid25/dist2 (repeat 0): utm_gateway scenario --layout grid --drones 25 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r008 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r008.gateway.json
+2026-12-07 23:54:21,078 INFO  utm_eval.runner: r008: gateway exited (0) after 140 s
+2026-12-07 23:54:25,956 INFO  utm_eval.runner: r008: recorder stopped and services scraped in 4.9 s
+2026-12-07 23:54:26,125 INFO  utm_eval: r008 done: scale/grid25/dist2 violations=0 min=251 alerts={'PREDICTED_CONFLICT': 17, 'CONFLICT_CLEARED': 17} commands=13
+2026-12-07 23:54:34,259 INFO  utm_eval.runner: r009 scale/grid50/dist2 (repeat 0): utm_gateway scenario --layout grid --drones 50 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r009 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r009.gateway.json
+2026-12-07 23:56:53,174 INFO  utm_eval.runner: r009: gateway exited (0) after 139 s
+2026-12-07 23:56:58,126 INFO  utm_eval.runner: r009: recorder stopped and services scraped in 5.0 s
+2026-12-07 23:56:58,304 INFO  utm_eval: r009 done: scale/grid50/dist2 violations=0 min=242 alerts={'PREDICTED_CONFLICT': 27, 'CONFLICT_CLEARED': 27} commands=18
+2026-12-07 23:57:07,150 INFO  utm_eval.runner: r010 scale/grid100/dist2 (repeat 0): utm_gateway scenario --layout grid --drones 100 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r010 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r010.gateway.json
+2026-12-07 23:59:27,399 INFO  utm_eval.runner: r010: gateway exited (0) after 140 s
+2026-12-07 23:59:32,613 INFO  utm_eval.runner: r010: recorder stopped and services scraped in 5.2 s
+2026-12-07 23:59:33,549 INFO  utm_eval: r010 done: scale/grid100/dist2 violations=0 min=245 alerts={'PREDICTED_CONFLICT': 36, 'CONFLICT_CLEARED': 36} commands=33
+2026-12-07 23:59:42,031 INFO  utm_eval.runner: r011 scale/grid10/dist2 (repeat 1): utm_gateway scenario --layout grid --drones 10 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r011 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r011.gateway.json
+2026-12-08 00:02:00,355 INFO  utm_eval.runner: r011: gateway exited (0) after 138 s
+2026-12-08 00:02:05,203 INFO  utm_eval.runner: r011: recorder stopped and services scraped in 4.8 s
+2026-12-08 00:02:05,336 INFO  utm_eval: r011 done: scale/grid10/dist2 violations=0 min=246 alerts={'PREDICTED_CONFLICT': 10, 'CONFLICT_CLEARED': 10} commands=8
+2026-12-08 00:02:12,275 INFO  utm_eval.runner: r012 scale/grid25/dist2 (repeat 1): utm_gateway scenario --layout grid --drones 25 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r012 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r012.gateway.json
+2026-12-08 00:04:33,556 INFO  utm_eval.runner: r012: gateway exited (0) after 141 s
+2026-12-08 00:04:38,272 INFO  utm_eval.runner: r012: recorder stopped and services scraped in 4.7 s
+2026-12-08 00:04:38,390 INFO  utm_eval: r012 done: scale/grid25/dist2 violations=0 min=244 alerts={'PREDICTED_CONFLICT': 23, 'CONFLICT_CLEARED': 23} commands=15
+2026-12-08 00:04:45,598 INFO  utm_eval.runner: r013 scale/grid50/dist2 (repeat 1): utm_gateway scenario --layout grid --drones 50 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r013 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r013.gateway.json
+2026-12-08 00:07:05,286 INFO  utm_eval.runner: r013: gateway exited (0) after 140 s
+2026-12-08 00:07:10,123 INFO  utm_eval.runner: r013: recorder stopped and services scraped in 4.8 s
+2026-12-08 00:07:10,290 INFO  utm_eval: r013 done: scale/grid50/dist2 violations=0 min=253 alerts={'PREDICTED_CONFLICT': 29, 'CONFLICT_CLEARED': 29} commands=23
+2026-12-08 00:07:17,214 INFO  utm_eval.runner: r014 scale/grid100/dist2 (repeat 1): utm_gateway scenario --layout grid --drones 100 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r014 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r014.gateway.json
+2026-12-08 00:09:37,484 INFO  utm_eval.runner: r014: gateway exited (0) after 140 s
+2026-12-08 00:09:42,293 INFO  utm_eval.runner: r014: recorder stopped and services scraped in 4.8 s
+2026-12-08 00:09:42,687 INFO  utm_eval: r014 done: scale/grid100/dist2 violations=0 min=243 alerts={'PREDICTED_CONFLICT': 34, 'CONFLICT_CLEARED': 34} commands=29
+2026-12-08 00:09:49,525 INFO  utm_eval.runner: r015 contention/shared30/dist2 (repeat 0): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r015 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r015.gateway.json
+2026-12-08 00:09:51,489 INFO  utm_eval.runner: r015: gateway exited (0) after 2 s
+2026-12-08 00:09:56,351 INFO  utm_eval.runner: r015: recorder stopped and services scraped in 4.9 s
+2026-12-08 00:09:56,425 INFO  utm_eval: r015 done: contention/shared30/dist2 violations=None min=None alerts={} commands=0
+2026-12-08 00:10:03,532 INFO  utm_eval.runner: r016 contention/shared30/dist2 (repeat 1): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r016 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r016.gateway.json
+2026-12-08 00:10:04,951 INFO  utm_eval.runner: r016: gateway exited (0) after 1 s
+2026-12-08 00:10:09,842 INFO  utm_eval.runner: r016: recorder stopped and services scraped in 4.9 s
+2026-12-08 00:10:09,962 INFO  utm_eval: r016 done: contention/shared30/dist2 violations=None min=None alerts={} commands=0
+2026-12-08 00:10:17,168 INFO  utm_eval.runner: r017 contention/shared30/dist2 (repeat 2): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r017 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r017.gateway.json
+2026-12-08 00:10:18,382 INFO  utm_eval.runner: r017: gateway exited (0) after 1 s
+2026-12-08 00:10:23,151 INFO  utm_eval.runner: r017: recorder stopped and services scraped in 4.8 s
+2026-12-08 00:10:23,230 INFO  utm_eval: r017 done: contention/shared30/dist2 violations=None min=None alerts={} commands=0
+2026-12-08 00:10:31,283 INFO  utm_eval.runner: r018 fault/dist2/no-fault (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r018 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r018.gateway.json
+2026-12-08 00:13:11,144 INFO  utm_eval.runner: r018: gateway exited (0) after 160 s
+2026-12-08 00:13:15,890 INFO  utm_eval.runner: r018: recorder stopped and services scraped in 4.7 s
+2026-12-08 00:13:15,959 INFO  utm_eval: r018 done: fault/dist2/no-fault violations=0 min=247 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:13:23,109 INFO  utm_eval.runner: r019 fault/dist2/kill-victim-uss (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r019 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r019.gateway.json
+2026-12-08 00:14:05,194 WARNING utm_eval.services: FAULT: killing uss-b
+2026-12-08 00:16:13,278 INFO  utm_eval.runner: r019: gateway exited (1) after 170 s
+2026-12-08 00:16:22,289 INFO  utm_eval.runner: r019: recorder stopped and services scraped in 9.0 s
+2026-12-08 00:16:22,357 INFO  utm_eval: r019 done: fault/dist2/kill-victim-uss violations=0 min=51 alerts={'NONCONFORMING': 1, 'PREDICTED_CONFLICT': 1, 'CONFLICT_CLEARED': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:16:48,841 INFO  utm_eval.services: topology dist2 (avoidance True): started ['uss-b']
+2026-12-08 00:16:49,584 INFO  utm_eval.runner: warm-up flight (dist2, 4 drones)
+2026-12-08 00:17:37,436 INFO  utm_eval.runner: r020 fault/dist2/kill-stray-uss (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r020 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r020.gateway.json
+2026-12-08 00:18:19,278 WARNING utm_eval.services: FAULT: killing uss-a
+2026-12-08 00:20:28,349 INFO  utm_eval.runner: r020: gateway exited (1) after 171 s
+2026-12-08 00:20:36,847 INFO  utm_eval.runner: r020: recorder stopped and services scraped in 8.5 s
+2026-12-08 00:20:36,898 INFO  utm_eval: r020 done: fault/dist2/kill-stray-uss violations=0 min=51 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2} commands=2
+2026-12-08 00:20:57,228 INFO  utm_eval.services: topology dist2 (avoidance True): started ['uss-a']
+2026-12-08 00:20:57,989 INFO  utm_eval.runner: warm-up flight (dist2, 4 drones)
+2026-12-08 00:21:46,043 INFO  utm_eval.runner: r021 fault/dist2/no-fault (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r021 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r021.gateway.json
+2026-12-08 00:24:26,195 INFO  utm_eval.runner: r021: gateway exited (0) after 160 s
+2026-12-08 00:24:31,013 INFO  utm_eval.runner: r021: recorder stopped and services scraped in 4.8 s
+2026-12-08 00:24:31,114 INFO  utm_eval: r021 done: fault/dist2/no-fault violations=0 min=256 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:24:39,401 INFO  utm_eval.runner: r022 fault/dist2/kill-victim-uss (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r022 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r022.gateway.json
+2026-12-08 00:25:22,815 WARNING utm_eval.services: FAULT: killing uss-b
+2026-12-08 00:27:30,875 INFO  utm_eval.runner: r022: gateway exited (1) after 171 s
+2026-12-08 00:27:39,477 INFO  utm_eval.runner: r022: recorder stopped and services scraped in 8.6 s
+2026-12-08 00:27:39,553 INFO  utm_eval: r022 done: fault/dist2/kill-victim-uss violations=0 min=241 alerts={'PREDICTED_CONFLICT': 1, 'CONFLICT_CLEARED': 1, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:27:59,470 INFO  utm_eval.services: topology dist2 (avoidance True): started ['uss-b']
+2026-12-08 00:27:59,935 INFO  utm_eval.runner: warm-up flight (dist2, 4 drones)
+2026-12-08 00:28:48,032 INFO  utm_eval.runner: r023 fault/dist2/kill-stray-uss (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r023 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r023.gateway.json
+2026-12-08 00:29:30,844 WARNING utm_eval.services: FAULT: killing uss-a
+2026-12-08 00:31:38,907 INFO  utm_eval.runner: r023: gateway exited (1) after 171 s
+2026-12-08 00:31:47,652 INFO  utm_eval.runner: r023: recorder stopped and services scraped in 8.7 s
+2026-12-08 00:31:47,704 INFO  utm_eval: r023 done: fault/dist2/kill-stray-uss violations=0 min=65 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2} commands=2
+2026-12-08 00:32:08,126 INFO  utm_eval.services: topology dist2 (avoidance True): started ['uss-a']
+2026-12-08 00:32:08,878 INFO  utm_eval.runner: warm-up flight (dist2, 4 drones)
+2026-12-08 00:32:58,516 INFO  utm_eval.runner: r024 fault/dist2/no-fault (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r024 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r024.gateway.json
+2026-12-08 00:35:37,469 INFO  utm_eval.runner: r024: gateway exited (0) after 159 s
+2026-12-08 00:35:42,297 INFO  utm_eval.runner: r024: recorder stopped and services scraped in 4.8 s
+2026-12-08 00:35:42,374 INFO  utm_eval: r024 done: fault/dist2/no-fault violations=0 min=254 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:35:50,111 INFO  utm_eval.runner: r025 fault/dist2/kill-victim-uss (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r025 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r025.gateway.json
+2026-12-08 00:36:32,120 WARNING utm_eval.services: FAULT: killing uss-b
+2026-12-08 00:38:41,190 INFO  utm_eval.runner: r025: gateway exited (1) after 171 s
+2026-12-08 00:38:49,720 INFO  utm_eval.runner: r025: recorder stopped and services scraped in 8.5 s
+2026-12-08 00:38:49,769 INFO  utm_eval: r025 done: fault/dist2/kill-victim-uss violations=0 min=55 alerts={'NONCONFORMING': 1, 'PREDICTED_CONFLICT': 1, 'CONFLICT_CLEARED': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:39:05,590 INFO  utm_eval.services: topology dist2 (avoidance True): started ['uss-b']
+2026-12-08 00:39:06,451 INFO  utm_eval.runner: warm-up flight (dist2, 4 drones)
+2026-12-08 00:39:56,058 INFO  utm_eval.runner: r026 fault/dist2/kill-stray-uss (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r026 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r026.gateway.json
+2026-12-08 00:40:38,889 WARNING utm_eval.services: FAULT: killing uss-a
+2026-12-08 00:42:46,928 INFO  utm_eval.runner: r026: gateway exited (1) after 171 s
+2026-12-08 00:42:55,404 INFO  utm_eval.runner: r026: recorder stopped and services scraped in 8.5 s
+2026-12-08 00:42:55,453 INFO  utm_eval: r026 done: fault/dist2/kill-stray-uss violations=0 min=55 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2} commands=2
+2026-12-08 00:43:13,685 INFO  utm_eval.services: topology central (avoidance True): started ['central']
+2026-12-08 00:43:14,281 INFO  utm_eval.runner: warm-up flight (central, 2 drones)
+2026-12-08 00:44:01,771 INFO  utm_eval.runner: r027 safety/deviate/central/avoid (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r027 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r027.gateway.json
+2026-12-08 00:46:40,620 INFO  utm_eval.runner: r027: gateway exited (0) after 159 s
+2026-12-08 00:46:45,118 INFO  utm_eval.runner: r027: recorder stopped and services scraped in 4.5 s
+2026-12-08 00:46:45,168 INFO  utm_eval: r027 done: safety/deviate/central/avoid violations=0 min=255 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:46:52,057 INFO  utm_eval.runner: r028 safety/deviate/central/avoid (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r028 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r028.gateway.json
+2026-12-08 00:49:32,014 INFO  utm_eval.runner: r028: gateway exited (0) after 160 s
+2026-12-08 00:49:36,610 INFO  utm_eval.runner: r028: recorder stopped and services scraped in 4.6 s
+2026-12-08 00:49:36,658 INFO  utm_eval: r028 done: safety/deviate/central/avoid violations=0 min=248 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:49:43,378 INFO  utm_eval.runner: r029 safety/deviate/central/avoid (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r029 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r029.gateway.json
+2026-12-08 00:52:22,299 INFO  utm_eval.runner: r029: gateway exited (0) after 159 s
+2026-12-08 00:52:26,847 INFO  utm_eval.runner: r029: recorder stopped and services scraped in 4.5 s
+2026-12-08 00:52:26,896 INFO  utm_eval: r029 done: safety/deviate/central/avoid violations=0 min=248 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 00:52:33,782 INFO  utm_eval.runner: r030 scale/grid10/central (repeat 0): utm_gateway scenario --layout grid --drones 10 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r030 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r030.gateway.json
+2026-12-08 00:54:53,848 INFO  utm_eval.runner: r030: gateway exited (0) after 140 s
+2026-12-08 00:54:58,267 INFO  utm_eval.runner: r030: recorder stopped and services scraped in 4.4 s
+2026-12-08 00:54:58,317 INFO  utm_eval: r030 done: scale/grid10/central violations=0 min=296 alerts={'PREDICTED_CONFLICT': 4, 'CONFLICT_CLEARED': 4} commands=6
+2026-12-08 00:55:05,342 INFO  utm_eval.runner: r031 scale/grid25/central (repeat 0): utm_gateway scenario --layout grid --drones 25 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r031 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r031.gateway.json
+2026-12-08 00:57:24,573 INFO  utm_eval.runner: r031: gateway exited (0) after 139 s
+2026-12-08 00:57:29,012 INFO  utm_eval.runner: r031: recorder stopped and services scraped in 4.4 s
+2026-12-08 00:57:29,075 INFO  utm_eval: r031 done: scale/grid25/central violations=0 min=273 alerts={'PREDICTED_CONFLICT': 13, 'CONFLICT_CLEARED': 13} commands=8
+2026-12-08 00:57:35,965 INFO  utm_eval.runner: r032 scale/grid50/central (repeat 0): utm_gateway scenario --layout grid --drones 50 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r032 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r032.gateway.json
+2026-12-08 00:59:57,441 INFO  utm_eval.runner: r032: gateway exited (0) after 141 s
+2026-12-08 01:00:02,059 INFO  utm_eval.runner: r032: recorder stopped and services scraped in 4.6 s
+2026-12-08 01:00:02,182 INFO  utm_eval: r032 done: scale/grid50/central violations=0 min=243 alerts={'PREDICTED_CONFLICT': 24, 'CONFLICT_CLEARED': 24} commands=16
+2026-12-08 01:00:09,247 INFO  utm_eval.runner: r033 scale/grid100/central (repeat 0): utm_gateway scenario --layout grid --drones 100 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r033 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r033.gateway.json
+2026-12-08 01:02:27,255 INFO  utm_eval.runner: r033: gateway exited (0) after 138 s
+2026-12-08 01:02:31,930 INFO  utm_eval.runner: r033: recorder stopped and services scraped in 4.7 s
+2026-12-08 01:02:32,360 INFO  utm_eval: r033 done: scale/grid100/central violations=0 min=295 alerts={'PREDICTED_CONFLICT': 10, 'CONFLICT_CLEARED': 10} commands=0
+2026-12-08 01:02:39,685 INFO  utm_eval.runner: r034 scale/grid10/central (repeat 1): utm_gateway scenario --layout grid --drones 10 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r034 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r034.gateway.json
+2026-12-08 01:04:59,803 INFO  utm_eval.runner: r034: gateway exited (0) after 140 s
+2026-12-08 01:05:04,255 INFO  utm_eval.runner: r034: recorder stopped and services scraped in 4.5 s
+2026-12-08 01:05:04,307 INFO  utm_eval: r034 done: scale/grid10/central violations=0 min=266 alerts={'PREDICTED_CONFLICT': 5, 'CONFLICT_CLEARED': 5} commands=6
+2026-12-08 01:05:11,821 INFO  utm_eval.runner: r035 scale/grid25/central (repeat 1): utm_gateway scenario --layout grid --drones 25 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r035 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r035.gateway.json
+2026-12-08 01:07:30,954 INFO  utm_eval.runner: r035: gateway exited (0) after 139 s
+2026-12-08 01:07:35,399 INFO  utm_eval.runner: r035: recorder stopped and services scraped in 4.4 s
+2026-12-08 01:07:35,463 INFO  utm_eval: r035 done: scale/grid25/central violations=0 min=253 alerts={'PREDICTED_CONFLICT': 16, 'CONFLICT_CLEARED': 16} commands=16
+2026-12-08 01:07:42,352 INFO  utm_eval.runner: r036 scale/grid50/central (repeat 1): utm_gateway scenario --layout grid --drones 50 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r036 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r036.gateway.json
+2026-12-08 01:10:01,824 INFO  utm_eval.runner: r036: gateway exited (0) after 139 s
+2026-12-08 01:10:06,232 INFO  utm_eval.runner: r036: recorder stopped and services scraped in 4.4 s
+2026-12-08 01:10:06,341 INFO  utm_eval: r036 done: scale/grid50/central violations=0 min=252 alerts={'PREDICTED_CONFLICT': 16, 'CONFLICT_CLEARED': 16} commands=12
+2026-12-08 01:10:13,331 INFO  utm_eval.runner: r037 scale/grid100/central (repeat 1): utm_gateway scenario --layout grid --drones 100 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r037 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r037.gateway.json
+2026-12-08 01:12:33,092 INFO  utm_eval.runner: r037: gateway exited (0) after 140 s
+2026-12-08 01:12:37,537 INFO  utm_eval.runner: r037: recorder stopped and services scraped in 4.4 s
+2026-12-08 01:12:37,865 INFO  utm_eval: r037 done: scale/grid100/central violations=0 min=295 alerts={'PREDICTED_CONFLICT': 6, 'CONFLICT_CLEARED': 6} commands=0
+2026-12-08 01:12:44,958 INFO  utm_eval.runner: r038 contention/shared30/central (repeat 0): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r038 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r038.gateway.json
+2026-12-08 01:12:46,871 INFO  utm_eval.runner: r038: gateway exited (0) after 2 s
+2026-12-08 01:12:52,089 INFO  utm_eval.runner: r038: recorder stopped and services scraped in 5.2 s
+2026-12-08 01:12:52,185 INFO  utm_eval: r038 done: contention/shared30/central violations=None min=None alerts={} commands=0
+2026-12-08 01:13:01,136 INFO  utm_eval.runner: r039 contention/shared30/central (repeat 1): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r039 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r039.gateway.json
+2026-12-08 01:13:02,192 INFO  utm_eval.runner: r039: gateway exited (0) after 1 s
+2026-12-08 01:13:06,663 INFO  utm_eval.runner: r039: recorder stopped and services scraped in 4.5 s
+2026-12-08 01:13:06,712 INFO  utm_eval: r039 done: contention/shared30/central violations=None min=None alerts={} commands=0
+2026-12-08 01:13:13,892 INFO  utm_eval.runner: r040 contention/shared30/central (repeat 2): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r040 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r040.gateway.json
+2026-12-08 01:13:14,736 INFO  utm_eval.runner: r040: gateway exited (0) after 1 s
+2026-12-08 01:13:19,204 INFO  utm_eval.runner: r040: recorder stopped and services scraped in 4.5 s
+2026-12-08 01:13:19,254 INFO  utm_eval: r040 done: contention/shared30/central violations=None min=None alerts={} commands=0
+2026-12-08 01:13:26,830 INFO  utm_eval.runner: r041 fault/central/no-fault (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r041 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r041.gateway.json
+2026-12-08 01:16:06,706 INFO  utm_eval.runner: r041: gateway exited (0) after 160 s
+2026-12-08 01:16:11,227 INFO  utm_eval.runner: r041: recorder stopped and services scraped in 4.5 s
+2026-12-08 01:16:11,276 INFO  utm_eval: r041 done: fault/central/no-fault violations=0 min=254 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 01:16:18,405 INFO  utm_eval.runner: r042 fault/central/kill-central (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r042 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r042.gateway.json
+2026-12-08 01:17:00,324 WARNING utm_eval.services: FAULT: killing central
+2026-12-08 01:19:09,377 INFO  utm_eval.runner: r042: gateway exited (1) after 171 s
+2026-12-08 01:19:17,696 INFO  utm_eval.runner: r042: recorder stopped and services scraped in 8.3 s
+2026-12-08 01:19:17,733 INFO  utm_eval: r042 done: fault/central/kill-central violations=0 min=58 alerts={} commands=0
+2026-12-08 01:19:35,066 INFO  utm_eval.services: topology central (avoidance True): started ['central']
+2026-12-08 01:19:35,521 INFO  utm_eval.runner: warm-up flight (central, 2 drones)
+2026-12-08 01:20:23,176 INFO  utm_eval.runner: r043 fault/central/no-fault (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r043 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r043.gateway.json
+2026-12-08 01:23:01,999 INFO  utm_eval.runner: r043: gateway exited (0) after 159 s
+2026-12-08 01:23:06,547 INFO  utm_eval.runner: r043: recorder stopped and services scraped in 4.5 s
+2026-12-08 01:23:06,597 INFO  utm_eval: r043 done: fault/central/no-fault violations=0 min=256 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 01:23:13,778 INFO  utm_eval.runner: r044 fault/central/kill-central (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r044 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r044.gateway.json
+2026-12-08 01:23:56,789 WARNING utm_eval.services: FAULT: killing central
+2026-12-08 01:26:04,851 INFO  utm_eval.runner: r044: gateway exited (1) after 171 s
+2026-12-08 01:26:13,251 INFO  utm_eval.runner: r044: recorder stopped and services scraped in 8.4 s
+2026-12-08 01:26:13,282 INFO  utm_eval: r044 done: fault/central/kill-central violations=0 min=57 alerts={} commands=0
+2026-12-08 01:26:30,510 INFO  utm_eval.services: topology central (avoidance True): started ['central']
+2026-12-08 01:26:31,077 INFO  utm_eval.runner: warm-up flight (central, 2 drones)
+2026-12-08 01:27:18,608 INFO  utm_eval.runner: r045 fault/central/no-fault (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r045 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r045.gateway.json
+2026-12-08 01:29:57,623 INFO  utm_eval.runner: r045: gateway exited (0) after 159 s
+2026-12-08 01:30:02,647 INFO  utm_eval.runner: r045: recorder stopped and services scraped in 5.0 s
+2026-12-08 01:30:02,801 INFO  utm_eval: r045 done: fault/central/no-fault violations=0 min=248 alerts={'PREDICTED_CONFLICT': 2, 'CONFLICT_CLEARED': 2, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=2
+2026-12-08 01:30:14,640 INFO  utm_eval.runner: r046 fault/central/kill-central (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r046 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r046.gateway.json
+2026-12-08 01:30:57,673 WARNING utm_eval.services: FAULT: killing central
+2026-12-08 01:33:05,807 INFO  utm_eval.runner: r046: gateway exited (1) after 171 s
+2026-12-08 01:33:14,707 INFO  utm_eval.runner: r046: recorder stopped and services scraped in 8.9 s
+2026-12-08 01:33:14,795 INFO  utm_eval: r046 done: fault/central/kill-central violations=0 min=62 alerts={} commands=0
+2026-12-08 01:33:53,761 INFO  utm_eval.services: topology dist2 (avoidance False): started ['uss-a', 'uss-b']
+2026-12-08 01:33:54,734 INFO  utm_eval.runner: warm-up flight (dist2, 4 drones)
+2026-12-08 01:34:46,597 INFO  utm_eval.runner: r047 safety/head-on/dist2/detect-only (repeat 0): utm_gateway scenario --layout head-on --drones 1 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r047 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r047.gateway.json
+2026-12-08 01:37:30,504 INFO  utm_eval.runner: r047: gateway exited (0) after 164 s
+2026-12-08 01:37:36,374 INFO  utm_eval.runner: r047: recorder stopped and services scraped in 5.9 s
+2026-12-08 01:37:36,558 INFO  utm_eval: r047 done: safety/head-on/dist2/detect-only violations=25 min=7 alerts={'PREDICTED_CONFLICT': 1, 'SEPARATION_LOSS': 1, 'CONFLICT_CLEARED': 1} commands=0
+2026-12-08 01:37:49,739 INFO  utm_eval.runner: r048 safety/deviate/dist2/detect-only (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r048 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r048.gateway.json
+2026-12-08 01:40:29,577 INFO  utm_eval.runner: r048: gateway exited (0) after 160 s
+2026-12-08 01:40:35,193 INFO  utm_eval.runner: r048: recorder stopped and services scraped in 5.6 s
+2026-12-08 01:40:35,362 INFO  utm_eval: r048 done: safety/deviate/dist2/detect-only violations=0 min=58 alerts={'PREDICTED_CONFLICT': 4, 'CONFLICT_CLEARED': 4, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=0
+2026-12-08 01:40:48,420 INFO  utm_eval.runner: r049 safety/head-on/dist2/detect-only (repeat 1): utm_gateway scenario --layout head-on --drones 1 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r049 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r049.gateway.json
+2026-12-08 01:43:31,676 INFO  utm_eval.runner: r049: gateway exited (0) after 163 s
+2026-12-08 01:43:37,546 INFO  utm_eval.runner: r049: recorder stopped and services scraped in 5.9 s
+2026-12-08 01:43:37,744 INFO  utm_eval: r049 done: safety/head-on/dist2/detect-only violations=24 min=8 alerts={'PREDICTED_CONFLICT': 1, 'SEPARATION_LOSS': 1, 'CONFLICT_CLEARED': 1} commands=0
+2026-12-08 01:43:50,307 INFO  utm_eval.runner: r050 safety/deviate/dist2/detect-only (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r050 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r050.gateway.json
+2026-12-08 01:46:30,331 INFO  utm_eval.runner: r050: gateway exited (0) after 160 s
+2026-12-08 01:46:36,036 INFO  utm_eval.runner: r050: recorder stopped and services scraped in 5.7 s
+2026-12-08 01:46:36,193 INFO  utm_eval: r050 done: safety/deviate/dist2/detect-only violations=0 min=57 alerts={'PREDICTED_CONFLICT': 4, 'CONFLICT_CLEARED': 4, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=0
+2026-12-08 01:46:48,497 INFO  utm_eval.runner: r051 safety/head-on/dist2/detect-only (repeat 2): utm_gateway scenario --layout head-on --drones 1 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r051 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r051.gateway.json
+2026-12-08 01:49:32,430 INFO  utm_eval.runner: r051: gateway exited (0) after 164 s
+2026-12-08 01:49:38,190 INFO  utm_eval.runner: r051: recorder stopped and services scraped in 5.8 s
+2026-12-08 01:49:38,342 INFO  utm_eval: r051 done: safety/head-on/dist2/detect-only violations=24 min=7 alerts={'PREDICTED_CONFLICT': 1, 'SEPARATION_LOSS': 1, 'CONFLICT_CLEARED': 1} commands=0
+2026-12-08 01:49:50,068 INFO  utm_eval.runner: r052 safety/deviate/dist2/detect-only (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r052 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r052.gateway.json
+2026-12-08 01:52:29,948 INFO  utm_eval.runner: r052: gateway exited (0) after 160 s
+2026-12-08 01:52:35,529 INFO  utm_eval.runner: r052: recorder stopped and services scraped in 5.6 s
+2026-12-08 01:52:35,685 INFO  utm_eval: r052 done: safety/deviate/dist2/detect-only violations=0 min=55 alerts={'PREDICTED_CONFLICT': 3, 'CONFLICT_CLEARED': 3, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=0
+2026-12-08 01:53:04,818 INFO  utm_eval.services: topology central (avoidance False): started ['central']
+2026-12-08 01:53:05,667 INFO  utm_eval.runner: warm-up flight (central, 2 drones)
+2026-12-08 01:53:55,260 INFO  utm_eval.runner: r053 safety/deviate/central/detect-only (repeat 0): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r053 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r053.gateway.json
+2026-12-08 01:56:34,935 INFO  utm_eval.runner: r053: gateway exited (0) after 160 s
+2026-12-08 01:56:40,066 INFO  utm_eval.runner: r053: recorder stopped and services scraped in 5.1 s
+2026-12-08 01:56:40,170 INFO  utm_eval: r053 done: safety/deviate/central/detect-only violations=0 min=58 alerts={'PREDICTED_CONFLICT': 4, 'CONFLICT_CLEARED': 4, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=0
+2026-12-08 01:56:51,388 INFO  utm_eval.runner: r054 safety/deviate/central/detect-only (repeat 1): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r054 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r054.gateway.json
+2026-12-08 01:59:31,350 INFO  utm_eval.runner: r054: gateway exited (0) after 160 s
+2026-12-08 01:59:36,517 INFO  utm_eval.runner: r054: recorder stopped and services scraped in 5.2 s
+2026-12-08 01:59:36,628 INFO  utm_eval: r054 done: safety/deviate/central/detect-only violations=0 min=50 alerts={'PREDICTED_CONFLICT': 4, 'CONFLICT_CLEARED': 4, 'NONCONFORMING': 1, 'SEPARATION_LOSS': 1, 'CONFORMANCE_RESTORED': 1} commands=0
+2026-12-08 01:59:48,125 INFO  utm_eval.runner: r055 safety/deviate/central/detect-only (repeat 2): utm_gateway scenario --layout deviate --drones 2 --duration 150.0 --lead 20.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r055 --book-concurrency 1 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r055.gateway.json
+2026-12-08 02:02:28,339 INFO  utm_eval.runner: r055: gateway exited (0) after 160 s
+2026-12-08 02:02:33,408 INFO  utm_eval.runner: r055: recorder stopped and services scraped in 5.1 s
+2026-12-08 02:02:33,518 INFO  utm_eval: r055 done: safety/deviate/central/detect-only violations=0 min=50 alerts={'PREDICTED_CONFLICT': 4, 'CONFLICT_CLEARED': 4, 'NONCONFORMING': 1, 'CONFORMANCE_RESTORED': 1} commands=0
+2026-12-08 02:03:38,549 INFO  utm_eval.services: topology dist4 (avoidance True): started ['uss-a', 'uss-b', 'uss-c', 'uss-d']
+2026-12-08 02:03:39,372 INFO  utm_eval.runner: warm-up flight (dist4, 8 drones)
+2026-12-08 02:04:32,701 INFO  utm_eval.runner: r056 scale/grid10/dist4 (repeat 0): utm_gateway scenario --layout grid --drones 10 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r056 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r056.gateway.json
+2026-12-08 02:06:52,895 INFO  utm_eval.runner: r056: gateway exited (0) after 140 s
+2026-12-08 02:07:00,120 INFO  utm_eval.runner: r056: recorder stopped and services scraped in 7.2 s
+2026-12-08 02:07:00,336 INFO  utm_eval: r056 done: scale/grid10/dist4 violations=0 min=296 alerts={'PREDICTED_CONFLICT': 7, 'CONFLICT_CLEARED': 7} commands=4
+2026-12-08 02:07:13,298 INFO  utm_eval.runner: r057 scale/grid25/dist4 (repeat 0): utm_gateway scenario --layout grid --drones 25 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r057 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r057.gateway.json
+2026-12-08 02:09:35,212 INFO  utm_eval.runner: r057: gateway exited (0) after 142 s
+2026-12-08 02:09:41,562 INFO  utm_eval.runner: r057: recorder stopped and services scraped in 6.4 s
+2026-12-08 02:09:41,876 INFO  utm_eval: r057 done: scale/grid25/dist4 violations=0 min=242 alerts={'PREDICTED_CONFLICT': 27, 'CONFLICT_CLEARED': 27} commands=11
+2026-12-08 02:09:55,404 INFO  utm_eval.runner: r058 scale/grid50/dist4 (repeat 0): utm_gateway scenario --layout grid --drones 50 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r058 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r058.gateway.json
+2026-12-08 02:12:15,691 INFO  utm_eval.runner: r058: gateway exited (0) after 140 s
+2026-12-08 02:12:22,446 INFO  utm_eval.runner: r058: recorder stopped and services scraped in 6.8 s
+2026-12-08 02:12:23,123 INFO  utm_eval: r058 done: scale/grid50/dist4 violations=0 min=261 alerts={'PREDICTED_CONFLICT': 43, 'CONFLICT_CLEARED': 43} commands=27
+2026-12-08 02:12:36,943 INFO  utm_eval.runner: r059 scale/grid100/dist4 (repeat 0): utm_gateway scenario --layout grid --drones 100 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r059 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r059.gateway.json
+2026-12-08 02:15:01,373 INFO  utm_eval.runner: r059: gateway exited (0) after 144 s
+2026-12-08 02:15:08,676 INFO  utm_eval.runner: r059: recorder stopped and services scraped in 7.3 s
+2026-12-08 02:15:10,374 WARNING utm_eval.runner: r059: 5 s gap in telemetry: the host stalled; this run will be excluded
+2026-12-08 02:15:10,440 WARNING utm_eval: retrying scale/grid100/dist4 as r060
+2026-12-08 02:15:19,825 INFO  utm_eval.runner: r060 scale/grid100/dist4 (repeat 0): utm_gateway scenario --layout grid --drones 100 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r060 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r060.gateway.json
+2026-12-08 02:17:43,051 INFO  utm_eval.runner: r060: gateway exited (0) after 143 s
+2026-12-08 02:17:50,005 INFO  utm_eval.runner: r060: recorder stopped and services scraped in 7.0 s
+2026-12-08 02:17:51,640 WARNING utm_eval.runner: r060: 3 s gap in telemetry: the host stalled; this run will be excluded
+2026-12-08 02:17:51,678 INFO  utm_eval: r060 done: scale/grid100/dist4 violations=0 min=249 alerts={'PREDICTED_CONFLICT': 55, 'CONFLICT_CLEARED': 55} commands=22
+2026-12-08 02:18:06,432 INFO  utm_eval.runner: r061 scale/grid10/dist4 (repeat 1): utm_gateway scenario --layout grid --drones 10 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r061 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r061.gateway.json
+2026-12-08 02:20:25,598 INFO  utm_eval.runner: r061: gateway exited (0) after 139 s
+2026-12-08 02:20:33,314 INFO  utm_eval.runner: r061: recorder stopped and services scraped in 7.7 s
+2026-12-08 02:20:33,737 INFO  utm_eval: r061 done: scale/grid10/dist4 violations=0 min=280 alerts={'PREDICTED_CONFLICT': 10, 'CONFLICT_CLEARED': 10} commands=6
+2026-12-08 02:20:50,390 INFO  utm_eval.runner: r062 scale/grid25/dist4 (repeat 1): utm_gateway scenario --layout grid --drones 25 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r062 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r062.gateway.json
+2026-12-08 02:23:11,676 INFO  utm_eval.runner: r062: gateway exited (0) after 141 s
+2026-12-08 02:23:18,521 INFO  utm_eval.runner: r062: recorder stopped and services scraped in 6.8 s
+2026-12-08 02:23:18,867 INFO  utm_eval: r062 done: scale/grid25/dist4 violations=0 min=243 alerts={'PREDICTED_CONFLICT': 34, 'CONFLICT_CLEARED': 34} commands=18
+2026-12-08 02:23:34,905 INFO  utm_eval.runner: r063 scale/grid50/dist4 (repeat 1): utm_gateway scenario --layout grid --drones 50 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r063 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r063.gateway.json
+2026-12-08 02:25:56,952 INFO  utm_eval.runner: r063: gateway exited (0) after 142 s
+2026-12-08 02:26:03,939 INFO  utm_eval.runner: r063: recorder stopped and services scraped in 7.0 s
+2026-12-08 02:26:04,559 INFO  utm_eval: r063 done: scale/grid50/dist4 violations=0 min=242 alerts={'PREDICTED_CONFLICT': 55, 'CONFLICT_CLEARED': 55} commands=46
+2026-12-08 02:26:19,195 INFO  utm_eval.runner: r064 scale/grid100/dist4 (repeat 1): utm_gateway scenario --layout grid --drones 100 --duration 120.0 --lead 30.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r064 --book-concurrency 4 --max-alternatives 1 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --origin 51.4400,-0.2500 --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r064.gateway.json
+2026-12-08 02:28:39,989 INFO  utm_eval.runner: r064: gateway exited (0) after 141 s
+2026-12-08 02:28:46,785 INFO  utm_eval.runner: r064: recorder stopped and services scraped in 6.8 s
+2026-12-08 02:28:48,380 INFO  utm_eval: r064 done: scale/grid100/dist4 violations=0 min=280 alerts={} commands=0
+2026-12-08 02:29:05,474 INFO  utm_eval.runner: r065 contention/shared30/dist4 (repeat 0): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1000 --prefix r065 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r065.gateway.json
+2026-12-08 02:29:08,812 INFO  utm_eval.runner: r065: gateway exited (0) after 3 s
+2026-12-08 02:29:15,867 INFO  utm_eval.runner: r065: recorder stopped and services scraped in 7.1 s
+2026-12-08 02:29:16,197 INFO  utm_eval: r065 done: contention/shared30/dist4 violations=None min=None alerts={} commands=0
+2026-12-08 02:29:32,224 INFO  utm_eval.runner: r066 contention/shared30/dist4 (repeat 1): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1001 --prefix r066 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r066.gateway.json
+2026-12-08 02:29:34,715 INFO  utm_eval.runner: r066: gateway exited (0) after 2 s
+2026-12-08 02:29:42,062 INFO  utm_eval.runner: r066: recorder stopped and services scraped in 7.3 s
+2026-12-08 02:29:42,440 INFO  utm_eval: r066 done: contention/shared30/dist4 violations=None min=None alerts={} commands=0
+2026-12-08 02:29:57,999 INFO  utm_eval.runner: r067 contention/shared30/dist4 (repeat 2): utm_gateway scenario --layout shared --drones 30 --duration 300.0 --lead 60.0 --fault-at 40.0 --fault-for 60.0 --noise 1.0 --seed 1002 --prefix r067 --book-concurrency 10 --max-alternatives 5 --metrics-port 9102 --uss http://localhost:8082 --uss http://localhost:8083 --uss http://localhost:8084 --uss http://localhost:8085 --book-only --result-json C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r067.gateway.json
+2026-12-08 02:30:00,592 INFO  utm_eval.runner: r067: gateway exited (0) after 3 s
+2026-12-08 02:30:07,983 INFO  utm_eval.runner: r067: recorder stopped and services scraped in 7.4 s
+2026-12-08 02:30:08,270 INFO  utm_eval: r067 done: contention/shared30/dist4 violations=None min=None alerts={} commands=0

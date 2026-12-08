@@ -1,0 +1,122 @@
+{
+ "args": {
+  "verbose": false,
+  "cmd": "scenario",
+  "drones": 1,
+  "uss": [
+   "http://localhost:8082",
+   "http://localhost:8083"
+  ],
+  "layout": "head-on",
+  "fault_at": 40.0,
+  "fault_for": 60.0,
+  "duration": 150.0,
+  "lead": 20.0,
+  "no_alternatives": false,
+  "origin": null,
+  "prefix": "r051",
+  "book_concurrency": 1,
+  "max_alternatives": 1,
+  "book_only": false,
+  "result_json": "C:\\Users\\chenemiken\\Documents\\code\\utm-dissertation\\evaluation\\results\\full-20261207\\runs\\r051.gateway.json",
+  "kafka": "localhost:9092",
+  "rate": 1.0,
+  "time_scale": 1.0,
+  "fast_forward": false,
+  "speed": 10.0,
+  "noise": 1.0,
+  "seed": 1002,
+  "dry_run": false,
+  "metrics_port": 9102
+ },
+ "started_at": "2026-12-08T01:46:49.598623+00:00",
+ "booking_wall_s": 0.283,
+ "bookings": [
+  {
+   "drone_id": "r051-01",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "uss-a",
+   "outcome": "ACCEPTED",
+   "plan_ms": [
+    72.07
+   ],
+   "intent": {
+    "id": "56ef9cba-ae8b-4bd3-9e8d-be71cff5e1da",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13422264
+      },
+      {
+       "lat": 51.49053959,
+       "lon": -0.13422264
+      },
+      {
+       "lat": 51.49053959,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:47:10.000Z",
+     "timeEnd": "2026-12-08T01:49:40.000Z"
+    }
+   }
+  }
+ ],
+ "finished_at": "2026-12-08T01:49:32.286589+00:00",
+ "tick_overruns": 0,
+ "flights": [
+  {
+   "drone_id": "r051-01",
+   "uss_id": "uss-a",
+   "intent_id": "56ef9cba-ae8b-4bd3-9e8d-be71cff5e1da",
+   "managed": true,
+   "state": "FINISHED",
+   "published": 136,
+   "max_gap_s": 1.002,
+   "error": null,
+   "activated_at": "2026-12-08T01:47:11.269343+00:00",
+   "ended_at": "2026-12-08T01:49:26.270013+00:00",
+   "commands": []
+  },
+  {
+   "drone_id": "r051-intruder",
+   "uss_id": "none",
+   "intent_id": null,
+   "managed": false,
+   "state": "FINISHED",
+   "published": 102,
+   "max_gap_s": 1.002,
+   "error": null,
+   "activated_at": "2026-12-08T01:47:50.270260+00:00",
+   "ended_at": "2026-12-08T01:49:31.269524+00:00",
+   "commands": []
+  }
+ ],
+ "separation": {
+  "horizontal_m": 50.0,
+  "vertical_m": 15.0,
+  "violation_ticks": 24,
+  "pairs_violated": 1,
+  "min_horizontal_m": 6.9738532283406585,
+  "pairs": [
+   {
+    "a": "r051-01",
+    "b": "r051-intruder",
+    "min_horizontal_m": 6.97,
+    "violation_ticks": 24
+   }
+  ]
+ },
+ "kafka": {
+  "delivered": 238,
+  "failed": 0
+ }
+}

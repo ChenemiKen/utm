@@ -1,0 +1,168 @@
+{
+ "args": {
+  "verbose": false,
+  "cmd": "scenario",
+  "drones": 2,
+  "uss": [
+   "http://localhost:8082",
+   "http://localhost:8083"
+  ],
+  "layout": "deviate",
+  "fault_at": 40.0,
+  "fault_for": 60.0,
+  "duration": 150.0,
+  "lead": 20.0,
+  "no_alternatives": false,
+  "origin": null,
+  "prefix": "r022",
+  "book_concurrency": 1,
+  "max_alternatives": 1,
+  "book_only": false,
+  "result_json": "C:\\Users\\chenemiken\\Documents\\code\\utm-dissertation\\evaluation\\results\\full-20261207\\runs\\r022.gateway.json",
+  "kafka": "localhost:9092",
+  "rate": 1.0,
+  "time_scale": 1.0,
+  "fast_forward": false,
+  "speed": 10.0,
+  "noise": 1.0,
+  "seed": 1001,
+  "dry_run": false,
+  "metrics_port": 9102
+ },
+ "started_at": "2026-12-08T00:24:40.195005+00:00",
+ "booking_wall_s": 0.269,
+ "bookings": [
+  {
+   "drone_id": "r022-01",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "uss-a",
+   "outcome": "ACCEPTED",
+   "plan_ms": [
+    101.48
+   ],
+   "intent": {
+    "id": "1bff41f7-bda7-4681-b0b2-3d7d693d069f",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T00:25:01.000Z",
+     "timeEnd": "2026-12-08T00:27:31.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r022-02",
+   "uss_url": "http://localhost:8083",
+   "uss_id": "uss-b",
+   "outcome": "ACCEPTED",
+   "plan_ms": [
+    66.76
+   ],
+   "intent": {
+    "id": "0ca60b56-6881-4aaa-8755-eb100d2d7e2d",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.13566698
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13350047
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13350047
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13566698
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T00:25:01.000Z",
+     "timeEnd": "2026-12-08T00:27:31.000Z"
+    }
+   }
+  }
+ ],
+ "finished_at": "2026-12-08T00:27:30.817139+00:00",
+ "tick_overruns": 0,
+ "flights": [
+  {
+   "drone_id": "r022-01",
+   "uss_id": "uss-a",
+   "intent_id": "1bff41f7-bda7-4681-b0b2-3d7d693d069f",
+   "managed": true,
+   "state": "FINISHED",
+   "published": 135,
+   "max_gap_s": 1.001,
+   "error": null,
+   "activated_at": "2026-12-08T00:25:02.807286+00:00",
+   "ended_at": "2026-12-08T00:27:16.806789+00:00",
+   "commands": [
+    {
+     "type": "CHANGE_ALTITUDE",
+     "latency_ms": 27.95
+    },
+    {
+     "type": "RESUME",
+     "latency_ms": 12.94
+    }
+   ]
+  },
+  {
+   "drone_id": "r022-02",
+   "uss_id": "uss-b",
+   "intent_id": "0ca60b56-6881-4aaa-8755-eb100d2d7e2d",
+   "managed": true,
+   "state": "FINISHED",
+   "published": 135,
+   "max_gap_s": 1.001,
+   "error": "landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it",
+   "activated_at": "2026-12-08T00:25:02.807286+00:00",
+   "ended_at": "2026-12-08T00:27:16.806789+00:00",
+   "commands": []
+  }
+ ],
+ "separation": {
+  "horizontal_m": 50.0,
+  "vertical_m": 15.0,
+  "violation_ticks": 0,
+  "pairs_violated": 0,
+  "min_horizontal_m": 240.8275962960738,
+  "pairs": [
+   {
+    "a": "r022-01",
+    "b": "r022-02",
+    "min_horizontal_m": 240.83,
+    "violation_ticks": 0
+   }
+  ]
+ },
+ "kafka": {
+  "delivered": 270,
+  "failed": 0
+ }
+}

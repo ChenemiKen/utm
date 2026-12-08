@@ -1,0 +1,747 @@
+00:07:17 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:17 INFO  utm_gateway.scenario: r014-02 via http://localhost:8083: ACCEPTED 
+00:07:17 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:17 INFO  utm_gateway.scenario: r014-04 via http://localhost:8083: ACCEPTED 
+00:07:17 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:17 INFO  utm_gateway.scenario: r014-01 via http://localhost:8082: ACCEPTED 
+00:07:17 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:17 INFO  utm_gateway.scenario: r014-03 via http://localhost:8082: ACCEPTED 
+00:07:17 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:17 INFO  utm_gateway.scenario: r014-05 via http://localhost:8082: ACCEPTED 
+00:07:17 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:17 INFO  utm_gateway.scenario: r014-06 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-07 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-08 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-09 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-10 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-11 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-12 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-13 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-14 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-15 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-16 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-17 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-18 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-19 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-20 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-21 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-22 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-23 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-24 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-25 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-26 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-27 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-28 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-29 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-30 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-31 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-32 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-33 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-34 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-35 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-36 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-37 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-38 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-39 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-40 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-41 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-42 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-43 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-44 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-45 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-46 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-47 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-48 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-49 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-50 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-51 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-52 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-53 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-54 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-55 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-56 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-57 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-58 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-59 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-60 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-61 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-62 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-63 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-64 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-65 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-66 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-67 via http://localhost:8082: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-68 via http://localhost:8083: ACCEPTED 
+00:07:18 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:18 INFO  utm_gateway.scenario: r014-69 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-70 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-71 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-72 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-73 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-74 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-75 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-76 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-77 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-78 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-79 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-80 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-81 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-82 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-83 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-84 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-85 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-86 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-87 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-88 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-89 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-90 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-91 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-92 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-93 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-94 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-95 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-96 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-97 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-98 via http://localhost:8083: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-99 via http://localhost:8082: ACCEPTED 
+00:07:19 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:07:19 INFO  utm_gateway.scenario: r014-100 via http://localhost:8083: ACCEPTED 
+100/100 plans accepted; flying them (time scale x1.0)
+00:07:19 INFO  utm_gateway.metrics: metrics on :9102/metrics
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d92ac052-b868-4d23-a94f-3a6ea5d5e10f/activate "HTTP/1.1 200 "
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/00d6598f-c5b6-46d3-a0c6-0667aea0588d/activate "HTTP/1.1 200 "
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/acc905e8-ddaa-4034-889b-3c20e297fdd9/activate "HTTP/1.1 200 "
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4f589959-b478-4d64-a3fc-5129e38e5e95/activate "HTTP/1.1 200 "
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/391295d5-826a-46ff-b589-2f2aab4832f5/activate "HTTP/1.1 200 "
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/fc4f4d8d-5528-4c0b-8d2e-a69dca6ce8cb/activate "HTTP/1.1 200 "
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/648b8631-27de-4de4-852c-5d86ec821cc3/activate "HTTP/1.1 200 "
+00:07:48 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/e42503df-f358-4338-a158-59a3a68f9716/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/4ffca337-b5fd-47e5-b520-34f499bd5020/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/3224ad39-783b-4bef-a10a-b7d356a22b15/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/bc190ac5-7b7a-4f7c-9915-a7bf0b8735a1/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/3ad5eb65-5fa7-4550-b8e9-cabd3ef8dccb/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/405b43ff-7ca6-4e30-8b33-0c086e9e5019/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/90e2031c-f275-485b-b288-c414bf126398/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/5cad01bb-aa56-416e-b7ce-f20bcbbd6af8/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/06bb9e4f-6d7b-4a11-8032-22f90634e409/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/4158a9c3-637b-45b5-9dfa-dc03dc3585ce/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/61996aa5-4ab2-4060-b160-4c70479cbca2/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a211d1a6-1b03-4ac9-8b77-05ddbc3e465d/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/883f602c-58bc-4cdc-bf52-42bddfa1228a/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/8aa08fdd-10b3-4d39-84c2-454577fd1449/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/d5ebec40-e3b3-494d-8a9a-490fc51dbe24/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/cebe729a-1116-4699-bd5a-4a115be9b9de/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/dca1d82a-3d1b-4a13-90e1-4c3ab6aed5aa/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/84cb799c-9f15-489c-a869-2ecaa696942f/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/86f35148-ff0a-4a3a-9a3f-ce697490be4a/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/9309ffb4-9f47-4f51-b8ea-4c10ecd50b2b/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/5ed14bba-2e35-4e5a-b553-4859fa97a18e/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/54a63cd8-4e64-48e0-b37f-5359ee7763f5/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/65674268-442e-4b96-9c98-64e5d1827318/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b9dcfe85-d6d2-48eb-8e78-d9c325420270/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/44c4f024-85ac-47f7-97db-07908d201c3e/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/f6442527-68b3-430b-96d9-6015ce9f2fef/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/838f0107-9802-41dc-a511-87da5b4a2528/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d22a9fc4-4b58-45b9-92b6-5919241d29b8/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/88bf945c-89ee-4ac0-b7a0-f8d0fbca9de8/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d1df9659-3a30-4c9a-947e-42a5c4fc09ab/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a80982a1-4c58-4d7f-8bc1-f9eeed7f0ec8/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/c2fd46af-c051-4673-91be-c44d686c894b/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4d43bc47-fa2f-423d-b812-eb6587fea3b9/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/28336e14-a2c1-416e-b456-766c3a59115e/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/041f09f8-dba3-4795-871f-ae55732fb8e6/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/0610d70f-43cc-447b-9cc8-12feafc858da/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/1a7f843e-bb6e-4569-820d-ee4a17f364ec/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b388a460-1772-432d-a72a-5b2c90b47a55/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a645aecf-c6d7-4474-9a66-6741d525e021/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/50b896ea-3769-4781-8f61-153d61648d0d/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/fd91d8ca-fee0-4ca2-bc2c-964db861b4d5/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/4736927e-528e-4b70-b462-aa1eaef69d30/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/07c93283-d3f1-4c7d-8c12-5091ba0222fd/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/47f58bcf-f383-4ffa-802d-647478ff627e/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/7c5dd3d3-e59e-4047-a3cb-ba1db0ed008a/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/2f481fe6-8867-4177-b741-740495d11d3c/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/23ef9220-5aa8-4662-9a6a-f8b74d412864/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/ae8fc97d-c027-4a8f-a78d-c42ba2cd6a12/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/7a808ac3-f32f-4d7a-b2a4-dc8845314e00/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/788973b7-380e-4ea5-af41-dfce2f01551a/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/1ffe1542-d5c3-44a5-8abf-d911aa593f1b/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/096c4402-a145-4414-90c7-fb41b13cb92d/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b8bd3516-2a49-401e-b817-99954842a00d/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/7d865d71-960e-4565-bce6-e79a4d595065/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a50ed1da-034c-42ba-99dc-f8e4759a54b0/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b9b20012-ab6c-4baa-887f-364d0a54dafa/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/c02402b4-9f81-44f0-ab8b-d4ceb6e08f0d/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/f4aa2a65-81c7-4b07-9a25-1b2cf6dacf72/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/65730ef1-f38c-46d5-b4a5-bdabb5f6848a/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/d10a2e32-7566-4c8c-a432-c27888d08b44/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/7f3b0113-f872-4a6c-86d9-5adf47e0a40c/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/6ef51e45-ba69-4cc0-844a-3360fd727474/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/3d78aa73-6e47-4fb7-af6c-d4fe821c0eec/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/debabcec-7233-476b-8b4b-3fe124a86e3a/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a78ea98b-dc82-4065-b25d-b088477a61b6/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/8d9c0590-d14e-4233-b669-8fff4fe7209d/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/958165d5-a583-4e41-8461-47d8c7e22d54/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/42a61973-06df-4028-a067-17264ec924a7/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d31407c6-5eca-4d52-a04d-d3052da25945/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/249a955e-6dd4-46ae-bd88-27c711b76bc6/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b168dc7a-c1dd-4bbe-a253-82077d7baf95/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/cdb509d0-2179-4d87-bb80-77da03d95afa/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/de14b02d-78cf-43e3-b60b-2edf823acc8c/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a5c74ece-cc23-4c14-8fa3-c75428d581a9/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a5bad395-153e-4960-a65e-7a45fa3fb9d8/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/8bc9baf3-4a63-41c8-ab05-4d52b5f0c2ba/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/eb00063e-60ad-4cf1-a40e-25c59a5479e8/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/de60723b-0586-4471-ac27-5782ab27f0f6/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/ca07b489-2b2f-406f-b7dc-37c6e070ae3c/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/6d17a786-9099-4eed-a8d9-ca95ee2a9232/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b54456e2-2603-4ff4-b0a9-d2deea2135bd/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/fe0377ad-e87b-46b2-b868-f22a938cdacd/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/7c931141-c76b-42d7-b6d5-3160073fce32/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a93d265a-6326-4fc2-ab77-b547f0469818/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/c4d01998-32aa-419b-ba08-f4cf7f1e3c0c/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/f2410dc2-95ad-4c63-a2c6-d3890258ade2/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/e08a8cef-bfe2-499b-928d-332e3057ef1b/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/5d0ec845-a7ad-4b1d-93b5-9adc929f25a9/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/bd592de1-aa2e-4082-b14c-3871b1329ff8/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/671f58bb-527a-4c65-8fe1-5160300e2b65/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/80b509cf-3623-4674-910a-e7588ab0fbb6/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/aa4fbf2f-5fa4-435d-bcdb-4479eca312f4/activate "HTTP/1.1 200 "
+00:07:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/235ae654-135a-405e-9f20-4c860290f0dd/activate "HTTP/1.1 200 "
+00:07:49 INFO  utm_gateway.gateway: r014-01 [00d6598f]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-02 [acc905e8]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-03 [4f589959]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-04 [d92ac052]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-05 [fc4f4d8d]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-06 [391295d5]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-07 [405b43ff]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-08 [e42503df]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-09 [90e2031c]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-10 [3224ad39]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-11 [5cad01bb]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-12 [bc190ac5]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-13 [648b8631]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-14 [4ffca337]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-15 [06bb9e4f]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-16 [4158a9c3]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-17 [3ad5eb65]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-18 [44c4f024]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-19 [d5ebec40]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-20 [61996aa5]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-21 [5ed14bba]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-22 [883f602c]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-23 [9309ffb4]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-24 [65674268]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-25 [a211d1a6]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-26 [8aa08fdd]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-27 [cebe729a]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-28 [54a63cd8]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-29 [84cb799c]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-30 [dca1d82a]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-31 [86f35148]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-32 [b9dcfe85]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-33 [f6442527]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-34 [d1df9659]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-35 [838f0107]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-36 [a80982a1]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-37 [c2fd46af]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-38 [28336e14]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-39 [b388a460]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-40 [0610d70f]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-41 [041f09f8]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-42 [4736927e]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-43 [4d43bc47]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-44 [d22a9fc4]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-45 [88bf945c]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-46 [a645aecf]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-47 [1a7f843e]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-48 [50b896ea]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-49 [07c93283]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-50 [7c5dd3d3]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-51 [47f58bcf]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-52 [2f481fe6]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-53 [fd91d8ca]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-54 [b8bd3516]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-55 [23ef9220]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-56 [7a808ac3]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-57 [096c4402]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-58 [1ffe1542]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-59 [788973b7]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-60 [b9b20012]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-61 [ae8fc97d]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-62 [c02402b4]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-63 [7d865d71]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-64 [a50ed1da]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-65 [65730ef1]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-66 [f4aa2a65]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-67 [d10a2e32]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-68 [6ef51e45]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-69 [debabcec]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-70 [42a61973]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-71 [3d78aa73]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-72 [d31407c6]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-73 [b168dc7a]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-74 [249a955e]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-75 [958165d5]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-76 [a5c74ece]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-77 [7f3b0113]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-78 [a78ea98b]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-79 [8d9c0590]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-80 [de60723b]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-81 [8bc9baf3]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-82 [c4d01998]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-83 [a5bad395]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-84 [de14b02d]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-85 [bd592de1]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-86 [eb00063e]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-87 [7c931141]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-88 [cdb509d0]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-89 [fe0377ad]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-90 [6d17a786]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-91 [a93d265a]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-92 [b54456e2]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-93 [5d0ec845]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-94 [80b509cf]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-95 [e08a8cef]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-96 [f2410dc2]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-97 [aa4fbf2f]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-98 [ca07b489]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-99 [671f58bb]: activated at 00:07:49
+00:07:49 INFO  utm_gateway.gateway: r014-100 [235ae654]: activated at 00:07:49
+00:08:36 INFO  utm_gateway.gateway: r014-02 [acc905e8]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-12 in 22 s (now 290 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-01 [00d6598f]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-11 in 22 s (now 289 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-07 [405b43ff]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-17 in 22 s (now 292 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-06 [391295d5]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-16 in 22 s (now 290 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-10 [3224ad39]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-20 in 22 s (now 291 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-22 [883f602c]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-32 in 22 s (now 292 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-26 [8aa08fdd]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-36 in 22 s (now 291 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-21 [5ed14bba]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-31 in 23 s (now 294 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-27 [cebe729a]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-37 in 22 s (now 289 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-38 [28336e14]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-48 in 22 s (now 291 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-41 [041f09f8]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-51 in 22 s (now 291 m horizontal, 0 m vertical); lower id yields
+00:08:36 INFO  utm_gateway.gateway: r014-44 [d22a9fc4]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r014-54 in 22 s (now 291 m horizontal, 0 m vertical); lower id yields
+00:08:44 INFO  utm_gateway.gateway: r014-15 [06bb9e4f]: command CHANGE_ALTITUDE to 53 m: predicted loss of separation with r014-26 in 21 s (now 391 m horizontal, 18 m vertical); lower id yields
+00:08:44 INFO  utm_gateway.gateway: r014-11 [5cad01bb]: command CHANGE_ALTITUDE to 53 m: predicted loss of separation with r014-22 in 21 s (now 393 m horizontal, 18 m vertical); lower id yields
+00:08:44 INFO  utm_gateway.gateway: r014-33 [f6442527]: command CHANGE_ALTITUDE to 53 m: predicted loss of separation with r014-44 in 21 s (now 394 m horizontal, 18 m vertical); lower id yields
+00:08:44 INFO  utm_gateway.gateway: r014-16 [4158a9c3]: command CHANGE_ALTITUDE to 53 m: predicted loss of separation with r014-27 in 21 s (now 393 m horizontal, 18 m vertical); lower id yields
+00:08:46 INFO  utm_gateway.gateway: r014-01 [00d6598f]: command RESUME: encounter with r014-11 resolved
+00:08:46 INFO  utm_gateway.gateway: r014-02 [acc905e8]: command RESUME: encounter with r014-12 resolved
+00:08:46 INFO  utm_gateway.gateway: r014-07 [405b43ff]: command RESUME: encounter with r014-17 resolved
+00:08:46 INFO  utm_gateway.gateway: r014-06 [391295d5]: command RESUME: encounter with r014-16 resolved
+00:08:46 INFO  utm_gateway.gateway: r014-10 [3224ad39]: command RESUME: encounter with r014-20 resolved
+00:08:46 INFO  utm_gateway.gateway: r014-21 [5ed14bba]: command RESUME: encounter with r014-31 resolved
+00:08:46 INFO  utm_gateway.gateway: r014-38 [28336e14]: command RESUME: encounter with r014-48 resolved
+00:08:46 INFO  utm_gateway.gateway: r014-41 [041f09f8]: command RESUME: encounter with r014-51 resolved
+00:08:48 INFO  utm_gateway.gateway: r014-44 [d22a9fc4]: command RESUME: encounter with r014-54 resolved
+00:08:52 INFO  utm_gateway.gateway: r014-15 [06bb9e4f]: command RESUME: encounter with r014-26 resolved
+00:08:52 INFO  utm_gateway.gateway: r014-11 [5cad01bb]: command RESUME: encounter with r014-22 resolved
+00:08:52 INFO  utm_gateway.gateway: r014-33 [f6442527]: command RESUME: encounter with r014-44 resolved
+00:08:52 INFO  utm_gateway.gateway: r014-16 [4158a9c3]: command RESUME: encounter with r014-27 resolved
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/e42503df-f358-4338-a158-59a3a68f9716/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d92ac052-b868-4d23-a94f-3a6ea5d5e10f/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a211d1a6-1b03-4ac9-8b77-05ddbc3e465d/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/61996aa5-4ab2-4060-b160-4c70479cbca2/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/d5ebec40-e3b3-494d-8a9a-490fc51dbe24/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/fc4f4d8d-5528-4c0b-8d2e-a69dca6ce8cb/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/44c4f024-85ac-47f7-97db-07908d201c3e/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/90e2031c-f275-485b-b288-c414bf126398/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/4ffca337-b5fd-47e5-b520-34f499bd5020/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/bc190ac5-7b7a-4f7c-9915-a7bf0b8735a1/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/54a63cd8-4e64-48e0-b37f-5359ee7763f5/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4f589959-b478-4d64-a3fc-5129e38e5e95/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/9309ffb4-9f47-4f51-b8ea-4c10ecd50b2b/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/3ad5eb65-5fa7-4550-b8e9-cabd3ef8dccb/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/648b8631-27de-4de4-852c-5d86ec821cc3/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/65674268-442e-4b96-9c98-64e5d1827318/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b9dcfe85-d6d2-48eb-8e78-d9c325420270/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d1df9659-3a30-4c9a-947e-42a5c4fc09ab/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/dca1d82a-3d1b-4a13-90e1-4c3ab6aed5aa/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/838f0107-9802-41dc-a511-87da5b4a2528/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4d43bc47-fa2f-423d-b812-eb6587fea3b9/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/4736927e-528e-4b70-b462-aa1eaef69d30/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/88bf945c-89ee-4ac0-b7a0-f8d0fbca9de8/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a80982a1-4c58-4d7f-8bc1-f9eeed7f0ec8/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/0610d70f-43cc-447b-9cc8-12feafc858da/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/86f35148-ff0a-4a3a-9a3f-ce697490be4a/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/84cb799c-9f15-489c-a869-2ecaa696942f/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/c2fd46af-c051-4673-91be-c44d686c894b/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b388a460-1772-432d-a72a-5b2c90b47a55/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/1a7f843e-bb6e-4569-820d-ee4a17f364ec/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a645aecf-c6d7-4474-9a66-6741d525e021/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/50b896ea-3769-4781-8f61-153d61648d0d/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/07c93283-d3f1-4c7d-8c12-5091ba0222fd/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/47f58bcf-f383-4ffa-802d-647478ff627e/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/096c4402-a145-4414-90c7-fb41b13cb92d/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/fd91d8ca-fee0-4ca2-bc2c-964db861b4d5/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/23ef9220-5aa8-4662-9a6a-f8b74d412864/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/1ffe1542-d5c3-44a5-8abf-d911aa593f1b/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/2f481fe6-8867-4177-b741-740495d11d3c/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b8bd3516-2a49-401e-b817-99954842a00d/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/788973b7-380e-4ea5-af41-dfce2f01551a/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/c02402b4-9f81-44f0-ab8b-d4ceb6e08f0d/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/ae8fc97d-c027-4a8f-a78d-c42ba2cd6a12/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/7a808ac3-f32f-4d7a-b2a4-dc8845314e00/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/7c5dd3d3-e59e-4047-a3cb-ba1db0ed008a/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b9b20012-ab6c-4baa-887f-364d0a54dafa/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/7d865d71-960e-4565-bce6-e79a4d595065/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a50ed1da-034c-42ba-99dc-f8e4759a54b0/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/f4aa2a65-81c7-4b07-9a25-1b2cf6dacf72/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/65730ef1-f38c-46d5-b4a5-bdabb5f6848a/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/6ef51e45-ba69-4cc0-844a-3360fd727474/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a5c74ece-cc23-4c14-8fa3-c75428d581a9/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/42a61973-06df-4028-a067-17264ec924a7/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/249a955e-6dd4-46ae-bd88-27c711b76bc6/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/d10a2e32-7566-4c8c-a432-c27888d08b44/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/7f3b0113-f872-4a6c-86d9-5adf47e0a40c/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b168dc7a-c1dd-4bbe-a253-82077d7baf95/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/3d78aa73-6e47-4fb7-af6c-d4fe821c0eec/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/debabcec-7233-476b-8b4b-3fe124a86e3a/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a78ea98b-dc82-4065-b25d-b088477a61b6/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d31407c6-5eca-4d52-a04d-d3052da25945/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/de60723b-0586-4471-ac27-5782ab27f0f6/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/8d9c0590-d14e-4233-b669-8fff4fe7209d/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/c4d01998-32aa-419b-ba08-f4cf7f1e3c0c/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/8bc9baf3-4a63-41c8-ab05-4d52b5f0c2ba/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/958165d5-a583-4e41-8461-47d8c7e22d54/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/de14b02d-78cf-43e3-b60b-2edf823acc8c/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/7c931141-c76b-42d7-b6d5-3160073fce32/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/eb00063e-60ad-4cf1-a40e-25c59a5479e8/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/cdb509d0-2179-4d87-bb80-77da03d95afa/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/bd592de1-aa2e-4082-b14c-3871b1329ff8/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a5bad395-153e-4960-a65e-7a45fa3fb9d8/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/5d0ec845-a7ad-4b1d-93b5-9adc929f25a9/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/fe0377ad-e87b-46b2-b868-f22a938cdacd/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a93d265a-6326-4fc2-ab77-b547f0469818/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/80b509cf-3623-4674-910a-e7588ab0fbb6/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/b54456e2-2603-4ff4-b0a9-d2deea2135bd/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/6d17a786-9099-4eed-a8d9-ca95ee2a9232/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/e08a8cef-bfe2-499b-928d-332e3057ef1b/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/ca07b489-2b2f-406f-b7dc-37c6e070ae3c/end "HTTP/1.1 200 "
+00:09:33 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/aa4fbf2f-5fa4-435d-bcdb-4479eca312f4/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/671f58bb-527a-4c65-8fe1-5160300e2b65/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/f2410dc2-95ad-4c63-a2c6-d3890258ade2/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/235ae654-135a-405e-9f20-4c860290f0dd/end "HTTP/1.1 200 "
+00:09:34 INFO  utm_gateway.gateway: r014-03 [4f589959]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-04 [d92ac052]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-05 [fc4f4d8d]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-08 [e42503df]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-09 [90e2031c]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-12 [bc190ac5]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-13 [648b8631]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-14 [4ffca337]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-17 [3ad5eb65]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-18 [44c4f024]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-19 [d5ebec40]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-20 [61996aa5]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-23 [9309ffb4]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-24 [65674268]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-25 [a211d1a6]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-28 [54a63cd8]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-29 [84cb799c]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-30 [dca1d82a]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-31 [86f35148]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-32 [b9dcfe85]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-34 [d1df9659]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-35 [838f0107]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-36 [a80982a1]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-37 [c2fd46af]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-39 [b388a460]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-40 [0610d70f]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-42 [4736927e]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-43 [4d43bc47]: landed and ended at 00:09:33
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/acc905e8-ddaa-4034-889b-3c20e297fdd9/end "HTTP/1.1 200 "
+00:09:34 INFO  utm_gateway.gateway: r014-45 [88bf945c]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-46 [a645aecf]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-47 [1a7f843e]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-48 [50b896ea]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-49 [07c93283]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-50 [7c5dd3d3]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-51 [47f58bcf]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-52 [2f481fe6]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-53 [fd91d8ca]: landed and ended at 00:09:33
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/391295d5-826a-46ff-b589-2f2aab4832f5/end "HTTP/1.1 200 "
+00:09:34 INFO  utm_gateway.gateway: r014-54 [b8bd3516]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-55 [23ef9220]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-56 [7a808ac3]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-57 [096c4402]: landed and ended at 00:09:33
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/00d6598f-c5b6-46d3-a0c6-0667aea0588d/end "HTTP/1.1 200 "
+00:09:34 INFO  utm_gateway.gateway: r014-58 [1ffe1542]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-59 [788973b7]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-60 [b9b20012]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-61 [ae8fc97d]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-62 [c02402b4]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-63 [7d865d71]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-64 [a50ed1da]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-65 [65730ef1]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-66 [f4aa2a65]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-67 [d10a2e32]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-68 [6ef51e45]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-69 [debabcec]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-70 [42a61973]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-71 [3d78aa73]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-72 [d31407c6]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-73 [b168dc7a]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-74 [249a955e]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-75 [958165d5]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-76 [a5c74ece]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-77 [7f3b0113]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-78 [a78ea98b]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-79 [8d9c0590]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-80 [de60723b]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-81 [8bc9baf3]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-82 [c4d01998]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-83 [a5bad395]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-84 [de14b02d]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-85 [bd592de1]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-86 [eb00063e]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-87 [7c931141]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-88 [cdb509d0]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-89 [fe0377ad]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-90 [6d17a786]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-91 [a93d265a]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-92 [b54456e2]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-93 [5d0ec845]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-94 [80b509cf]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-95 [e08a8cef]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-96 [f2410dc2]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-97 [aa4fbf2f]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-98 [ca07b489]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-99 [671f58bb]: landed and ended at 00:09:33
+00:09:34 INFO  utm_gateway.gateway: r014-100 [235ae654]: landed and ended at 00:09:33
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/883f602c-58bc-4cdc-bf52-42bddfa1228a/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/cebe729a-1116-4699-bd5a-4a115be9b9de/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/3224ad39-783b-4bef-a10a-b7d356a22b15/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/405b43ff-7ca6-4e30-8b33-0c086e9e5019/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/5ed14bba-2e35-4e5a-b553-4859fa97a18e/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/041f09f8-dba3-4795-871f-ae55732fb8e6/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d22a9fc4-4b58-45b9-92b6-5919241d29b8/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/8aa08fdd-10b3-4d39-84c2-454577fd1449/end "HTTP/1.1 200 "
+00:09:34 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/28336e14-a2c1-416e-b456-766c3a59115e/end "HTTP/1.1 200 "
+00:09:35 INFO  utm_gateway.gateway: r014-01 [00d6598f]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-02 [acc905e8]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-06 [391295d5]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-07 [405b43ff]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-10 [3224ad39]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-21 [5ed14bba]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-22 [883f602c]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-26 [8aa08fdd]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-27 [cebe729a]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-38 [28336e14]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-41 [041f09f8]: landed and ended at 00:09:34
+00:09:35 INFO  utm_gateway.gateway: r014-44 [d22a9fc4]: landed and ended at 00:09:34
+00:09:35 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/4158a9c3-637b-45b5-9dfa-dc03dc3585ce/end "HTTP/1.1 200 "
+00:09:35 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/5cad01bb-aa56-416e-b7ce-f20bcbbd6af8/end "HTTP/1.1 200 "
+00:09:35 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/06bb9e4f-6d7b-4a11-8032-22f90634e409/end "HTTP/1.1 200 "
+00:09:35 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/f6442527-68b3-430b-96d9-6015ce9f2fef/end "HTTP/1.1 200 "
+00:09:36 INFO  utm_gateway.gateway: r014-11 [5cad01bb]: landed and ended at 00:09:35
+00:09:36 INFO  utm_gateway.gateway: r014-15 [06bb9e4f]: landed and ended at 00:09:35
+00:09:36 INFO  utm_gateway.gateway: r014-16 [4158a9c3]: landed and ended at 00:09:35
+00:09:36 INFO  utm_gateway.gateway: r014-33 [f6442527]: landed and ended at 00:09:35
+00:09:37 WARNING utm_gateway.gateway: tick loop overran its period 10 time(s); telemetry rate fell below 1.0 Hz
+drone      uss    intent    state     reports  max gap cmds  note
+r014-01    uss-a  00d6598f  FINISHED      104     1.4s    2  
+r014-02    uss-b  acc905e8  FINISHED      104     1.4s    2  
+r014-03    uss-a  4f589959  FINISHED      103     1.4s    0  
+r014-04    uss-b  d92ac052  FINISHED      103     1.4s    0  
+r014-05    uss-a  fc4f4d8d  FINISHED      103     1.4s    0  
+r014-06    uss-b  391295d5  FINISHED      104     1.4s    2  
+r014-07    uss-a  405b43ff  FINISHED      104     1.4s    2  
+r014-08    uss-b  e42503df  FINISHED      103     1.4s    0  
+r014-09    uss-a  90e2031c  FINISHED      103     1.4s    0  
+r014-10    uss-b  3224ad39  FINISHED      104     1.4s    2  
+r014-11    uss-a  5cad01bb  FINISHED      105     1.4s    2  
+r014-12    uss-b  bc190ac5  FINISHED      103     1.4s    0  
+r014-13    uss-a  648b8631  FINISHED      103     1.4s    0  
+r014-14    uss-b  4ffca337  FINISHED      103     1.4s    0  
+r014-15    uss-a  06bb9e4f  FINISHED      105     1.4s    2  
+r014-16    uss-b  4158a9c3  FINISHED      105     1.4s    2  
+r014-17    uss-a  3ad5eb65  FINISHED      103     1.4s    0  
+r014-18    uss-b  44c4f024  FINISHED      103     1.4s    0  
+r014-19    uss-a  d5ebec40  FINISHED      103     1.4s    0  
+r014-20    uss-b  61996aa5  FINISHED      103     1.4s    0  
+r014-21    uss-a  5ed14bba  FINISHED      104     1.4s    2  
+r014-22    uss-b  883f602c  FINISHED      104     1.4s    1  
+r014-23    uss-a  9309ffb4  FINISHED      103     1.4s    0  
+r014-24    uss-b  65674268  FINISHED      103     1.4s    0  
+r014-25    uss-a  a211d1a6  FINISHED      103     1.4s    0  
+r014-26    uss-b  8aa08fdd  FINISHED      104     1.4s    1  
+r014-27    uss-a  cebe729a  FINISHED      104     1.4s    1  
+r014-28    uss-b  54a63cd8  FINISHED      103     1.4s    0  
+r014-29    uss-a  84cb799c  FINISHED      103     1.4s    0  
+r014-30    uss-b  dca1d82a  FINISHED      103     1.4s    0  
+r014-31    uss-a  86f35148  FINISHED      103     1.4s    0  
+r014-32    uss-b  b9dcfe85  FINISHED      103     1.4s    0  
+r014-33    uss-a  f6442527  FINISHED      105     1.4s    2  
+r014-34    uss-b  d1df9659  FINISHED      103     1.4s    0  
+r014-35    uss-a  838f0107  FINISHED      103     1.4s    0  
+r014-36    uss-b  a80982a1  FINISHED      103     1.4s    0  
+r014-37    uss-a  c2fd46af  FINISHED      103     1.4s    0  
+r014-38    uss-b  28336e14  FINISHED      104     1.4s    2  
+r014-39    uss-a  b388a460  FINISHED      103     1.4s    0  
+r014-40    uss-b  0610d70f  FINISHED      103     1.4s    0  
+r014-41    uss-a  041f09f8  FINISHED      104     1.4s    2  
+r014-42    uss-b  4736927e  FINISHED      103     1.4s    0  
+r014-43    uss-a  4d43bc47  FINISHED      103     1.4s    0  
+r014-44    uss-b  d22a9fc4  FINISHED      104     1.4s    2  
+r014-45    uss-a  88bf945c  FINISHED      103     1.4s    0  
+r014-46    uss-b  a645aecf  FINISHED      103     1.4s    0  
+r014-47    uss-a  1a7f843e  FINISHED      103     1.4s    0  
+r014-48    uss-b  50b896ea  FINISHED      103     1.4s    0  
+r014-49    uss-a  07c93283  FINISHED      103     1.4s    0  
+r014-50    uss-b  7c5dd3d3  FINISHED      103     1.4s    0  
+r014-51    uss-a  47f58bcf  FINISHED      103     1.4s    0  
+r014-52    uss-b  2f481fe6  FINISHED      103     1.4s    0  
+r014-53    uss-a  fd91d8ca  FINISHED      103     1.4s    0  
+r014-54    uss-b  b8bd3516  FINISHED      103     1.4s    0  
+r014-55    uss-a  23ef9220  FINISHED      103     1.4s    0  
+r014-56    uss-b  7a808ac3  FINISHED      103     1.4s    0  
+r014-57    uss-a  096c4402  FINISHED      103     1.4s    0  
+r014-58    uss-b  1ffe1542  FINISHED      103     1.4s    0  
+r014-59    uss-a  788973b7  FINISHED      103     1.4s    0  
+r014-60    uss-b  b9b20012  FINISHED      103     1.4s    0  
+r014-61    uss-a  ae8fc97d  FINISHED      103     1.4s    0  
+r014-62    uss-b  c02402b4  FINISHED      103     1.4s    0  
+r014-63    uss-a  7d865d71  FINISHED      103     1.4s    0  
+r014-64    uss-b  a50ed1da  FINISHED      103     1.4s    0  
+r014-65    uss-a  65730ef1  FINISHED      103     1.4s    0  
+r014-66    uss-b  f4aa2a65  FINISHED      103     1.4s    0  
+r014-67    uss-a  d10a2e32  FINISHED      103     1.4s    0  
+r014-68    uss-b  6ef51e45  FINISHED      103     1.4s    0  
+r014-69    uss-a  debabcec  FINISHED      103     1.4s    0  
+r014-70    uss-b  42a61973  FINISHED      103     1.4s    0  
+r014-71    uss-a  3d78aa73  FINISHED      103     1.4s    0  
+r014-72    uss-b  d31407c6  FINISHED      103     1.4s    0  
+r014-73    uss-a  b168dc7a  FINISHED      103     1.4s    0  
+r014-74    uss-b  249a955e  FINISHED      103     1.4s    0  
+r014-75    uss-a  958165d5  FINISHED      103     1.4s    0  
+r014-76    uss-b  a5c74ece  FINISHED      103     1.4s    0  
+r014-77    uss-a  7f3b0113  FINISHED      103     1.4s    0  
+r014-78    uss-b  a78ea98b  FINISHED      103     1.4s    0  
+r014-79    uss-a  8d9c0590  FINISHED      103     1.4s    0  
+r014-80    uss-b  de60723b  FINISHED      103     1.4s    0  
+r014-81    uss-a  8bc9baf3  FINISHED      103     1.4s    0  
+r014-82    uss-b  c4d01998  FINISHED      103     1.4s    0  
+r014-83    uss-a  a5bad395  FINISHED      103     1.4s    0  
+r014-84    uss-b  de14b02d  FINISHED      103     1.4s    0  
+r014-85    uss-a  bd592de1  FINISHED      103     1.4s    0  
+r014-86    uss-b  eb00063e  FINISHED      103     1.4s    0  
+r014-87    uss-a  7c931141  FINISHED      103     1.4s    0  
+r014-88    uss-b  cdb509d0  FINISHED      103     1.4s    0  
+r014-89    uss-a  fe0377ad  FINISHED      103     1.4s    0  
+r014-90    uss-b  6d17a786  FINISHED      103     1.4s    0  
+r014-91    uss-a  a93d265a  FINISHED      103     1.4s    0  
+r014-92    uss-b  b54456e2  FINISHED      103     1.4s    0  
+r014-93    uss-a  5d0ec845  FINISHED      103     1.4s    0  
+r014-94    uss-b  80b509cf  FINISHED      103     1.4s    0  
+r014-95    uss-a  e08a8cef  FINISHED      103     1.4s    0  
+r014-96    uss-b  f2410dc2  FINISHED      103     1.4s    0  
+r014-97    uss-a  aa4fbf2f  FINISHED      103     1.4s    0  
+r014-98    uss-b  ca07b489  FINISHED      103     1.4s    0  
+r014-99    uss-a  671f58bb  FINISHED      103     1.4s    0  
+r014-100   uss-b  235ae654  FINISHED      103     1.4s    0  
+command latency (USS issue -> drone): median 613 ms, max 883 ms
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  r014-16 / r014-26: closest 243 m at <15 m vertical
+  r014-11 / r014-21: closest 244 m at <15 m vertical
+  r014-15 / r014-25: closest 247 m at <15 m vertical
+  r014-33 / r014-43: closest 248 m at <15 m vertical
+  r014-17 / r014-27: closest 260 m at <15 m vertical
+  r014-34 / r014-44: closest 262 m at <15 m vertical
+  r014-12 / r014-22: closest 263 m at <15 m vertical
+  r014-31 / r014-41: closest 263 m at <15 m vertical
+  r014-28 / r014-38: closest 264 m at <15 m vertical
+  r014-37 / r014-38: closest 268 m at <15 m vertical
+kafka: 10320 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r014.gateway.json

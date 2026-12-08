@@ -1,0 +1,26 @@
+00:13:23 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+00:13:23 INFO  utm_gateway.scenario: r019-01 via http://localhost:8082: ACCEPTED 
+00:13:23 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+00:13:23 INFO  utm_gateway.scenario: r019-02 via http://localhost:8083: ACCEPTED 
+2/2 plans accepted; flying them (time scale x1.0)
+r019-01 will stray into r019-02's volume 40-100 s after take-off
+00:13:23 INFO  utm_gateway.metrics: metrics on :9102/metrics
+00:13:44 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/65b5cbe5-fc14-417e-a07b-fe34c0a4eb7c/activate "HTTP/1.1 200 "
+00:13:44 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b153f179-c09a-4f7f-8139-a461649900f3/activate "HTTP/1.1 200 "
+00:13:45 INFO  utm_gateway.gateway: r019-01 [b153f179]: activated at 00:13:45
+00:13:45 INFO  utm_gateway.gateway: r019-02 [65b5cbe5]: activated at 00:13:45
+00:14:24 INFO  utm_gateway: r019-01: FAULT injected, straying off its plan
+00:14:55 INFO  utm_gateway.gateway: r019-01 [b153f179]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r019-02 in 2 s (now 93 m horizontal, 0 m vertical); own drone is nonconforming
+00:15:18 INFO  utm_gateway.gateway: r019-01 [b153f179]: command RESUME: encounter with r019-02 resolved
+00:16:02 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b153f179-c09a-4f7f-8139-a461649900f3/end "HTTP/1.1 200 "
+00:16:03 INFO  utm_gateway.gateway: r019-01 [b153f179]: landed and ended at 00:16:02
+00:16:12 WARNING utm_gateway.gateway: r019-02: landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it
+00:16:12 INFO  utm_gateway.gateway: r019-02 [65b5cbe5]: landed and ended at 00:15:59
+drone      uss    intent    state     reports  max gap cmds  note
+r019-01    uss-a  b153f179  FINISHED      138     1.0s    2  
+r019-02    uss-b  65b5cbe5  FINISHED      135     1.0s    0  landed but could not end intent: [WinError 10061] No connection could be made because the target machine actively refused it
+command latency (USS issue -> drone): median 27 ms, max 27 ms
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  r019-01 / r019-02: closest 51 m at <15 m vertical
+kafka: 273 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r019.gateway.json

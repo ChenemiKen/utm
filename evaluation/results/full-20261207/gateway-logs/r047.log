@@ -1,0 +1,18 @@
+01:34:47 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:34:47 INFO  utm_gateway.scenario: r047-01 via http://localhost:8082: ACCEPTED 
+1/1 plans accepted; flying them (time scale x1.0)
+r047-intruder (unmanaged) enters head-on 40 s after take-off
+01:34:48 INFO  utm_gateway.metrics: metrics on :9102/metrics
+01:35:08 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/139070e0-596c-4519-bdad-8679f0df3fa5/activate "HTTP/1.1 200 "
+01:35:09 INFO  utm_gateway.gateway: r047-01 [139070e0]: activated at 01:35:09
+01:35:48 INFO  utm_gateway.gateway: r047-intruder [unmanaged]: unmanaged flight started at 01:35:48
+01:37:24 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/139070e0-596c-4519-bdad-8679f0df3fa5/end "HTTP/1.1 200 "
+01:37:25 INFO  utm_gateway.gateway: r047-01 [139070e0]: landed and ended at 01:37:24
+01:37:29 INFO  utm_gateway.gateway: r047-intruder [unmanaged]: left the area at 01:37:29
+drone      uss    intent    state     reports  max gap cmds  note
+r047-01    uss-a  139070e0  FINISHED      136     1.0s    0  
+r047-intruder none   unmanaged FINISHED      102     1.0s    0  
+separation (H 50 m / V 15 m): 25 violation tick(s) across 1 pair(s)
+  r047-01 / r047-intruder: closest 7 m at <15 m vertical, VIOLATED for 25 tick(s)
+kafka: 238 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r047.gateway.json

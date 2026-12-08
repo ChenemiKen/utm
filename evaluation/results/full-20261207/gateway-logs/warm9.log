@@ -1,0 +1,19 @@
+01:26:32 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:26:32 INFO  utm_gateway.scenario: warm9-01 via http://localhost:8082: ACCEPTED 
+01:26:32 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:26:32 INFO  utm_gateway.scenario: warm9-02 via http://localhost:8082: ACCEPTED 
+2/2 plans accepted; flying them (time scale x1.0)
+01:26:40 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/41240e21-10b7-4990-8b8a-6c50b9aab79a/activate "HTTP/1.1 200 "
+01:26:40 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a2bbbe92-39d0-4fee-ab6e-7ed2116fda6b/activate "HTTP/1.1 200 "
+01:26:41 INFO  utm_gateway.gateway: warm9-01 [a2bbbe92]: activated at 01:26:41
+01:26:41 INFO  utm_gateway.gateway: warm9-02 [41240e21]: activated at 01:26:41
+01:27:11 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/a2bbbe92-39d0-4fee-ab6e-7ed2116fda6b/end "HTTP/1.1 200 "
+01:27:11 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/41240e21-10b7-4990-8b8a-6c50b9aab79a/end "HTTP/1.1 200 "
+01:27:12 INFO  utm_gateway.gateway: warm9-01 [a2bbbe92]: landed and ended at 01:27:11
+01:27:12 INFO  utm_gateway.gateway: warm9-02 [41240e21]: landed and ended at 01:27:11
+drone      uss    intent    state     reports  max gap cmds  note
+warm9-01   central a2bbbe92  FINISHED       31     1.0s    0  
+warm9-02   central 41240e21  FINISHED       31     1.0s    0  
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  warm9-01 / warm9-02: closest 300 m at <15 m vertical
+kafka: 62 delivered, 0 failed

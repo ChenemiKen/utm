@@ -1,0 +1,102 @@
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:45 INFO  utm_gateway.scenario: r038-03 via http://localhost:8082: ACCEPTED 
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:45 INFO  utm_gateway.scenario: r038-05 via http://localhost:8082: ALTERNATIVE->ACCEPTED 
+01:12:45 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:46 INFO  utm_gateway.scenario: r038-04 via http://localhost:8082: ALTERNATIVEx2->ACCEPTED 
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:46 INFO  utm_gateway.scenario: r038-10 via http://localhost:8082: ALTERNATIVEx2->ACCEPTED 
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:46 INFO  utm_gateway.scenario: r038-06 via http://localhost:8082: ALTERNATIVEx3->ACCEPTED 
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-13 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:46 INFO  utm_gateway.scenario: r038-11 via http://localhost:8082: ALTERNATIVEx4->ACCEPTED 
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-07 via http://localhost:8082: ALTERNATIVEx5->ALTERNATIVE_OFFERED requested volume conflicts with 1 existing intent(s); suggested alternative is currently free but not reserved
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-08 via http://localhost:8082: ALTERNATIVEx5->ALTERNATIVE_OFFERED requested volume conflicts with 1 existing intent(s); suggested alternative is currently free but not reserved
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-14 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:46 INFO  utm_gateway.scenario: r038-09 via http://localhost:8082: ALTERNATIVEx5->ACCEPTED 
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-15 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-01 via http://localhost:8082: ALTERNATIVEx5->ALTERNATIVE_OFFERED requested volume conflicts with 1 existing intent(s); suggested alternative is currently free but not reserved
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:12:46 INFO  utm_gateway.scenario: r038-12 via http://localhost:8082: ALTERNATIVEx3->ACCEPTED 
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-18 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-02 via http://localhost:8082: ALTERNATIVEx5->ALTERNATIVE_OFFERED requested volume conflicts with 1 existing intent(s); suggested alternative is currently free but not reserved
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-16 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-20 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-19 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  utm_gateway.scenario: r038-17 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-21 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-22 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-23 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-24 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-26 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 409 "
+01:12:46 INFO  utm_gateway.scenario: r038-28 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  utm_gateway.scenario: r038-25 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  utm_gateway.scenario: r038-27 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  utm_gateway.scenario: r038-30 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+01:12:46 INFO  utm_gateway.scenario: r038-29 via http://localhost:8082: REJECTED_CONFLICT requested volume conflicts with 1 existing intent(s); no free alternative found within the search limits
+8/30 plans accepted in 1.1 s (book only)
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r038.gateway.json

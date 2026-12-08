@@ -1,0 +1,93 @@
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-04 via http://localhost:8083: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-01 via http://localhost:8082: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-02 via http://localhost:8083: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-03 via http://localhost:8082: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-06 via http://localhost:8083: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-07 via http://localhost:8082: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-08 via http://localhost:8083: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-09 via http://localhost:8082: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-10 via http://localhost:8083: ACCEPTED 
+23:49:27 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:49:27 INFO  utm_gateway.scenario: r007-05 via http://localhost:8082: ACCEPTED 
+10/10 plans accepted; flying them (time scale x1.0)
+23:49:27 INFO  utm_gateway.metrics: metrics on :9102/metrics
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/d879cc0f-e7c8-48b8-b1ce-d1fb17354b54/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/04a02e83-c3b3-4da2-b05b-fa04d1770d66/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4cbfab76-5da8-4834-9b8a-8d3f8c7ce8be/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/e0ef4cec-48a9-4230-b1aa-212a96746f85/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/88159c27-20ce-45f0-bd04-ac1ed4bf9d85/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/52c3f84c-6b6d-4009-8633-394ca37bfac8/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/e999017d-590c-4f0b-b272-ca959f4d3472/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d2211b61-1355-4746-bdc7-239d1194a5b7/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a8fa91c4-cbea-4552-8355-ecd2fedad9e8/activate "HTTP/1.1 200 "
+23:49:58 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/0b2357ee-962f-4f9d-93d6-dcc13d95273c/activate "HTTP/1.1 200 "
+23:49:59 INFO  utm_gateway.gateway: r007-01 [e0ef4cec]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-02 [0b2357ee]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-03 [52c3f84c]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-04 [04a02e83]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-05 [d879cc0f]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-06 [88159c27]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-07 [4cbfab76]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-08 [a8fa91c4]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-09 [e999017d]: activated at 23:49:59
+23:49:59 INFO  utm_gateway.gateway: r007-10 [d2211b61]: activated at 23:49:59
+23:50:45 INFO  utm_gateway.gateway: r007-03 [52c3f84c]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r007-07 in 25 s (now 287 m horizontal, 0 m vertical); lower id yields
+23:50:45 INFO  utm_gateway.gateway: r007-05 [d879cc0f]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r007-09 in 25 s (now 291 m horizontal, 0 m vertical); lower id yields
+23:50:45 INFO  utm_gateway.gateway: r007-02 [0b2357ee]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r007-06 in 26 s (now 290 m horizontal, 0 m vertical); lower id yields
+23:50:55 INFO  utm_gateway.gateway: r007-02 [0b2357ee]: command RESUME: encounter with r007-06 resolved
+23:50:55 INFO  utm_gateway.gateway: r007-03 [52c3f84c]: command RESUME: encounter with r007-07 resolved
+23:50:55 INFO  utm_gateway.gateway: r007-05 [d879cc0f]: command RESUME: encounter with r007-09 resolved
+23:51:42 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/4cbfab76-5da8-4834-9b8a-8d3f8c7ce8be/end "HTTP/1.1 200 "
+23:51:42 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/e999017d-590c-4f0b-b272-ca959f4d3472/end "HTTP/1.1 200 "
+23:51:42 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/88159c27-20ce-45f0-bd04-ac1ed4bf9d85/end "HTTP/1.1 200 "
+23:51:42 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/e0ef4cec-48a9-4230-b1aa-212a96746f85/end "HTTP/1.1 200 "
+23:51:42 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/a8fa91c4-cbea-4552-8355-ecd2fedad9e8/end "HTTP/1.1 200 "
+23:51:43 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/04a02e83-c3b3-4da2-b05b-fa04d1770d66/end "HTTP/1.1 200 "
+23:51:43 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/d2211b61-1355-4746-bdc7-239d1194a5b7/end "HTTP/1.1 200 "
+23:51:43 INFO  utm_gateway.gateway: r007-01 [e0ef4cec]: landed and ended at 23:51:42
+23:51:43 INFO  utm_gateway.gateway: r007-04 [04a02e83]: landed and ended at 23:51:42
+23:51:43 INFO  utm_gateway.gateway: r007-06 [88159c27]: landed and ended at 23:51:42
+23:51:43 INFO  utm_gateway.gateway: r007-07 [4cbfab76]: landed and ended at 23:51:42
+23:51:43 INFO  utm_gateway.gateway: r007-08 [a8fa91c4]: landed and ended at 23:51:42
+23:51:43 INFO  utm_gateway.gateway: r007-09 [e999017d]: landed and ended at 23:51:42
+23:51:43 INFO  utm_gateway.gateway: r007-10 [d2211b61]: landed and ended at 23:51:42
+23:51:44 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/d879cc0f-e7c8-48b8-b1ce-d1fb17354b54/end "HTTP/1.1 200 "
+23:51:44 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/0b2357ee-962f-4f9d-93d6-dcc13d95273c/end "HTTP/1.1 200 "
+23:51:44 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/52c3f84c-6b6d-4009-8633-394ca37bfac8/end "HTTP/1.1 200 "
+23:51:45 INFO  utm_gateway.gateway: r007-02 [0b2357ee]: landed and ended at 23:51:44
+23:51:45 INFO  utm_gateway.gateway: r007-03 [52c3f84c]: landed and ended at 23:51:44
+23:51:45 INFO  utm_gateway.gateway: r007-05 [d879cc0f]: landed and ended at 23:51:44
+drone      uss    intent    state     reports  max gap cmds  note
+r007-01    uss-a  e0ef4cec  FINISHED      104     1.0s    0  
+r007-02    uss-b  0b2357ee  FINISHED      106     1.0s    2  
+r007-03    uss-a  52c3f84c  FINISHED      106     1.0s    2  
+r007-04    uss-b  04a02e83  FINISHED      104     1.0s    0  
+r007-05    uss-a  d879cc0f  FINISHED      106     1.0s    2  
+r007-06    uss-b  88159c27  FINISHED      104     1.0s    0  
+r007-07    uss-a  4cbfab76  FINISHED      104     1.0s    0  
+r007-08    uss-b  a8fa91c4  FINISHED      104     1.0s    0  
+r007-09    uss-a  e999017d  FINISHED      104     1.0s    0  
+r007-10    uss-b  d2211b61  FINISHED      104     1.0s    0  
+command latency (USS issue -> drone): median 44 ms, max 66 ms
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  r007-01 / r007-02: closest 267 m at <15 m vertical
+  r007-01 / r007-05: closest 269 m at <15 m vertical
+  r007-05 / r007-06: closest 296 m at <15 m vertical
+  r007-06 / r007-07: closest 296 m at <15 m vertical
+  r007-06 / r007-10: closest 296 m at <15 m vertical
+  r007-07 / r007-08: closest 297 m at <15 m vertical
+  r007-02 / r007-03: closest 297 m at <15 m vertical
+  r007-02 / r007-06: closest 297 m at <15 m vertical
+  r007-03 / r007-04: closest 297 m at <15 m vertical
+  r007-05 / r007-09: closest 297 m at <15 m vertical
+kafka: 1046 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r007.gateway.json

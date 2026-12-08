@@ -1,0 +1,26 @@
+23:40:49 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+23:40:49 INFO  utm_gateway.scenario: r004-01 via http://localhost:8082: ACCEPTED 
+23:40:49 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+23:40:49 INFO  utm_gateway.scenario: r004-02 via http://localhost:8083: ACCEPTED 
+2/2 plans accepted; flying them (time scale x1.0)
+r004-01 will stray into r004-02's volume 40-100 s after take-off
+23:40:49 INFO  utm_gateway.metrics: metrics on :9102/metrics
+23:41:10 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/becefe4d-d2b2-4542-9fc3-6ab4398ff8c4/activate "HTTP/1.1 200 "
+23:41:10 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b5255da4-1f3b-4ea7-831c-9d3877e761a7/activate "HTTP/1.1 200 "
+23:41:11 INFO  utm_gateway.gateway: r004-01 [b5255da4]: activated at 23:41:11
+23:41:11 INFO  utm_gateway.gateway: r004-02 [becefe4d]: activated at 23:41:11
+23:41:50 INFO  utm_gateway: r004-01: FAULT injected, straying off its plan
+23:41:56 INFO  utm_gateway.gateway: r004-01 [b5255da4]: command CHANGE_ALTITUDE to 97 m: predicted loss of separation with r004-02 in 28 s (now 286 m horizontal, 0 m vertical); lower id yields
+23:42:33 INFO  utm_gateway.gateway: r004-01 [b5255da4]: command RESUME: encounter with r004-02 resolved
+23:43:25 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/becefe4d-d2b2-4542-9fc3-6ab4398ff8c4/end "HTTP/1.1 200 "
+23:43:26 INFO  utm_gateway.gateway: r004-02 [becefe4d]: landed and ended at 23:43:25
+23:43:26 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/b5255da4-1f3b-4ea7-831c-9d3877e761a7/end "HTTP/1.1 200 "
+23:43:27 INFO  utm_gateway.gateway: r004-01 [b5255da4]: landed and ended at 23:43:26
+drone      uss    intent    state     reports  max gap cmds  note
+r004-01    uss-a  b5255da4  FINISHED      136     1.0s    2  
+r004-02    uss-b  becefe4d  FINISHED      135     1.0s    0  
+command latency (USS issue -> drone): median 29 ms, max 29 ms
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  r004-01 / r004-02: closest 248 m at <15 m vertical
+kafka: 271 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r004.gateway.json

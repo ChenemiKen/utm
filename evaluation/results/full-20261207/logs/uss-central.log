@@ -1,0 +1,1479 @@
+
+===== start 2026-12-08 00:43:00: java -Xmx512m -jar C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar --server.port=8082 --utm.uss.id=central --utm.weather.mode=stub --utm.tactical.avoidance=true
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-12-08T00:43:01.700Z  INFO 43520 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Starting UssNodeApplication v0.1.0-SNAPSHOT using Java 25.0.4.1 with PID 43520 (C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar started by chenemiken in C:\Users\chenemiken\Documents\code\utm-dissertation)
+2026-12-08T00:43:01.708Z  INFO 43520 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T00:43:03.345Z  INFO 43520 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-08T00:43:03.350Z  INFO 43520 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-08T00:43:03.421Z  INFO 43520 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 0 Redis repository interfaces.
+2026-12-08T00:43:04.782Z  INFO 43520 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-12-08T00:43:04.833Z  INFO 43520 --- [uss-node] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T00:43:04.833Z  INFO 43520 --- [uss-node] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-12-08T00:43:04.926Z  INFO 43520 --- [uss-node] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3128 ms
+2026-12-08T00:43:10.062Z  INFO 43520 --- [uss-node] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoints beneath base path '/actuator'
+2026-12-08T00:43:10.354Z  INFO 43520 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2026-12-08T00:43:10.458Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-uss-central-tactical-1
+	client.rack = 
+	config.providers = []
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = uss-central-tactical
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	share.acknowledgement.mode = implicit
+	share.acquire.mode = BATCH_OPTIMIZED
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-08T00:43:10.562Z  INFO 43520 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T00:43:10.861Z  INFO 43520 --- [uss-node] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T00:43:10.861Z  INFO 43520 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T00:43:10.867Z  INFO 43520 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-08T00:43:10.966Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T00:43:10.967Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T00:43:10.967Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796690590963
+2026-12-08T00:43:11.008Z  INFO 43520 --- [uss-node] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Subscribed to topic(s): utm.telemetry
+2026-12-08T00:43:11.073Z  INFO 43520 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Started UssNodeApplication in 10.138 seconds (process running for 10.881)
+2026-12-08T00:43:11.113Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ProducerConfig values: 
+	acks = -1
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = uss-node-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	config.providers = []
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transaction.two.phase.commit.enable = false
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-08T00:43:11.124Z  INFO 43520 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T00:43:11.193Z  INFO 43520 --- [uss-node] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=uss-node-producer-1] Instantiated an idempotent producer.
+2026-12-08T00:43:11.264Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T00:43:11.264Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T00:43:11.265Z  INFO 43520 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796690591264
+2026-12-08T00:43:12.165Z  INFO 43520 --- [uss-node] [node-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=uss-node-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T00:43:12.165Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T00:43:12.168Z  INFO 43520 --- [uss-node] [node-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=uss-node-producer-1] ProducerId set to 1090 with epoch 0
+2026-12-08T00:43:12.172Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false)
+2026-12-08T00:43:12.175Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T00:43:12.229Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Request joining group due to: need to re-join with the given member-id: consumer-uss-central-tactical-1-229a30c8-2fb1-4525-9fcf-61760935b892
+2026-12-08T00:43:12.231Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T00:43:12.239Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully joined group with generation Generation{generationId=7, memberId='consumer-uss-central-tactical-1-229a30c8-2fb1-4525-9fcf-61760935b892', protocol='range'}
+2026-12-08T00:43:12.254Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Finished assignment for group at generation 7: {consumer-uss-central-tactical-1-229a30c8-2fb1-4525-9fcf-61760935b892=Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])}
+2026-12-08T00:43:12.266Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully synced group in generation Generation{generationId=7, memberId='consumer-uss-central-tactical-1-229a30c8-2fb1-4525-9fcf-61760935b892', protocol='range'}
+2026-12-08T00:43:12.266Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Notifying assignor about the new Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])
+2026-12-08T00:43:12.271Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Adding newly assigned partitions: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T00:43:12.297Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-0 to the committed offset FetchPosition{offset=14559, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T00:43:12.301Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-2 to the committed offset FetchPosition{offset=18600, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T00:43:12.301Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-1 to the committed offset FetchPosition{offset=21050, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T00:43:12.305Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : uss-central-tactical: partitions assigned: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T00:43:12.434Z  INFO 43520 --- [uss-node] [           main] io.utm.uss.WarmUp                        : warm-up done: Kafka metadata for utm.alerts and utm.commands, Redis connection
+2026-12-08T00:45:09.632Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r027-01 vs r027-02 loss of separation in 29 s
+2026-12-08T00:45:09.634Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r027-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r027-02 in 29 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:45:09.642Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r027-02 vs r027-01 loss of separation in 29 s
+2026-12-08T00:45:10.622Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r027-01 vs r027-02 
+2026-12-08T00:45:10.628Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r027-02 vs r027-01 
+2026-12-08T00:45:13.619Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r027-01  29 m outside its footprint
+2026-12-08T00:45:42.615Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r027-01  back inside its volume
+2026-12-08T00:45:45.615Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r027-01 -> RESUME : encounter with r027-02 resolved
+2026-12-08T00:47:59.015Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r028-02 vs r028-01 loss of separation in 29 s
+2026-12-08T00:47:59.022Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r028-01 vs r028-02 loss of separation in 29 s
+2026-12-08T00:47:59.023Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r028-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r028-02 in 29 s (now 292 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:48:00.019Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r028-02 vs r028-01 
+2026-12-08T00:48:00.051Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r028-01 vs r028-02 
+2026-12-08T00:48:02.996Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r028-01  28 m outside its footprint
+2026-12-08T00:48:34.002Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r028-01  back inside its volume
+2026-12-08T00:48:37.007Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r028-01 -> RESUME : encounter with r028-02 resolved
+2026-12-08T00:50:49.314Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r029-02 vs r029-01 loss of separation in 29 s
+2026-12-08T00:50:50.295Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r029-02 vs r029-01 
+2026-12-08T00:50:50.300Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r029-01 vs r029-02 loss of separation in 28 s
+2026-12-08T00:50:50.300Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r029-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r029-02 in 28 s (now 287 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:50:51.302Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r029-01 vs r029-02 
+2026-12-08T00:50:53.310Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r029-01  30 m outside its footprint
+2026-12-08T00:51:25.293Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r029-01  back inside its volume
+2026-12-08T00:51:28.311Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r029-01 -> RESUME : encounter with r029-02 resolved
+2026-12-08T00:53:52.841Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r030-01 vs r030-05 loss of separation in 25 s
+2026-12-08T00:53:52.841Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r030-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r030-05 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:53:52.847Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r030-02 vs r030-06 loss of separation in 26 s
+2026-12-08T00:53:52.848Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r030-02 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r030-06 in 26 s (now 290 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:53:52.855Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r030-03 vs r030-07 loss of separation in 25 s
+2026-12-08T00:53:52.855Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r030-03 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r030-07 in 25 s (now 287 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:53:53.839Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r030-01 vs r030-05 
+2026-12-08T00:53:53.846Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r030-02 vs r030-06 
+2026-12-08T00:53:53.853Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r030-03 vs r030-07 
+2026-12-08T00:54:02.851Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r030-01 -> RESUME : encounter with r030-05 resolved
+2026-12-08T00:54:02.856Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r030-02 -> RESUME : encounter with r030-06 resolved
+2026-12-08T00:54:02.862Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r030-03 -> RESUME : encounter with r030-07 resolved
+2026-12-08T00:54:03.865Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r030-08 vs r030-04 loss of separation in 29 s
+2026-12-08T00:54:04.854Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r030-08 vs r030-04 
+2026-12-08T00:56:22.557Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-14 vs r031-13 loss of separation in 29 s
+2026-12-08T00:56:22.562Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-15 vs r031-14 loss of separation in 29 s
+2026-12-08T00:56:22.571Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-22 vs r031-21 loss of separation in 29 s
+2026-12-08T00:56:23.554Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-01 vs r031-06 loss of separation in 25 s
+2026-12-08T00:56:23.554Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r031-06 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:56:23.562Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-03 vs r031-08 loss of separation in 26 s
+2026-12-08T00:56:23.562Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-03 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r031-08 in 26 s (now 292 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:56:23.568Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-04 vs r031-09 loss of separation in 26 s
+2026-12-08T00:56:23.568Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-04 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r031-09 in 26 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:56:23.573Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-05 vs r031-10 loss of separation in 26 s
+2026-12-08T00:56:23.573Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-05 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r031-10 in 26 s (now 290 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:56:23.603Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-14 vs r031-13 
+2026-12-08T00:56:23.606Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-15 vs r031-14 
+2026-12-08T00:56:23.611Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-22 vs r031-21 
+2026-12-08T00:56:24.595Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-01 vs r031-06 
+2026-12-08T00:56:24.600Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-03 vs r031-08 
+2026-12-08T00:56:24.603Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-04 vs r031-09 
+2026-12-08T00:56:24.606Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-05 vs r031-10 
+2026-12-08T00:56:33.602Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-01 -> RESUME : encounter with r031-06 resolved
+2026-12-08T00:56:33.605Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-03 -> RESUME : encounter with r031-08 resolved
+2026-12-08T00:56:33.609Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-04 -> RESUME : encounter with r031-09 resolved
+2026-12-08T00:56:33.612Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r031-05 -> RESUME : encounter with r031-10 resolved
+2026-12-08T00:56:34.548Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-14 vs r031-09 loss of separation in 29 s
+2026-12-08T00:56:34.554Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-15 vs r031-10 loss of separation in 29 s
+2026-12-08T00:56:34.557Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-21 vs r031-16 loss of separation in 29 s
+2026-12-08T00:56:34.563Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-22 vs r031-17 loss of separation in 29 s
+2026-12-08T00:56:34.568Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-23 vs r031-18 loss of separation in 29 s
+2026-12-08T00:56:35.571Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r031-07 vs r031-06 loss of separation in 26 s
+2026-12-08T00:56:35.594Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-14 vs r031-09 
+2026-12-08T00:56:35.597Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-15 vs r031-10 
+2026-12-08T00:56:35.601Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-21 vs r031-16 
+2026-12-08T00:56:35.605Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-22 vs r031-17 
+2026-12-08T00:56:35.608Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-23 vs r031-18 
+2026-12-08T00:56:36.599Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r031-07 vs r031-06 
+2026-12-08T00:58:52.429Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-02 vs r032-01 loss of separation in 29 s
+2026-12-08T00:58:52.434Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-04 vs r032-03 loss of separation in 29 s
+2026-12-08T00:58:52.438Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-07 vs r032-06 loss of separation in 29 s
+2026-12-08T00:58:52.446Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-15 vs r032-14 loss of separation in 29 s
+2026-12-08T00:58:52.450Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-18 vs r032-17 loss of separation in 29 s
+2026-12-08T00:58:52.458Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-22 vs r032-21 loss of separation in 29 s
+2026-12-08T00:58:53.429Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-01 vs r032-09 loss of separation in 25 s
+2026-12-08T00:58:53.429Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r032-09 in 25 s (now 290 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:58:53.435Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-06 vs r032-14 loss of separation in 26 s
+2026-12-08T00:58:53.435Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-06 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r032-14 in 26 s (now 290 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:58:53.441Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-12 vs r032-20 loss of separation in 25 s
+2026-12-08T00:58:53.442Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-12 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r032-20 in 25 s (now 287 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:58:53.447Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-16 vs r032-24 loss of separation in 25 s
+2026-12-08T00:58:53.447Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-16 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r032-24 in 25 s (now 288 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:58:53.458Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-28 vs r032-36 loss of separation in 25 s
+2026-12-08T00:58:53.459Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-28 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r032-36 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:58:53.465Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-30 vs r032-38 loss of separation in 25 s
+2026-12-08T00:58:53.466Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-30 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r032-38 in 25 s (now 290 m horizontal, 0 m vertical); lower id yields
+2026-12-08T00:58:53.567Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-02 vs r032-01 
+2026-12-08T00:58:53.571Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-04 vs r032-03 
+2026-12-08T00:58:53.575Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-07 vs r032-06 
+2026-12-08T00:58:53.582Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-15 vs r032-14 
+2026-12-08T00:58:53.587Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-18 vs r032-17 
+2026-12-08T00:58:53.596Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-22 vs r032-21 
+2026-12-08T00:58:54.533Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-01 vs r032-09 
+2026-12-08T00:58:54.537Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-06 vs r032-14 
+2026-12-08T00:58:54.541Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-12 vs r032-20 
+2026-12-08T00:58:54.544Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-16 vs r032-24 
+2026-12-08T00:58:54.552Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-28 vs r032-36 
+2026-12-08T00:58:54.556Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-30 vs r032-38 
+2026-12-08T00:59:01.531Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-07 vs r032-16 loss of separation in 21 s
+2026-12-08T00:59:01.533Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-07 -> CHANGE_ALTITUDE 53 m: predicted loss of separation with r032-16 in 21 s (now 394 m horizontal, 18 m vertical); lower id yields
+2026-12-08T00:59:01.558Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-19 vs r032-28 loss of separation in 21 s
+2026-12-08T00:59:01.558Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-19 -> CHANGE_ALTITUDE 53 m: predicted loss of separation with r032-28 in 21 s (now 392 m horizontal, 18 m vertical); lower id yields
+2026-12-08T00:59:01.601Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-12 vs r032-03 loss of separation in 21 s
+2026-12-08T00:59:01.607Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-16 vs r032-07 loss of separation in 21 s
+2026-12-08T00:59:01.618Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-28 vs r032-19 loss of separation in 21 s
+2026-12-08T00:59:01.624Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-30 vs r032-21 loss of separation in 21 s
+2026-12-08T00:59:02.425Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-03 vs r032-12 loss of separation in 20 s
+2026-12-08T00:59:02.425Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-03 -> CHANGE_ALTITUDE 53 m: predicted loss of separation with r032-12 in 20 s (now 377 m horizontal, 18 m vertical); lower id yields
+2026-12-08T00:59:02.462Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-21 vs r032-30 loss of separation in 20 s
+2026-12-08T00:59:02.462Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-21 -> CHANGE_ALTITUDE 53 m: predicted loss of separation with r032-30 in 20 s (now 378 m horizontal, 18 m vertical); lower id yields
+2026-12-08T00:59:02.507Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-07 vs r032-16 
+2026-12-08T00:59:02.522Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-19 vs r032-28 
+2026-12-08T00:59:02.559Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-16 vs r032-07 
+2026-12-08T00:59:02.568Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-28 vs r032-19 
+2026-12-08T00:59:03.477Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-03 vs r032-12 
+2026-12-08T00:59:03.511Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-21 vs r032-30 
+2026-12-08T00:59:03.555Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-12 vs r032-03 
+2026-12-08T00:59:03.571Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-30 vs r032-21 
+2026-12-08T00:59:04.415Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-01 -> RESUME : encounter with r032-09 resolved
+2026-12-08T00:59:04.420Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-06 -> RESUME : encounter with r032-14 resolved
+2026-12-08T00:59:04.445Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-31 vs r032-23 loss of separation in 29 s
+2026-12-08T00:59:04.450Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-32 vs r032-24 loss of separation in 29 s
+2026-12-08T00:59:04.455Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-33 vs r032-25 loss of separation in 29 s
+2026-12-08T00:59:05.431Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r032-10 vs r032-09 loss of separation in 26 s
+2026-12-08T00:59:05.553Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-31 vs r032-23 
+2026-12-08T00:59:05.557Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-32 vs r032-24 
+2026-12-08T00:59:05.561Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-33 vs r032-25 
+2026-12-08T00:59:06.477Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r032-10 vs r032-09 
+2026-12-08T00:59:08.460Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-21 -> RESUME : encounter with r032-30 resolved
+2026-12-08T00:59:08.500Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-07 -> RESUME : encounter with r032-16 resolved
+2026-12-08T00:59:08.513Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-19 -> RESUME : encounter with r032-28 resolved
+2026-12-08T00:59:10.445Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r032-03 -> RESUME : encounter with r032-12 resolved
+2026-12-08T01:01:36.750Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-14 vs r033-04 loss of separation in 26 s
+2026-12-08T01:01:36.755Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-18 vs r033-08 loss of separation in 26 s
+2026-12-08T01:01:36.761Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-22 vs r033-12 loss of separation in 26 s
+2026-12-08T01:01:36.766Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-24 vs r033-14 loss of separation in 26 s
+2026-12-08T01:01:37.744Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-08 vs r033-07 loss of separation in 22 s
+2026-12-08T01:01:37.754Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-14 vs r033-13 loss of separation in 22 s
+2026-12-08T01:01:37.754Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-14 vs r033-04 
+2026-12-08T01:01:37.760Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-18 vs r033-08 
+2026-12-08T01:01:37.760Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-18 vs r033-17 loss of separation in 22 s
+2026-12-08T01:01:37.766Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-22 vs r033-21 loss of separation in 23 s
+2026-12-08T01:01:37.766Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-22 vs r033-12 
+2026-12-08T01:01:37.772Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-24 vs r033-23 loss of separation in 22 s
+2026-12-08T01:01:37.772Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-24 vs r033-14 
+2026-12-08T01:01:37.778Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r033-26 vs r033-25 loss of separation in 23 s
+2026-12-08T01:01:38.743Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-08 vs r033-07 
+2026-12-08T01:01:38.751Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-14 vs r033-13 
+2026-12-08T01:01:38.755Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-18 vs r033-17 
+2026-12-08T01:01:38.761Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-22 vs r033-21 
+2026-12-08T01:01:38.768Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-24 vs r033-23 
+2026-12-08T01:01:38.852Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r033-26 vs r033-25 
+2026-12-08T01:03:57.693Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r034-02 vs r034-01 loss of separation in 29 s
+2026-12-08T01:03:57.697Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r034-04 vs r034-03 loss of separation in 29 s
+2026-12-08T01:03:58.693Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r034-02 vs r034-01 
+2026-12-08T01:03:58.694Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r034-02 vs r034-06 loss of separation in 25 s
+2026-12-08T01:03:58.694Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r034-02 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r034-06 in 25 s (now 287 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:03:58.700Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r034-04 vs r034-03 
+2026-12-08T01:03:58.701Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r034-04 vs r034-08 loss of separation in 25 s
+2026-12-08T01:03:58.702Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r034-04 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r034-08 in 25 s (now 291 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:03:58.720Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r034-05 vs r034-09 loss of separation in 25 s
+2026-12-08T01:03:58.720Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r034-05 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r034-09 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:03:59.720Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r034-05 vs r034-09 
+2026-12-08T01:03:59.728Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r034-02 vs r034-06 
+2026-12-08T01:03:59.731Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r034-04 vs r034-08 
+2026-12-08T01:04:08.688Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r034-02 -> RESUME : encounter with r034-06 resolved
+2026-12-08T01:04:08.693Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r034-04 -> RESUME : encounter with r034-08 resolved
+2026-12-08T01:04:08.707Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r034-05 -> RESUME : encounter with r034-09 resolved
+2026-12-08T01:06:28.950Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-02 vs r035-01 loss of separation in 29 s
+2026-12-08T01:06:28.956Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-04 vs r035-03 loss of separation in 29 s
+2026-12-08T01:06:29.963Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-03 vs r035-08 loss of separation in 26 s
+2026-12-08T01:06:29.963Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-03 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r035-08 in 26 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:06:29.973Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-07 vs r035-12 loss of separation in 25 s
+2026-12-08T01:06:29.973Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-07 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r035-12 in 25 s (now 291 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:06:29.977Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-11 vs r035-16 loss of separation in 25 s
+2026-12-08T01:06:29.978Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-11 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r035-16 in 25 s (now 288 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:06:29.982Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-13 vs r035-18 loss of separation in 25 s
+2026-12-08T01:06:29.982Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-13 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r035-18 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:06:29.988Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-15 vs r035-20 loss of separation in 25 s
+2026-12-08T01:06:29.988Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-15 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r035-20 in 25 s (now 288 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:06:29.992Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-17 vs r035-22 loss of separation in 25 s
+2026-12-08T01:06:29.993Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-17 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r035-22 in 25 s (now 291 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:06:30.022Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-02 vs r035-01 
+2026-12-08T01:06:30.025Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-04 vs r035-03 
+2026-12-08T01:06:30.978Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-03 vs r035-08 
+2026-12-08T01:06:30.985Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-07 vs r035-12 
+2026-12-08T01:06:30.989Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-11 vs r035-16 
+2026-12-08T01:06:30.997Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-13 vs r035-18 
+2026-12-08T01:06:31.001Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-15 vs r035-20 
+2026-12-08T01:06:31.006Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-17 vs r035-22 
+2026-12-08T01:06:37.991Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-01 vs r035-07 loss of separation in 21 s
+2026-12-08T01:06:37.992Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-01 -> CHANGE_ALTITUDE 53 m: predicted loss of separation with r035-07 in 21 s (now 394 m horizontal, 18 m vertical); lower id yields
+2026-12-08T01:06:38.009Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-07 vs r035-01 loss of separation in 21 s
+2026-12-08T01:06:38.025Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-15 vs r035-09 loss of separation in 21 s
+2026-12-08T01:06:38.048Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-09 vs r035-15 loss of separation in 21 s
+2026-12-08T01:06:38.048Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-09 -> CHANGE_ALTITUDE 53 m: predicted loss of separation with r035-15 in 21 s (now 395 m horizontal, 18 m vertical); lower id yields
+2026-12-08T01:06:38.963Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-01 vs r035-07 
+2026-12-08T01:06:38.978Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-07 vs r035-01 
+2026-12-08T01:06:39.047Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-09 vs r035-15 
+2026-12-08T01:06:39.996Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-03 -> RESUME : encounter with r035-08 resolved
+2026-12-08T01:06:40.014Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-11 -> RESUME : encounter with r035-16 resolved
+2026-12-08T01:06:40.019Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-13 -> RESUME : encounter with r035-18 resolved
+2026-12-08T01:06:40.025Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-15 vs r035-09 
+2026-12-08T01:06:40.031Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-17 -> RESUME : encounter with r035-22 resolved
+2026-12-08T01:06:40.978Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-24 vs r035-19 loss of separation in 29 s
+2026-12-08T01:06:40.981Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-25 vs r035-20 loss of separation in 29 s
+2026-12-08T01:06:41.973Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-07 -> RESUME : encounter with r035-12 resolved
+2026-12-08T01:06:41.993Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-19 vs r035-18 loss of separation in 24 s
+2026-12-08T01:06:42.039Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-24 vs r035-19 
+2026-12-08T01:06:42.042Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-25 vs r035-20 
+2026-12-08T01:06:43.014Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-19 vs r035-18 
+2026-12-08T01:06:44.951Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-01 -> RESUME : encounter with r035-07 resolved
+2026-12-08T01:06:45.018Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-09 -> RESUME : encounter with r035-15 resolved
+2026-12-08T01:06:49.953Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r035-01 vs r035-02 loss of separation in 30 s
+2026-12-08T01:06:49.954Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r035-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r035-02 in 30 s (now 311 m horizontal, 5 m vertical); lower id yields
+2026-12-08T01:06:50.951Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r035-01 vs r035-02 
+2026-12-08T01:08:59.778Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-03 vs r036-02 loss of separation in 29 s
+2026-12-08T01:08:59.787Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-06 vs r036-05 loss of separation in 29 s
+2026-12-08T01:08:59.791Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-08 vs r036-07 loss of separation in 29 s
+2026-12-08T01:08:59.797Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-11 vs r036-10 loss of separation in 29 s
+2026-12-08T01:08:59.805Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-14 vs r036-13 loss of separation in 29 s
+2026-12-08T01:08:59.809Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-19 vs r036-18 loss of separation in 29 s
+2026-12-08T01:09:00.775Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-01 vs r036-09 loss of separation in 25 s
+2026-12-08T01:09:00.776Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r036-09 in 25 s (now 290 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:09:00.781Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-03 vs r036-11 loss of separation in 26 s
+2026-12-08T01:09:00.781Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-03 vs r036-02 
+2026-12-08T01:09:00.781Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-03 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r036-11 in 26 s (now 292 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:09:00.788Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-04 vs r036-12 loss of separation in 25 s
+2026-12-08T01:09:00.789Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-04 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r036-12 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:09:00.794Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-06 vs r036-14 loss of separation in 27 s
+2026-12-08T01:09:00.795Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-06 vs r036-05 
+2026-12-08T01:09:00.795Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-06 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r036-14 in 27 s (now 292 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:09:00.799Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-08 vs r036-16 loss of separation in 25 s
+2026-12-08T01:09:00.799Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-08 vs r036-07 
+2026-12-08T01:09:00.799Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-08 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r036-16 in 25 s (now 289 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:09:00.805Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-11 vs r036-19 loss of separation in 25 s
+2026-12-08T01:09:00.805Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-11 vs r036-10 
+2026-12-08T01:09:00.805Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-11 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r036-19 in 25 s (now 290 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:09:00.815Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-14 vs r036-13 
+2026-12-08T01:09:00.820Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-19 vs r036-18 
+2026-12-08T01:09:01.833Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-01 vs r036-09 
+2026-12-08T01:09:01.836Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-03 vs r036-11 
+2026-12-08T01:09:01.840Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-04 vs r036-12 
+2026-12-08T01:09:01.844Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-06 vs r036-14 
+2026-12-08T01:09:01.847Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-08 vs r036-16 
+2026-12-08T01:09:01.851Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-11 vs r036-19 
+2026-12-08T01:09:08.829Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-02 vs r036-11 loss of separation in 21 s
+2026-12-08T01:09:08.830Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-02 -> CHANGE_ALTITUDE 53 m: predicted loss of separation with r036-11 in 21 s (now 393 m horizontal, 18 m vertical); lower id yields
+2026-12-08T01:09:08.886Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-11 vs r036-02 loss of separation in 21 s
+2026-12-08T01:09:09.778Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-02 vs r036-11 
+2026-12-08T01:09:09.848Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-11 vs r036-02 
+2026-12-08T01:09:10.777Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-01 -> RESUME : encounter with r036-09 resolved
+2026-12-08T01:09:10.784Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-04 -> RESUME : encounter with r036-12 resolved
+2026-12-08T01:09:10.789Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-06 -> RESUME : encounter with r036-14 resolved
+2026-12-08T01:09:10.792Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-08 -> RESUME : encounter with r036-16 resolved
+2026-12-08T01:09:11.808Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-30 vs r036-22 loss of separation in 29 s
+2026-12-08T01:09:11.813Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r036-34 vs r036-26 loss of separation in 29 s
+2026-12-08T01:09:12.898Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-30 vs r036-22 
+2026-12-08T01:09:12.901Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r036-34 vs r036-26 
+2026-12-08T01:09:16.836Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r036-02 -> RESUME : encounter with r036-11 resolved
+2026-12-08T01:11:42.536Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r037-16 vs r037-06 loss of separation in 29 s
+2026-12-08T01:11:43.513Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r037-03 vs r037-02 loss of separation in 26 s
+2026-12-08T01:11:43.518Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r037-09 vs r037-08 loss of separation in 25 s
+2026-12-08T01:11:43.524Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r037-13 vs r037-12 loss of separation in 26 s
+2026-12-08T01:11:43.529Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r037-16 vs r037-06 
+2026-12-08T01:11:43.530Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r037-16 vs r037-15 loss of separation in 25 s
+2026-12-08T01:11:43.536Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r037-17 vs r037-16 loss of separation in 26 s
+2026-12-08T01:11:44.521Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r037-03 vs r037-02 
+2026-12-08T01:11:44.526Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r037-09 vs r037-08 
+2026-12-08T01:11:44.532Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r037-13 vs r037-12 
+2026-12-08T01:11:44.537Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r037-16 vs r037-15 
+2026-12-08T01:11:44.543Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r037-17 vs r037-16 
+2026-12-08T01:14:33.686Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r041-01 vs r041-02 loss of separation in 29 s
+2026-12-08T01:14:33.686Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r041-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r041-02 in 29 s (now 292 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:14:33.689Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r041-02 vs r041-01 loss of separation in 29 s
+2026-12-08T01:14:34.687Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r041-01 vs r041-02 
+2026-12-08T01:14:34.690Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r041-02 vs r041-01 
+2026-12-08T01:14:37.690Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r041-01  30 m outside its footprint
+2026-12-08T01:15:08.685Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r041-01  back inside its volume
+2026-12-08T01:15:11.695Z  INFO 43520 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r041-01 -> RESUME : encounter with r041-02 resolved
+
+===== start 2026-12-08 01:19:22: java -Xmx512m -jar C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar --server.port=8082 --utm.uss.id=central --utm.weather.mode=stub --utm.tactical.avoidance=true
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-12-08T01:19:23.735Z  INFO 104112 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Starting UssNodeApplication v0.1.0-SNAPSHOT using Java 25.0.4.1 with PID 104112 (C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar started by chenemiken in C:\Users\chenemiken\Documents\code\utm-dissertation)
+2026-12-08T01:19:23.742Z  INFO 104112 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T01:19:25.330Z  INFO 104112 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-08T01:19:25.336Z  INFO 104112 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-08T01:19:25.396Z  INFO 104112 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 27 ms. Found 0 Redis repository interfaces.
+2026-12-08T01:19:26.707Z  INFO 104112 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-12-08T01:19:26.745Z  INFO 104112 --- [uss-node] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T01:19:26.746Z  INFO 104112 --- [uss-node] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-12-08T01:19:26.820Z  INFO 104112 --- [uss-node] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2979 ms
+2026-12-08T01:19:31.642Z  INFO 104112 --- [uss-node] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoints beneath base path '/actuator'
+2026-12-08T01:19:31.929Z  INFO 104112 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2026-12-08T01:19:32.088Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-uss-central-tactical-1
+	client.rack = 
+	config.providers = []
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = uss-central-tactical
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	share.acknowledgement.mode = implicit
+	share.acquire.mode = BATCH_OPTIMIZED
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-08T01:19:32.215Z  INFO 104112 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T01:19:32.427Z  INFO 104112 --- [uss-node] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T01:19:32.427Z  INFO 104112 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T01:19:32.431Z  INFO 104112 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-12-08T01:19:32.606Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T01:19:32.606Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T01:19:32.606Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796692772603
+2026-12-08T01:19:32.636Z  INFO 104112 --- [uss-node] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Subscribed to topic(s): utm.telemetry
+2026-12-08T01:19:32.683Z  INFO 104112 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Started UssNodeApplication in 9.695 seconds (process running for 10.388)
+2026-12-08T01:19:32.723Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ProducerConfig values: 
+	acks = -1
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = uss-node-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	config.providers = []
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transaction.two.phase.commit.enable = false
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-08T01:19:32.725Z  INFO 104112 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T01:19:32.765Z  INFO 104112 --- [uss-node] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=uss-node-producer-1] Instantiated an idempotent producer.
+2026-12-08T01:19:32.826Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T01:19:32.826Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T01:19:32.826Z  INFO 104112 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796692772826
+2026-12-08T01:19:33.703Z  INFO 104112 --- [uss-node] [node-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=uss-node-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T01:19:33.703Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T01:19:33.704Z  INFO 104112 --- [uss-node] [node-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=uss-node-producer-1] ProducerId set to 1105 with epoch 0
+2026-12-08T01:19:33.712Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false)
+2026-12-08T01:19:33.717Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T01:19:33.765Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Request joining group due to: need to re-join with the given member-id: consumer-uss-central-tactical-1-66338714-5ded-4ccf-b921-0ee0560749bf
+2026-12-08T01:19:33.766Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T01:19:33.775Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully joined group with generation Generation{generationId=9, memberId='consumer-uss-central-tactical-1-66338714-5ded-4ccf-b921-0ee0560749bf', protocol='range'}
+2026-12-08T01:19:33.791Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Finished assignment for group at generation 9: {consumer-uss-central-tactical-1-66338714-5ded-4ccf-b921-0ee0560749bf=Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])}
+2026-12-08T01:19:33.802Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully synced group in generation Generation{generationId=9, memberId='consumer-uss-central-tactical-1-66338714-5ded-4ccf-b921-0ee0560749bf', protocol='range'}
+2026-12-08T01:19:33.804Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Notifying assignor about the new Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])
+2026-12-08T01:19:33.809Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Adding newly assigned partitions: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T01:19:33.829Z  INFO 104112 --- [uss-node] [           main] io.utm.uss.WarmUp                        : warm-up done: Kafka metadata for utm.alerts and utm.commands, Redis connection
+2026-12-08T01:19:33.837Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-0 to the committed offset FetchPosition{offset=26309, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:19:33.841Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-2 to the committed offset FetchPosition{offset=32983, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:19:33.841Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-1 to the committed offset FetchPosition{offset=34930, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:19:33.845Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : uss-central-tactical: partitions assigned: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T01:21:31.030Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r043-01 vs r043-02 loss of separation in 29 s
+2026-12-08T01:21:31.032Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r043-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r043-02 in 29 s (now 295 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:21:31.043Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r043-02 vs r043-01 loss of separation in 29 s
+2026-12-08T01:21:32.009Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r043-01 vs r043-02 
+2026-12-08T01:21:32.015Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r043-02 vs r043-01 
+2026-12-08T01:21:35.004Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r043-01  28 m outside its footprint
+2026-12-08T01:22:04.004Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r043-01  back inside its volume
+2026-12-08T01:22:07.020Z  INFO 104112 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r043-01 -> RESUME : encounter with r043-02 resolved
+
+===== start 2026-12-08 01:26:17: java -Xmx512m -jar C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar --server.port=8082 --utm.uss.id=central --utm.weather.mode=stub --utm.tactical.avoidance=true
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-12-08T01:26:19.181Z  INFO 35264 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Starting UssNodeApplication v0.1.0-SNAPSHOT using Java 25.0.4.1 with PID 35264 (C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar started by chenemiken in C:\Users\chenemiken\Documents\code\utm-dissertation)
+2026-12-08T01:26:19.188Z  INFO 35264 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T01:26:20.755Z  INFO 35264 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-08T01:26:20.758Z  INFO 35264 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-08T01:26:20.799Z  INFO 35264 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2026-12-08T01:26:22.040Z  INFO 35264 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-12-08T01:26:22.078Z  INFO 35264 --- [uss-node] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T01:26:22.079Z  INFO 35264 --- [uss-node] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-12-08T01:26:22.151Z  INFO 35264 --- [uss-node] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2863 ms
+2026-12-08T01:26:27.191Z  INFO 35264 --- [uss-node] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoints beneath base path '/actuator'
+2026-12-08T01:26:27.448Z  INFO 35264 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2026-12-08T01:26:27.561Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-uss-central-tactical-1
+	client.rack = 
+	config.providers = []
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = uss-central-tactical
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	share.acknowledgement.mode = implicit
+	share.acquire.mode = BATCH_OPTIMIZED
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-08T01:26:27.661Z  INFO 35264 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T01:26:28.049Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T01:26:28.049Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T01:26:28.050Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796693188047
+2026-12-08T01:26:28.074Z  INFO 35264 --- [uss-node] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T01:26:28.075Z  INFO 35264 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T01:26:28.079Z  INFO 35264 --- [uss-node] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Subscribed to topic(s): utm.telemetry
+2026-12-08T01:26:28.079Z  INFO 35264 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-12-08T01:26:28.121Z  INFO 35264 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Started UssNodeApplication in 9.575 seconds (process running for 10.237)
+2026-12-08T01:26:28.157Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ProducerConfig values: 
+	acks = -1
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = uss-node-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	config.providers = []
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transaction.two.phase.commit.enable = false
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-08T01:26:28.158Z  INFO 35264 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T01:26:28.186Z  INFO 35264 --- [uss-node] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=uss-node-producer-1] Instantiated an idempotent producer.
+2026-12-08T01:26:28.240Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T01:26:28.240Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T01:26:28.240Z  INFO 35264 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796693188239
+2026-12-08T01:26:29.030Z  INFO 35264 --- [uss-node] [node-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=uss-node-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T01:26:29.031Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T01:26:29.032Z  INFO 35264 --- [uss-node] [node-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=uss-node-producer-1] ProducerId set to 1109 with epoch 0
+2026-12-08T01:26:29.035Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false)
+2026-12-08T01:26:29.041Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T01:26:29.073Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Request joining group due to: need to re-join with the given member-id: consumer-uss-central-tactical-1-c8d2cdec-b302-4393-ab8c-44cbbea1d1f7
+2026-12-08T01:26:29.074Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T01:26:29.087Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully joined group with generation Generation{generationId=11, memberId='consumer-uss-central-tactical-1-c8d2cdec-b302-4393-ab8c-44cbbea1d1f7', protocol='range'}
+2026-12-08T01:26:29.100Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Finished assignment for group at generation 11: {consumer-uss-central-tactical-1-c8d2cdec-b302-4393-ab8c-44cbbea1d1f7=Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])}
+2026-12-08T01:26:29.109Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully synced group in generation Generation{generationId=11, memberId='consumer-uss-central-tactical-1-c8d2cdec-b302-4393-ab8c-44cbbea1d1f7', protocol='range'}
+2026-12-08T01:26:29.110Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Notifying assignor about the new Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])
+2026-12-08T01:26:29.114Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Adding newly assigned partitions: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T01:26:29.137Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-0 to the committed offset FetchPosition{offset=26579, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:26:29.140Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-2 to the committed offset FetchPosition{offset=33045, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:26:29.141Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-1 to the committed offset FetchPosition{offset=35200, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:26:29.143Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : uss-central-tactical: partitions assigned: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T01:26:29.340Z  INFO 35264 --- [uss-node] [           main] io.utm.uss.WarmUp                        : warm-up done: Kafka metadata for utm.alerts and utm.commands, Redis connection
+2026-12-08T01:28:24.499Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r045-02 vs r045-01 loss of separation in 29 s
+2026-12-08T01:28:25.474Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r045-01 vs r045-02 loss of separation in 28 s
+2026-12-08T01:28:25.475Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r045-01 -> CHANGE_ALTITUDE 97 m: predicted loss of separation with r045-02 in 28 s (now 287 m horizontal, 0 m vertical); lower id yields
+2026-12-08T01:28:25.485Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r045-02 vs r045-01 
+2026-12-08T01:28:26.481Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r045-01 vs r045-02 
+2026-12-08T01:28:28.461Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r045-01  30 m outside its footprint
+2026-12-08T01:29:00.473Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r045-01  back inside its volume
+2026-12-08T01:29:04.488Z  INFO 35264 --- [uss-node] [telemetry-0-C-1] io.utm.uss.tactical.TacticalService      : r045-01 -> RESUME : encounter with r045-02 resolved
+
+===== start 2026-12-08 01:52:45: java -Xmx512m -jar C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar --server.port=8082 --utm.uss.id=central --utm.weather.mode=stub --utm.tactical.avoidance=false
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-12-08T01:52:49.266Z  INFO 115444 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Starting UssNodeApplication v0.1.0-SNAPSHOT using Java 25.0.4.1 with PID 115444 (C:\Users\chenemiken\Documents\code\utm-dissertation\uss-node\target\uss-node-0.1.0-SNAPSHOT.jar started by chenemiken in C:\Users\chenemiken\Documents\code\utm-dissertation)
+2026-12-08T01:52:49.280Z  INFO 115444 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T01:52:52.802Z  INFO 115444 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-08T01:52:52.811Z  INFO 115444 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-08T01:52:52.925Z  INFO 115444 --- [uss-node] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 0 Redis repository interfaces.
+2026-12-08T01:52:55.215Z  INFO 115444 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-12-08T01:52:55.255Z  INFO 115444 --- [uss-node] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T01:52:55.256Z  INFO 115444 --- [uss-node] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-12-08T01:52:55.342Z  INFO 115444 --- [uss-node] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5799 ms
+2026-12-08T01:53:01.073Z  INFO 115444 --- [uss-node] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoints beneath base path '/actuator'
+2026-12-08T01:53:01.432Z  INFO 115444 --- [uss-node] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2026-12-08T01:53:01.591Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = latest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-uss-central-tactical-1
+	client.rack = 
+	config.providers = []
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = uss-central-tactical
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	share.acknowledgement.mode = implicit
+	share.acquire.mode = BATCH_OPTIMIZED
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-08T01:53:01.728Z  INFO 115444 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T01:53:01.908Z  INFO 115444 --- [uss-node] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T01:53:01.909Z  INFO 115444 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T01:53:01.915Z  INFO 115444 --- [uss-node] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-12-08T01:53:02.247Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T01:53:02.247Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T01:53:02.248Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796694782244
+2026-12-08T01:53:02.293Z  INFO 115444 --- [uss-node] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Subscribed to topic(s): utm.telemetry
+2026-12-08T01:53:02.377Z  INFO 115444 --- [uss-node] [           main] io.utm.uss.UssNodeApplication            : Started UssNodeApplication in 14.977 seconds (process running for 16.755)
+2026-12-08T01:53:02.457Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.config.AbstractConfig   : ProducerConfig values: 
+	acks = -1
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = uss-node-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	config.providers = []
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transaction.two.phase.commit.enable = false
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-08T01:53:02.459Z  INFO 115444 --- [uss-node] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T01:53:02.498Z  INFO 115444 --- [uss-node] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=uss-node-producer-1] Instantiated an idempotent producer.
+2026-12-08T01:53:02.564Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.2.1
+2026-12-08T01:53:02.564Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 92f61c44867f39dc
+2026-12-08T01:53:02.565Z  INFO 115444 --- [uss-node] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796694782564
+2026-12-08T01:53:03.697Z  INFO 115444 --- [uss-node] [node-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=uss-node-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T01:53:03.697Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-08T01:53:03.711Z  INFO 115444 --- [uss-node] [node-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=uss-node-producer-1] ProducerId set to 1122 with epoch 0
+2026-12-08T01:53:03.716Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false)
+2026-12-08T01:53:03.721Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T01:53:03.768Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Request joining group due to: need to re-join with the given member-id: consumer-uss-central-tactical-1-81c9bcc9-c7f7-4794-8a86-3080e777fc60
+2026-12-08T01:53:03.770Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] (Re-)joining group
+2026-12-08T01:53:03.776Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully joined group with generation Generation{generationId=13, memberId='consumer-uss-central-tactical-1-81c9bcc9-c7f7-4794-8a86-3080e777fc60', protocol='range'}
+2026-12-08T01:53:03.794Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Finished assignment for group at generation 13: {consumer-uss-central-tactical-1-81c9bcc9-c7f7-4794-8a86-3080e777fc60=Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])}
+2026-12-08T01:53:03.805Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Successfully synced group in generation Generation{generationId=13, memberId='consumer-uss-central-tactical-1-81c9bcc9-c7f7-4794-8a86-3080e777fc60', protocol='range'}
+2026-12-08T01:53:03.806Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Notifying assignor about the new Assignment(partitions=[utm.telemetry-0, utm.telemetry-1, utm.telemetry-2])
+2026-12-08T01:53:03.811Z  INFO 115444 --- [uss-node] [           main] io.utm.uss.WarmUp                        : warm-up done: Kafka metadata for utm.alerts and utm.commands, Redis connection
+2026-12-08T01:53:03.811Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-uss-central-tactical-1, groupId=uss-central-tactical] Adding newly assigned partitions: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T01:53:03.836Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-0 to the committed offset FetchPosition{offset=27690, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:53:03.840Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-2 to the committed offset FetchPosition{offset=33584, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:53:03.840Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition utm.telemetry-1 to the committed offset FetchPosition{offset=35807, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=26}}
+2026-12-08T01:53:03.843Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : uss-central-tactical: partitions assigned: [utm.telemetry-0, utm.telemetry-1, utm.telemetry-2]
+2026-12-08T01:55:03.002Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r053-01 vs r053-02 loss of separation in 29 s
+2026-12-08T01:55:03.031Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r053-02 vs r053-01 loss of separation in 29 s
+2026-12-08T01:55:03.916Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r053-01 vs r053-02 
+2026-12-08T01:55:03.939Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r053-02 vs r053-01 
+2026-12-08T01:55:06.895Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r053-01  30 m outside its footprint
+2026-12-08T01:55:27.894Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r053-01 vs r053-02 loss of separation in 3 s
+2026-12-08T01:55:27.905Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r053-02 vs r053-01 loss of separation in 3 s
+2026-12-08T01:55:36.909Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r053-01 vs r053-02 
+2026-12-08T01:55:36.927Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r053-02 vs r053-01 
+2026-12-08T01:55:47.884Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r053-01  back inside its volume
+2026-12-08T01:57:58.287Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r054-01 vs r054-02 loss of separation in 29 s
+2026-12-08T01:57:58.315Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r054-02 vs r054-01 loss of separation in 29 s
+2026-12-08T01:57:59.310Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r054-02 vs r054-01 
+2026-12-08T01:58:00.279Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r054-01 vs r054-02 
+2026-12-08T01:58:02.251Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r054-01  31 m outside its footprint
+2026-12-08T01:58:23.274Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r054-01 vs r054-02 loss of separation in 3 s
+2026-12-08T01:58:23.297Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r054-02 vs r054-01 loss of separation in 3 s
+2026-12-08T01:58:29.287Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT SEPARATION_LOSS r054-01 vs r054-02 49 m horizontal, 0 m vertical
+2026-12-08T01:58:33.262Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r054-02 vs r054-01 
+2026-12-08T01:58:33.276Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r054-01 vs r054-02 
+2026-12-08T01:58:44.255Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r054-01  back inside its volume
+2026-12-08T02:00:55.215Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r055-02 vs r055-01 loss of separation in 29 s
+2026-12-08T02:00:55.242Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r055-01 vs r055-02 loss of separation in 29 s
+2026-12-08T02:00:56.254Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r055-02 vs r055-01 
+2026-12-08T02:00:57.217Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r055-01 vs r055-02 
+2026-12-08T02:00:59.203Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT NONCONFORMING r055-01  30 m outside its footprint
+2026-12-08T02:01:20.212Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r055-02 vs r055-01 loss of separation in 3 s
+2026-12-08T02:01:21.228Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT PREDICTED_CONFLICT r055-01 vs r055-02 loss of separation in 2 s
+2026-12-08T02:01:30.216Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r055-01 vs r055-02 
+2026-12-08T02:01:30.230Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFLICT_CLEARED r055-02 vs r055-01 
+2026-12-08T02:01:41.236Z  INFO 115444 --- [uss-node] [telemetry-0-C-1] io.utm.uss.integration.KafkaTactical     : ALERT CONFORMANCE_RESTORED r055-01  back inside its volume

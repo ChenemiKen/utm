@@ -1,0 +1,167 @@
+{
+ "args": {
+  "verbose": false,
+  "cmd": "scenario",
+  "drones": 2,
+  "uss": [
+   "http://localhost:8082"
+  ],
+  "layout": "deviate",
+  "fault_at": 40.0,
+  "fault_for": 60.0,
+  "duration": 150.0,
+  "lead": 20.0,
+  "no_alternatives": false,
+  "origin": null,
+  "prefix": "r045",
+  "book_concurrency": 1,
+  "max_alternatives": 1,
+  "book_only": false,
+  "result_json": "C:\\Users\\chenemiken\\Documents\\code\\utm-dissertation\\evaluation\\results\\full-20261207\\runs\\r045.gateway.json",
+  "kafka": "localhost:9092",
+  "rate": 1.0,
+  "time_scale": 1.0,
+  "fast_forward": false,
+  "speed": 10.0,
+  "noise": 1.0,
+  "seed": 1002,
+  "dry_run": false,
+  "metrics_port": 9102
+ },
+ "started_at": "2026-12-08T01:27:18.973033+00:00",
+ "booking_wall_s": 0.159,
+ "bookings": [
+  {
+   "drone_id": "r045-01",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ACCEPTED",
+   "plan_ms": [
+    59.2
+   ],
+   "intent": {
+    "id": "adcd1d18-5f38-43fc-ba79-b5466c202c97",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:27:39.000Z",
+     "timeEnd": "2026-12-08T01:30:09.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r045-02",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ACCEPTED",
+   "plan_ms": [
+    34.37
+   ],
+   "intent": {
+    "id": "b7b41c0b-b7f6-4361-9b36-9903c9330cf5",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.13566698
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13350047
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13350047
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13566698
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:27:39.000Z",
+     "timeEnd": "2026-12-08T01:30:09.000Z"
+    }
+   }
+  }
+ ],
+ "finished_at": "2026-12-08T01:29:57.421050+00:00",
+ "tick_overruns": 0,
+ "flights": [
+  {
+   "drone_id": "r045-01",
+   "uss_id": "central",
+   "intent_id": "adcd1d18-5f38-43fc-ba79-b5466c202c97",
+   "managed": true,
+   "state": "FINISHED",
+   "published": 136,
+   "max_gap_s": 1.001,
+   "error": null,
+   "activated_at": "2026-12-08T01:27:40.406843+00:00",
+   "ended_at": "2026-12-08T01:29:55.407003+00:00",
+   "commands": [
+    {
+     "type": "CHANGE_ALTITUDE",
+     "latency_ms": 16.21
+    },
+    {
+     "type": "RESUME",
+     "latency_ms": 24.06
+    }
+   ]
+  },
+  {
+   "drone_id": "r045-02",
+   "uss_id": "central",
+   "intent_id": "b7b41c0b-b7f6-4361-9b36-9903c9330cf5",
+   "managed": true,
+   "state": "FINISHED",
+   "published": 135,
+   "max_gap_s": 1.001,
+   "error": null,
+   "activated_at": "2026-12-08T01:27:40.406843+00:00",
+   "ended_at": "2026-12-08T01:29:54.407037+00:00",
+   "commands": []
+  }
+ ],
+ "separation": {
+  "horizontal_m": 50.0,
+  "vertical_m": 15.0,
+  "violation_ticks": 0,
+  "pairs_violated": 0,
+  "min_horizontal_m": 248.1181888006399,
+  "pairs": [
+   {
+    "a": "r045-01",
+    "b": "r045-02",
+    "min_horizontal_m": 248.12,
+    "violation_ticks": 0
+   }
+  ]
+ },
+ "kafka": {
+  "delivered": 271,
+  "failed": 0
+ }
+}

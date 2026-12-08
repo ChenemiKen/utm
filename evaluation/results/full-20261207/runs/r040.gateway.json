@@ -1,0 +1,561 @@
+{
+ "args": {
+  "verbose": false,
+  "cmd": "scenario",
+  "drones": 30,
+  "uss": [
+   "http://localhost:8082"
+  ],
+  "layout": "shared",
+  "fault_at": 40.0,
+  "fault_for": 60.0,
+  "duration": 300.0,
+  "lead": 60.0,
+  "no_alternatives": false,
+  "origin": null,
+  "prefix": "r040",
+  "book_concurrency": 10,
+  "max_alternatives": 5,
+  "book_only": true,
+  "result_json": "C:\\Users\\chenemiken\\Documents\\code\\utm-dissertation\\evaluation\\results\\full-20261207\\runs\\r040.gateway.json",
+  "kafka": "localhost:9092",
+  "rate": 1.0,
+  "time_scale": 1.0,
+  "fast_forward": false,
+  "speed": 10.0,
+  "noise": 1.0,
+  "seed": 1002,
+  "dry_run": false,
+  "metrics_port": 9102
+ },
+ "started_at": "2026-12-08T01:13:14.241319+00:00",
+ "booking_wall_s": 0.439,
+ "bookings": [
+  {
+   "drone_id": "r040-01",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ALTERNATIVEx3->ACCEPTED",
+   "plan_ms": [
+    90.47,
+    44.6,
+    33.44,
+    37.35
+   ],
+   "intent": {
+    "id": "29cf7e2d-abd8-4113-a832-5723f237851f",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:54:15.000Z",
+     "timeEnd": "2026-12-08T01:59:15.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r040-02",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ALTERNATIVEx2->ACCEPTED",
+   "plan_ms": [
+    73.43,
+    54.79,
+    27.95
+   ],
+   "intent": {
+    "id": "c29fc9d4-7aaa-46e7-ac6c-0756d6a6c490",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:44:15.000Z",
+     "timeEnd": "2026-12-08T01:49:15.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r040-03",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ALTERNATIVEx2->ACCEPTED",
+   "plan_ms": [
+    49.57,
+    44.51,
+    35.34
+   ],
+   "intent": {
+    "id": "ddc62979-f33f-4747-b194-d3f9ca806991",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:34:15.000Z",
+     "timeEnd": "2026-12-08T01:39:15.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r040-04",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "ALTERNATIVEx5->ALTERNATIVE_OFFERED",
+   "plan_ms": [
+    67.13,
+    74.9,
+    50.59,
+    42.55,
+    33.91,
+    36.6
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-05",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "ALTERNATIVEx5->ALTERNATIVE_OFFERED",
+   "plan_ms": [
+    76.41,
+    69.17,
+    39.07,
+    42.62,
+    31.47,
+    43.11
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-06",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "ALTERNATIVEx5->ALTERNATIVE_OFFERED",
+   "plan_ms": [
+    62.37,
+    79.23,
+    31.22,
+    43.39,
+    36.08,
+    44.21
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-07",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ACCEPTED",
+   "plan_ms": [
+    45.59
+   ],
+   "intent": {
+    "id": "d863b1bb-14cb-4866-8742-a317a0d720b1",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:14:15.000Z",
+     "timeEnd": "2026-12-08T01:19:15.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r040-08",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ALTERNATIVE->ACCEPTED",
+   "plan_ms": [
+    48.85,
+    39.2
+   ],
+   "intent": {
+    "id": "037b1763-9b18-4448-92d3-a9e9cf440666",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T01:24:15.000Z",
+     "timeEnd": "2026-12-08T01:29:15.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r040-09",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ALTERNATIVEx4->ACCEPTED",
+   "plan_ms": [
+    65.59,
+    72.21,
+    48.09,
+    62.97,
+    35.32
+   ],
+   "intent": {
+    "id": "533e9e4d-8262-44f1-b96d-6f8d776957df",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T02:14:15.000Z",
+     "timeEnd": "2026-12-08T02:19:15.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r040-10",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "central",
+   "outcome": "ALTERNATIVEx5->ACCEPTED",
+   "plan_ms": [
+    52.25,
+    45.56,
+    36.3,
+    33.11,
+    42.3,
+    30.83
+   ],
+   "intent": {
+    "id": "ef432e95-28db-4f38-819d-5a6ddd5dfb23",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.13783349
+      },
+      {
+       "lat": 51.49134898,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-08T02:04:15.000Z",
+     "timeEnd": "2026-12-08T02:09:15.000Z"
+    }
+   }
+  },
+  {
+   "drone_id": "r040-11",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "ALTERNATIVEx5->ALTERNATIVE_OFFERED",
+   "plan_ms": [
+    59.05,
+    37.8,
+    43.0,
+    38.74,
+    30.41,
+    43.37
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-12",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    67.02
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-13",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    65.4
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-14",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    78.46
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-15",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    79.84
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-16",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    85.07
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-17",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    74.92
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-18",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    79.86
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-19",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    72.14
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-20",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    68.91
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-21",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    70.64
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-22",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    65.38
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-23",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    73.38
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-24",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    62.21
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-25",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    65.49
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-26",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    68.45
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-27",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    69.45
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-28",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    59.52
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-29",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    59.78
+   ],
+   "intent": null
+  },
+  {
+   "drone_id": "r040-30",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "?",
+   "outcome": "REJECTED_CONFLICT",
+   "plan_ms": [
+    57.08
+   ],
+   "intent": null
+  }
+ ]
+}

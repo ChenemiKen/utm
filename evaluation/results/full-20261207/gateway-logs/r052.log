@@ -1,0 +1,23 @@
+01:49:51 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations "HTTP/1.1 201 "
+01:49:51 INFO  utm_gateway.scenario: r052-01 via http://localhost:8082: ACCEPTED 
+01:49:51 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations "HTTP/1.1 201 "
+01:49:51 INFO  utm_gateway.scenario: r052-02 via http://localhost:8083: ACCEPTED 
+2/2 plans accepted; flying them (time scale x1.0)
+r052-01 will stray into r052-02's volume 40-100 s after take-off
+01:49:51 INFO  utm_gateway.metrics: metrics on :9102/metrics
+01:50:12 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/bdf7761b-2a37-44f0-bde4-7444fd2bebc6/activate "HTTP/1.1 200 "
+01:50:12 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/cebde932-a145-4aa5-b780-de7832ff507e/activate "HTTP/1.1 200 "
+01:50:13 INFO  utm_gateway.gateway: r052-01 [bdf7761b]: activated at 01:50:13
+01:50:13 INFO  utm_gateway.gateway: r052-02 [cebde932]: activated at 01:50:13
+01:50:52 INFO  utm_gateway: r052-01: FAULT injected, straying off its plan
+01:52:27 INFO  httpx: HTTP Request: POST http://localhost:8082/v1/operations/bdf7761b-2a37-44f0-bde4-7444fd2bebc6/end "HTTP/1.1 200 "
+01:52:27 INFO  httpx: HTTP Request: POST http://localhost:8083/v1/operations/cebde932-a145-4aa5-b780-de7832ff507e/end "HTTP/1.1 200 "
+01:52:28 INFO  utm_gateway.gateway: r052-01 [bdf7761b]: landed and ended at 01:52:27
+01:52:28 INFO  utm_gateway.gateway: r052-02 [cebde932]: landed and ended at 01:52:27
+drone      uss    intent    state     reports  max gap cmds  note
+r052-01    uss-a  bdf7761b  FINISHED      135     1.0s    0  
+r052-02    uss-b  cebde932  FINISHED      135     1.0s    0  
+separation (H 50 m / V 15 m): 0 violation tick(s) across 0 pair(s)
+  r052-01 / r052-02: closest 55 m at <15 m vertical
+kafka: 270 delivered, 0 failed
+result written to C:\Users\chenemiken\Documents\code\utm-dissertation\evaluation\results\full-20261207\runs\r052.gateway.json

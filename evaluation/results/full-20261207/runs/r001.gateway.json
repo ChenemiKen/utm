@@ -1,0 +1,131 @@
+{
+ "args": {
+  "verbose": false,
+  "cmd": "scenario",
+  "drones": 1,
+  "uss": [
+   "http://localhost:8082",
+   "http://localhost:8083"
+  ],
+  "layout": "head-on",
+  "fault_at": 40.0,
+  "fault_for": 60.0,
+  "duration": 150.0,
+  "lead": 20.0,
+  "no_alternatives": false,
+  "origin": null,
+  "prefix": "r001",
+  "book_concurrency": 1,
+  "max_alternatives": 1,
+  "book_only": false,
+  "result_json": "C:\\Users\\chenemiken\\Documents\\code\\utm-dissertation\\evaluation\\results\\full-20261207\\runs\\r001.gateway.json",
+  "kafka": "localhost:9092",
+  "rate": 1.0,
+  "time_scale": 1.0,
+  "fast_forward": false,
+  "speed": 10.0,
+  "noise": 1.0,
+  "seed": 1000,
+  "dry_run": false,
+  "metrics_port": 9102
+ },
+ "started_at": "2026-12-07T23:31:55.202412+00:00",
+ "booking_wall_s": 0.29,
+ "bookings": [
+  {
+   "drone_id": "r001-01",
+   "uss_url": "http://localhost:8082",
+   "uss_id": "uss-a",
+   "outcome": "ACCEPTED",
+   "plan_ms": [
+    117.41
+   ],
+   "intent": {
+    "id": "a2cd3933-d5b1-4732-b64d-1c44d81e4be5",
+    "state": "ACCEPTED",
+    "volume": {
+     "footprint": [
+      {
+       "lat": 51.49,
+       "lon": -0.14
+      },
+      {
+       "lat": 51.49,
+       "lon": -0.13422264
+      },
+      {
+       "lat": 51.49053959,
+       "lon": -0.13422264
+      },
+      {
+       "lat": 51.49053959,
+       "lon": -0.14
+      }
+     ],
+     "altMinM": 50.0,
+     "altMaxM": 100.0,
+     "timeStart": "2026-12-07T23:32:16.000Z",
+     "timeEnd": "2026-12-07T23:34:46.000Z"
+    }
+   }
+  }
+ ],
+ "finished_at": "2026-12-07T23:34:37.095211+00:00",
+ "tick_overruns": 0,
+ "flights": [
+  {
+   "drone_id": "r001-01",
+   "uss_id": "uss-a",
+   "intent_id": "a2cd3933-d5b1-4732-b64d-1c44d81e4be5",
+   "managed": true,
+   "state": "FINISHED",
+   "published": 136,
+   "max_gap_s": 1.032,
+   "error": null,
+   "activated_at": "2026-12-07T23:32:17.079634+00:00",
+   "ended_at": "2026-12-07T23:34:32.079315+00:00",
+   "commands": [
+    {
+     "type": "CHANGE_ALTITUDE",
+     "latency_ms": 420.18
+    },
+    {
+     "type": "RESUME",
+     "latency_ms": 10.42
+    }
+   ]
+  },
+  {
+   "drone_id": "r001-intruder",
+   "uss_id": "none",
+   "intent_id": null,
+   "managed": false,
+   "state": "FINISHED",
+   "published": 101,
+   "max_gap_s": 1.032,
+   "error": null,
+   "activated_at": "2026-12-07T23:32:56.079433+00:00",
+   "ended_at": "2026-12-07T23:34:36.084016+00:00",
+   "commands": []
+  }
+ ],
+ "separation": {
+  "horizontal_m": 50.0,
+  "vertical_m": 15.0,
+  "violation_ticks": 5,
+  "pairs_violated": 1,
+  "min_horizontal_m": 9.85901989394598,
+  "pairs": [
+   {
+    "a": "r001-01",
+    "b": "r001-intruder",
+    "min_horizontal_m": 9.86,
+    "violation_ticks": 5
+   }
+  ]
+ },
+ "kafka": {
+  "delivered": 237,
+  "failed": 0
+ }
+}
