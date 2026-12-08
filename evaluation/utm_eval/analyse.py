@@ -15,6 +15,9 @@ import statistics
 from collections import defaultdict
 from pathlib import Path
 
+# Longer gaps than this mean the whole host paused (sleep, scan); shorter ones with overruns are rig load.
+HOST_PAUSE_GAP_S = 10.0
+
 TOPO_COLOR = {"central": "#257de0", "dist2": "#f47230", "dist4": "#00b894"}
 TOPO_MARKER = {"central": "o", "dist2": "s", "dist4": "^"}
 TOPO_LABEL = {"central": "centralised (1 USS)", "dist2": "distributed (2 USS)", "dist4": "distributed (4 USS)"}
@@ -103,7 +106,10 @@ def flatten(r: dict) -> dict:
         "tick_overruns": g.get("tick_overruns"),
         "max_gap_s": max((f.get("max_gap_s", 0) for f in flights), default=None),
         "flight_errors": sum(1 for f in flights if f.get("error")),
-        "host_stall": bool(r.get("host_stall")) or max((f.get("max_gap_s", 0) for f in flights), default=0) > 3.0,
+        # A host pause freezes everything for a long time (80 s seen); a gap of a few seconds with tick overruns is
+        # the scenario runner itself falling behind under load: a rig-capacity result, kept and flagged, not excluded.
+        "host_stall": max((f.get("max_gap_s", 0) for f in flights), default=0) > HOST_PAUSE_GAP_S,
+        "rig_overloaded": 3.0 < max((f.get("max_gap_s", 0) for f in flights), default=0) <= HOST_PAUSE_GAP_S,
         "scrape_failed": ",".join(_get(r, "services", "scrape_failed", default=[]) or []),
     }
     return row
@@ -314,6 +320,9 @@ def _separation_figure(agg: dict, suite: str, title: str, path: Path) -> bool:
 
 
 def figures(agg: dict, out: Path) -> list[str]:
+    import matplotlib
+
+    matplotlib.use("Agg")  # files only: never a GUI backend (Tk fails in headless or repeated runs)
     out.mkdir(exist_ok=True)
     made = []
     specs = [
@@ -337,18 +346,36 @@ def analyse(results: Path) -> Path:
     if not runs:
         raise SystemExit(f"no runs in {results / 'runs'}")
     rows = [flatten(r) for r in runs]
-    stalled = [r for r in rows if r["host_stall"]]
+    # A retried run supersedes the earlier attempt at the same (config, repeat): the latest id wins, so a
+    # configuration never gains an extra repeat.
+    latest: dict[tuple, str] = {}
+    for r in rows:
+        latest[(r["config"], r["repeat"])] = max(latest.get((r["config"], r["repeat"]), ""), r["id"])
+    for r in rows:
+        r["superseded"] = r["id"] != latest[(r["config"], r["repeat"])]
+    excluded = [r for r in rows if r["host_stall"] or r["superseded"]]
     with open(results / "summary.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    agg = aggregate([r for r in rows if not r["host_stall"]])
+    agg = aggregate([r for r in rows if r not in excluded])
     made = figures(agg, results / "figures")
     path = results / "report.md"
     text = report(agg, made)
-    if stalled:
-        lines = [f"- {r['id']} {r['config']} (repeat {r['repeat']}): {r['max_gap_s']:.0f} s gap" for r in stalled]
-        text += ("\n## Excluded runs\n\nThe host paused during these runs (a telemetry gap over 3 s at 1 Hz), "
-                 "freezing every process; they were re-run and are not in the tables.\n\n" + "\n".join(lines) + "\n")
+    overloaded = [r for r in rows if r["rig_overloaded"] and r not in excluded]
+    if overloaded:
+        lines = [f"- {r['id']} {r['config']} (repeat {r['repeat']}): longest telemetry gap {r['max_gap_s']:.1f} s, "
+                 f"{r['tick_overruns']} overrun ticks" for r in overloaded]
+        text += ("\n## Test rig at capacity\n\nIn these runs the scenario runner (one loop simulating every drone) "
+                 "fell behind its 1 Hz schedule because the services and the simulator share one machine's CPU. "
+                 "They are kept in the tables: the system still ran, but its latencies there include rig "
+                 "saturation.\n\n" + "\n".join(lines) + "\n")
+    if excluded:
+        def why(r):
+            return (f"host paused ({r['max_gap_s']:.0f} s gap)" if r["host_stall"]
+                    else "superseded by a later retry of the same repeat")
+        lines = [f"- {r['id']} {r['config']} (repeat {r['repeat']}): {why(r)}" for r in excluded]
+        text += ("\n## Excluded runs\n\nNot in the tables. A host pause freezes every process, so its "
+                 "measurements are not the system's.\n\n" + "\n".join(lines) + "\n")
     path.write_text(text, encoding="utf-8")
     return path

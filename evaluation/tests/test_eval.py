@@ -117,11 +117,11 @@ def test_alert_summary_counts_and_latency():
     assert s["commanded_drones"] == ["r001-01"]
 
 
-def _record(run_id, variant, topology, min_sep, ticks, commanded):
-    spec = experiments.RunSpec("safety", variant, topology, True, "deviate", 2, 0).to_dict()
+def _record(run_id, variant, topology, min_sep, ticks, commanded, repeat=0, gap=1.0):
+    spec = experiments.RunSpec("safety", variant, topology, True, "deviate", 2, repeat).to_dict()
     return {"id": run_id, "config": f"safety/{variant}", "spec": spec, "wall": {"duration_s": 120},
             "gateway_exit": 0, "killed": None, "commands": [{"droneId": d} for d in commanded],
-            "gateway": {"bookings": [], "flights": [{"published": 100, "commands": [{"type": "HOLD", "latency_ms": 30}]}],
+            "gateway": {"bookings": [], "flights": [{"published": 100, "max_gap_s": gap, "commands": [{"type": "HOLD", "latency_ms": 30}]}],
                         "separation": {"violation_ticks": ticks, "pairs_violated": int(ticks > 0),
                                        "min_horizontal_m": min_sep}, "tick_overruns": 0},
             "tactical": {"alerts_by_type": {"PREDICTED_CONFLICT": 1}, "commanded_drones": commanded,
@@ -134,7 +134,7 @@ def test_analysis_aggregates_repeats_and_writes_report(tmp_path):
 
     (tmp_path / "runs").mkdir()
     recs = [_record("r001", "deviate/dist2/avoid", "dist2", 250.0, 0, ["r001-01"]),
-            _record("r002", "deviate/dist2/avoid", "dist2", 150.0, 0, ["r002-01", "r002-02"])]
+            _record("r002", "deviate/dist2/avoid", "dist2", 150.0, 0, ["r002-01", "r002-02"], repeat=1)]
     for r in recs:
         (tmp_path / "runs" / f"{r['id']}.json").write_text(json.dumps(r))
     path = analyse.analyse(tmp_path)
@@ -144,3 +144,19 @@ def test_analysis_aggregates_repeats_and_writes_report(tmp_path):
     assert "1/2" in text  # victim moved in one of two runs
     assert (tmp_path / "summary.csv").read_text().count("\n") == 3
     assert (tmp_path / "figures" / "safety_separation.png").exists()
+
+
+def test_retry_supersedes_and_only_long_gaps_are_excluded(tmp_path):
+    import json
+
+    (tmp_path / "runs").mkdir()
+    recs = [_record("r001", "deviate/dist2/avoid", "dist2", 100.0, 0, [], repeat=0, gap=80.0),  # host pause
+            _record("r002", "deviate/dist2/avoid", "dist2", 300.0, 0, [], repeat=0, gap=4.0),   # its retry: overloaded
+            _record("r003", "deviate/dist2/avoid", "dist2", 200.0, 0, [], repeat=1)]
+    for r in recs:
+        (tmp_path / "runs" / f"{r['id']}.json").write_text(json.dumps(r))
+    text = analyse.analyse(tmp_path).read_text(encoding="utf-8")
+    assert "| deviate/dist2/avoid | 2 |" in text, "retry counts once, the paused attempt not at all"
+    assert "250 m [200–300]" in text
+    assert "r001 safety/deviate/dist2/avoid (repeat 0): host paused (80 s gap)" in text
+    assert "## Test rig at capacity" in text and "r002" in text.split("## Test rig at capacity")[1]
